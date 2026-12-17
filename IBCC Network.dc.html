@@ -112,7 +112,7 @@ a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
     <sc-for list="{{ visible }}" as="ch" hint-placeholder-count="9">
       <a href="IBCC Chamber.dc.html" style="display:flex;align-items:center;gap:18px;border:1px solid #DDE3E6;border-radius:8px;padding:24px;color:#2B3441" style-hover="border-color:#0F6E56">
         <sc-if value="{{ ch.hasLogo }}" hint-placeholder-val="{{ false }}">
-          <div style="width:56px;height:56px;border-radius:6px;border:1px solid #DDE3E6;background:#FFFFFF;flex:none;display:flex;align-items:center;justify-content:center;padding:5px;box-sizing:border-box"><img src="{{ ch.logo }}" alt="{{ ch.name }} logo" style="display:block;max-width:100%;max-height:100%;width:auto;height:auto"></div>
+          <div style="width:112px;height:64px;border-radius:6px;background:#000000;flex:none;display:flex;align-items:center;justify-content:center;padding:8px 10px;box-sizing:border-box"><img src="{{ ch.logo }}" alt="{{ ch.name }} logo" style="display:block;max-width:100%;max-height:100%;width:auto;height:auto"></div>
         </sc-if>
         <sc-if value="{{ ch.noLogo }}" hint-placeholder-val="{{ true }}">
           <div style="width:56px;height:56px;border-radius:6px;border:1px solid #DDE3E6;background:#F0F3F4;flex:none;display:flex;align-items:center;justify-content:center;font-family:'DM Sans',sans-serif;font-weight:400;font-size:16px;color:#8A6E14">{{ ch.mono }}</div>
@@ -195,7 +195,7 @@ a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
 class Component extends DCLogic {
   state = { region: "All", country: "All", state_: "All", type: "All" };
   orgs = [
-    { mono: "CB", logo: "assets/cbcc-mark.png", name: "Canadian Black Chamber of Commerce", place: "Toronto, Canada", region: "Americas", country: "Canada", state: "Ontario", type: "Member Chamber" },
+    { mono: "CB", logo: "assets/cbcc-logo.png", name: "Canadian Black Chamber of Commerce", place: "Toronto, Canada", region: "Americas", country: "Canada", state: "Ontario", type: "Member Chamber" },
     { mono: "VB", name: "Vancouver Black Business Chamber", place: "Vancouver, Canada", region: "Americas", country: "Canada", state: "British Columbia", type: "Member Chamber" },
     { mono: "AT", name: "Atlanta Black Chamber", place: "Atlanta, USA", region: "Americas", country: "United States", state: "Georgia", type: "Member Chamber" },
     { mono: "HB", name: "Houston Black Chamber", place: "Houston, USA", region: "Americas", country: "United States", state: "Texas", type: "Member Chamber" },
