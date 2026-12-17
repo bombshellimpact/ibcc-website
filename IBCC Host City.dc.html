@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet data-dc-atomics>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<script src="./image-slot.js"></script>
+<style>
+body{margin:0;background:#FAF7F2;font-family:'Inter',-apple-system,sans-serif;color:#3D3A36}
+a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
+.nvg{position:relative}
+.nvg .nvm{display:none;position:absolute;top:100%;left:-18px;background:#FAF7F2;border:1px solid #D9D2C7;border-radius:8px;padding:10px 0;min-width:240px;box-shadow:0 10px 28px rgba(26,26,26,.14);flex-direction:column;z-index:70}
+.nvg:hover .nvm{display:flex}
+.nvm a{display:block;padding:8px 20px;font-size:14px;font-weight:400;color:#3D3A36;white-space:nowrap}
+.nvm a:hover{background:#F3E9D2;color:#0F6E56}
+</style>
+</helmet>
+<div style="min-width:1240px">
+<header style="display:flex;align-items:center;gap:32px;padding:14px 48px;background:#FAF7F2;border-bottom:1px solid #D9D2C7;position:relative;z-index:60">
+  <a href="IBCC Home.dc.html" style="font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:24px;letter-spacing:2px;color:#1A1A1A">IBCC</a>
+  <nav style="display:flex;gap:26px;flex:1;font-size:14px;font-weight:500;align-items:center">
+    <div class="nvg"><a href="IBCC Network.dc.html" style="display:inline-block;padding:8px 0 6px;color:#1A1A1A">Our Network <span style="font-size:10px;color:#6B6560">▾</span></a><div class="nvm"><a href="IBCC Network.dc.html#directory">Network Directory</a><a href="IBCC Chapters.dc.html">IBCC Chapters</a><a href="IBCC Corridors.dc.html">Global Business Corridors</a></div></div>
+    <div class="nvg"><a href="IBCC Trade.dc.html" style="display:inline-block;padding:8px 0 6px;color:#1A1A1A">Business &amp; Trade <span style="font-size:10px;color:#6B6560">▾</span></a><div class="nvm"><a href="IBCC Trade.dc.html">Trade &amp; Business Hub</a><a href="IBCC Market Entry.dc.html">Market Entry &amp; Export Support</a><a href="IBCC Trade Missions.dc.html">Trade Missions &amp; Delegations</a><a href="IBCC Investment.dc.html">Investment &amp; Capital</a><a href="IBCC Groups.dc.html">Business Sectors &amp; Groups</a></div></div>
+    <div class="nvg"><a href="IBCC Policy.dc.html" style="display:inline-block;padding:8px 0 6px;color:#1A1A1A">Policy &amp; Advocacy <span style="font-size:10px;color:#6B6560">▾</span></a><div class="nvm"><a href="IBCC Policy.dc.html">Overview</a><a href="IBCC Campaign Priorities.dc.html">Campaign Priorities</a><a href="IBCC Submissions.dc.html">Submissions &amp; Letters</a><a href="IBCC Data Lab.dc.html">Business Data Lab</a></div></div>
+    <div class="nvg"><a href="IBCC Conference.dc.html" style="display:inline-block;padding:8px 0 6px;color:#0F6E56;border-bottom:2px solid #0F6E56">Conference <span style="font-size:10px;color:#6B6560">▾</span></a><div class="nvm"><a href="IBCC Conference.dc.html">Overview</a><a href="IBCC Programme.dc.html">Programme</a><a href="IBCC Speakers.dc.html">Speakers</a><a href="IBCC Registration.dc.html">Registration</a><a href="IBCC Host City.dc.html">Host City</a><a href="IBCC Sponsorship.dc.html">Sponsorship</a></div></div>
+    <div class="nvg"><a href="IBCC Resources.dc.html" style="display:inline-block;padding:8px 0 6px;color:#1A1A1A">Resources <span style="font-size:10px;color:#6B6560">▾</span></a><div class="nvm"><a href="IBCC Resources.dc.html">Knowledge Hub</a><a href="IBCC Chamber Development.dc.html">Chamber Development</a><a href="IBCC Investment.dc.html">Funding &amp; Opportunities</a><a href="IBCC Jobs.dc.html">Job Board</a><a href="IBCC News.dc.html">News &amp; Insights</a></div></div>
+    <div class="nvg"><a href="IBCC About.dc.html" style="display:inline-block;padding:8px 0 6px;color:#1A1A1A">About <span style="font-size:10px;color:#6B6560">▾</span></a><div class="nvm"><a href="IBCC About.dc.html">About IBCC</a><a href="IBCC Strategic Plan.dc.html">Strategic Plan</a><a href="IBCC Governance.dc.html">Governance</a><a href="IBCC Jobs.dc.html">Careers</a><a href="IBCC Contact.dc.html">Contact</a></div></div>
+  </nav>
+  <a href="IBCC Membership.dc.html" style="background:#b9985c;color:#1A1A1A;font-size:14px;font-weight:500;padding:12px 22px;border-radius:6px;white-space:nowrap" style-hover="background:#8A6E14;color:#FAF7F2">Become a Member</a>
+</header>
+
+<section data-screen-label="Header" style="padding:96px 64px 64px;background:#FAF7F2">
+  <div style="display:flex;gap:64px;align-items:center">
+    <div style="flex:1;max-width:560px;display:flex;flex-direction:column;gap:20px">
+      <div style="font-size:12px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#0F6E56">Host city · {{ confDates }}</div>
+      <h1 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:52px;line-height:1.15;color:#1A1A1A">{{ hostCity }}, {{ hostCountry }}.</h1>
+      <p style="margin:0;font-size:17px;line-height:1.8">The first conference lands in the Caribbean deliberately: Jamaica anchors the network's Caribbean membership, hosts a founding member chamber, and sits at the centre of the diaspora trade routes the federation exists to build. The conference comes to the network's markets — this is the first.</p>
+    </div>
+    <div style="flex:1;height:380px;border-radius:8px;overflow:hidden">
+      <image-slot id="host-hero" shape="rect" placeholder="Kingston — commissioned city photograph, not resort stock"></image-slot>
+    </div>
+  </div>
+</section>
+
+<section data-screen-label="Local business context" style="padding:72px 64px;background:#F3E9D2">
+  <div style="display:flex;gap:80px;align-items:flex-start">
+    <div style="flex:none;width:300px">
+      <div style="font-size:12px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#8A6E14;margin-bottom:16px">The host market</div>
+      <h2 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:34px;line-height:1.2;color:#1A1A1A">A working economy, not a backdrop.</h2>
+    </div>
+    <div style="flex:1;display:flex;flex-direction:column;gap:18px;max-width:680px">
+      <p style="margin:0;font-size:16px;line-height:1.8">Jamaica is a market the federation is there to engage — logistics and shipping through Kingston's harbour, agri-trade, tourism supply chains, and a growing services sector, with strong commercial ties to the Canadian and UK diasporas along the network's first corridor.</p>
+      <p style="margin:0;font-size:16px;line-height:1.8">The <a href="IBCC Network.dc.html#directory">Kingston Chamber of Black Commerce</a> hosts the conference and receives businesses through <a href="IBCC Market Entry.dc.html">Market Entry &amp; Export Support</a>. A trade mission runs alongside the conference on the Toronto ↔ Kingston corridor — delegates wanting market meetings should say so at registration.</p>
+      <div style="display:flex;gap:28px;font-size:14px;font-weight:500">
+        <a href="IBCC Corridors.dc.html">Toronto ↔ Kingston corridor →</a>
+        <a href="IBCC Trade Missions.dc.html">Mission alongside the conference →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section data-screen-label="Venue" style="padding:88px 64px;background:#FAF7F2">
+  <div style="display:flex;gap:64px;align-items:flex-start">
+    <div style="flex:1;display:flex;flex-direction:column;gap:16px;max-width:480px">
+      <div style="font-size:12px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#8A6E14">The venue</div>
+      <h2 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:34px;color:#1A1A1A">{{ venueName }}</h2>
+      <div style="font-size:14px;color:#6B6560">{{ venueAddress }}</div>
+      <p style="margin:0;font-size:15px;line-height:1.8">Plenary hall, roundtable rooms, and delegation meeting space under one roof, in New Kingston's business district — walking distance to the recommended hotels, about 30–40 minutes from the airport.</p>
+    </div>
+    <div style="flex:1;height:340px;border:1px solid #D9D2C7;border-radius:8px;overflow:hidden">
+      <image-slot id="venue-map" shape="rect" placeholder="Map — venue, hotels, and airport transfer route (embed when venue is confirmed)"></image-slot>
+    </div>
+  </div>
+</section>
+
+<section data-screen-label="Getting there" style="padding:88px 64px;background:#FAF7F2;border-top:1px solid #D9D2C7">
+  <h2 style="margin:0 0 12px;font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:38px;color:#1A1A1A">Getting there</h2>
+  <p style="margin:0 0 40px;font-size:15px;color:#6B6560;max-width:640px">Arrive at Norman Manley International Airport (KIN), Kingston. Approximate direct flight times from member markets:</p>
+  <div style="display:flex;flex-direction:column;max-width:880px">
+    <div style="display:flex;gap:40px;align-items:baseline;padding:16px 0;border-top:1px solid #EDE8DF">
+      <div style="width:200px;flex:none;font-size:15px;font-weight:500;color:#1A1A1A">Toronto</div>
+      <div style="width:140px;flex:none;font-size:14px;color:#3D3A36">≈ 4 hours</div>
+      <div style="flex:1;font-size:14px;color:#6B6560">Direct — Air Canada, WestJet</div>
+    </div>
+    <div style="display:flex;gap:40px;align-items:baseline;padding:16px 0;border-top:1px solid #EDE8DF">
+      <div style="width:200px;flex:none;font-size:15px;font-weight:500;color:#1A1A1A">Atlanta</div>
+      <div style="width:140px;flex:none;font-size:14px;color:#3D3A36">≈ 3 hours</div>
+      <div style="flex:1;font-size:14px;color:#6B6560">Direct — Delta</div>
+    </div>
+    <div style="display:flex;gap:40px;align-items:baseline;padding:16px 0;border-top:1px solid #EDE8DF">
+      <div style="width:200px;flex:none;font-size:15px;font-weight:500;color:#1A1A1A">London</div>
+      <div style="width:140px;flex:none;font-size:14px;color:#3D3A36">≈ 10 hours</div>
+      <div style="flex:1;font-size:14px;color:#6B6560">Direct — British Airways (Gatwick)</div>
+    </div>
+    <div style="display:flex;gap:40px;align-items:baseline;padding:16px 0;border-top:1px solid #EDE8DF">
+      <div style="width:200px;flex:none;font-size:15px;font-weight:500;color:#1A1A1A">Lagos / Accra / Nairobi / Johannesburg</div>
+      <div style="width:140px;flex:none;font-size:14px;color:#3D3A36">1 connection</div>
+      <div style="flex:1;font-size:14px;color:#6B6560">Typically via London, Amsterdam, or a US hub — the secretariat shares routing advice with African delegations</div>
+    </div>
+    <div style="display:flex;gap:40px;align-items:baseline;padding:16px 0;border-top:1px solid #EDE8DF;border-bottom:1px solid #EDE8DF">
+      <div style="width:200px;flex:none;font-size:15px;font-weight:500;color:#1A1A1A">Ground transfer</div>
+      <div style="width:140px;flex:none;font-size:14px;color:#3D3A36">30–40 min</div>
+      <div style="flex:1;font-size:14px;color:#6B6560">Airport to New Kingston — licensed taxi ≈ US$35–40; conference shuttle at peak arrival times</div>
+    </div>
+  </div>
+</section>
+
+<section data-screen-label="Entry requirements" style="padding:80px 64px;background:#F3E9D2">
+  <div style="display:flex;gap:64px;align-items:flex-start">
+    <div style="flex:none;width:300px">
+      <div style="font-size:12px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#8A6E14;margin-bottom:16px">Entry requirements</div>
+      <h2 style="margin:0 0 16px;font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:32px;line-height:1.2;color:#1A1A1A">Check early. We help.</h2>
+      <a href="IBCC Contact.dc.html" style="display:inline-block;background:#b9985c;color:#1A1A1A;font-size:14px;font-weight:500;padding:12px 24px;border-radius:6px" style-hover="background:#8A6E14;color:#FAF7F2">Request an invitation letter</a>
+    </div>
+    <div style="flex:1;display:flex;flex-direction:column;gap:16px;max-width:680px">
+      <p style="margin:0;font-size:15px;line-height:1.8">Many Commonwealth and North American nationalities enter Jamaica visa-free for short business visits; several of the network's markets require a visa in advance. Passports should be valid for the length of stay, and onward or return tickets may be requested at entry.</p>
+      <p style="margin:0;font-size:15px;line-height:1.8">Registered delegates who need a visa can request an invitation letter from the secretariat — issued within five business days of registration, addressed to the relevant consulate.</p>
+      <div style="border:1px solid #D9D2C7;border-radius:8px;padding:18px 22px;background:#FAF7F2;font-size:13px;line-height:1.7;color:#6B6560">This is a guide, not authority. Entry requirements are the traveller's responsibility — verify against the official source before booking: <a href="https://www.pica.gov.jm" target="_blank" rel="noopener">Passport, Immigration &amp; Citizenship Agency of Jamaica (pica.gov.jm)</a>. Information reviewed {{ visaReviewed }}.</div>
+    </div>
+  </div>
+</section>
+
+<sc-if value="{{ showHotels }}" hint-placeholder-val="{{ true }}">
+  <section data-screen-label="Where to stay" style="padding:88px 64px;background:#FAF7F2">
+    <h2 style="margin:0 0 12px;font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:38px;color:#1A1A1A">Where to stay</h2>
+    <p style="margin:0 0 40px;font-size:15px;color:#6B6560;max-width:640px">Room blocks are held at conference rates until {{ hotelDeadline }} — book with the code in your registration confirmation.</p>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:20px">
+      <sc-for list="{{ hotels }}" as="h">
+        <div style="border:1px solid #D9D2C7;border-radius:8px;padding:28px;display:flex;flex-direction:column;gap:10px">
+          <div style="font-family:'Playfair Display',Georgia,serif;font-weight:500;font-size:22px;color:#1A1A1A">{{ h.name }}</div>
+          <div style="font-size:13px;color:#6B6560">{{ h.distance }}</div>
+          <div style="font-size:15px;color:#3D3A36"><span style="font-weight:500;color:#1A1A1A">{{ h.rate }}</span> / night · conference rate</div>
+          <a href="#" style="font-size:13px;font-weight:500;margin-top:auto">Book at the conference rate →</a>
+        </div>
+      </sc-for>
+    </div>
+  </section>
+</sc-if>
+
+<section data-screen-label="While you are here" style="padding:88px 64px;background:#FAF7F2;border-top:1px solid #D9D2C7">
+  <div style="display:flex;gap:64px;align-items:flex-start">
+    <div style="flex:none;width:300px">
+      <h2 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:34px;line-height:1.2;color:#1A1A1A">While you are here.</h2>
+    </div>
+    <div style="flex:1;display:grid;grid-template-columns:repeat(3,1fr);gap:20px">
+      <div style="display:flex;flex-direction:column;gap:10px">
+        <div style="height:160px;border-radius:8px;overflow:hidden"><image-slot id="here-1" shape="rect" placeholder="Bob Marley Museum / Hope Road"></image-slot></div>
+        <div style="font-size:15px;font-weight:500;color:#1A1A1A">Hope Road &amp; the Bob Marley Museum</div>
+        <div style="font-size:14px;line-height:1.6;color:#6B6560">An hour that explains more about Jamaica's cultural exports than any briefing.</div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:10px">
+        <div style="height:160px;border-radius:8px;overflow:hidden"><image-slot id="here-2" shape="rect" placeholder="Devon House"></image-slot></div>
+        <div style="font-size:15px;font-weight:500;color:#1A1A1A">Devon House</div>
+        <div style="font-size:14px;line-height:1.6;color:#6B6560">The 19th-century home of Jamaica's first Black millionaire, George Stiebel — and the best ice cream in Kingston.</div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:10px">
+        <div style="height:160px;border-radius:8px;overflow:hidden"><image-slot id="here-3" shape="rect" placeholder="Blue Mountains"></image-slot></div>
+        <div style="font-size:15px;font-weight:500;color:#1A1A1A">The Blue Mountains</div>
+        <div style="font-size:14px;line-height:1.6;color:#6B6560">Coffee estates an hour from town — a working supply chain worth the extra day.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section data-screen-label="Practical notes" style="padding:72px 64px;background:#F3E9D2">
+  <h2 style="margin:0 0 32px;font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:32px;color:#1A1A1A">Practical notes</h2>
+  <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:2px;border:1px solid #D9D2C7;border-radius:8px;overflow:hidden;background:#D9D2C7">
+    <div style="background:#FAF7F2;padding:20px 24px"><div style="font-size:11px;font-weight:500;letter-spacing:1px;text-transform:uppercase;color:#8A6E14;margin-bottom:6px">Currency</div><div style="font-size:14px;line-height:1.6">Jamaican dollar (JMD); US dollars and cards widely accepted in Kingston</div></div>
+    <div style="background:#FAF7F2;padding:20px 24px"><div style="font-size:11px;font-weight:500;letter-spacing:1px;text-transform:uppercase;color:#8A6E14;margin-bottom:6px">Weather</div><div style="font-size:14px;line-height:1.6">Warm year-round, ~30°C days; light business attire, brief showers possible</div></div>
+    <div style="background:#FAF7F2;padding:20px 24px"><div style="font-size:11px;font-weight:500;letter-spacing:1px;text-transform:uppercase;color:#8A6E14;margin-bottom:6px">Time zone</div><div style="font-size:14px;line-height:1.6">Eastern Standard Time (UTC−5), no daylight saving</div></div>
+    <div style="background:#FAF7F2;padding:20px 24px"><div style="font-size:11px;font-weight:500;letter-spacing:1px;text-transform:uppercase;color:#8A6E14;margin-bottom:6px">Language</div><div style="font-size:14px;line-height:1.6">English (official); Jamaican Patois widely spoken</div></div>
+    <div style="background:#FAF7F2;padding:20px 24px"><div style="font-size:11px;font-weight:500;letter-spacing:1px;text-transform:uppercase;color:#8A6E14;margin-bottom:6px">Power</div><div style="font-size:14px;line-height:1.6">110V, Type A/B plugs (North American)</div></div>
+    <div style="background:#FAF7F2;padding:20px 24px"><div style="font-size:11px;font-weight:500;letter-spacing:1px;text-transform:uppercase;color:#8A6E14;margin-bottom:6px">Tipping</div><div style="font-size:14px;line-height:1.6">10–15% where service isn't included</div></div>
+    <div style="background:#FAF7F2;padding:20px 24px"><div style="font-size:11px;font-weight:500;letter-spacing:1px;text-transform:uppercase;color:#8A6E14;margin-bottom:6px">Emergency</div><div style="font-size:14px;line-height:1.6">Police 119 · Ambulance/Fire 110</div></div>
+    <div style="background:#FAF7F2;padding:20px 24px"><div style="font-size:11px;font-weight:500;letter-spacing:1px;text-transform:uppercase;color:#8A6E14;margin-bottom:6px">Mobile</div><div style="font-size:14px;line-height:1.6">GSM roaming works; local eSIMs (Digicel, Flow) are inexpensive</div></div>
+  </div>
+</section>
+
+<section data-screen-label="Related" style="padding:56px 64px 72px;background:#FAF7F2">
+  <div style="border-top:1px solid #D9D2C7;padding-top:28px;display:flex;gap:40px;font-size:14px;font-weight:500">
+    <a href="IBCC Registration.dc.html">Registration →</a>
+    <a href="IBCC Programme.dc.html">Programme →</a>
+    <a href="IBCC Conference.dc.html">Conference overview →</a>
+  </div>
+</section>
+
+<footer style="background:#1A1A1A;padding:32px 64px;display:flex;justify-content:space-between;align-items:center;font-size:13px;color:#6B6560">
+  <div>© 2026 International Black Chamber of Commerce</div>
+  <div style="display:flex;gap:24px">
+    <a href="IBCC Home.dc.html" style="color:#B8B2A8" style-hover="color:#FAF7F2">Home</a>
+    <a href="IBCC Conference.dc.html" style="color:#B8B2A8" style-hover="color:#FAF7F2">Conference</a>
+    <a href="IBCC Contact.dc.html" style="color:#B8B2A8" style-hover="color:#FAF7F2">Contact</a>
+  </div>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{
+  &quot;hostCity&quot;: {&quot;editor&quot;: &quot;text&quot;, &quot;default&quot;: &quot;Kingston&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Host&quot;},
+  &quot;hostCountry&quot;: {&quot;editor&quot;: &quot;text&quot;, &quot;default&quot;: &quot;Jamaica&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Host&quot;},
+  &quot;confDates&quot;: {&quot;editor&quot;: &quot;text&quot;, &quot;default&quot;: &quot;dates to be confirmed&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Host&quot;},
+  &quot;venueName&quot;: {&quot;editor&quot;: &quot;text&quot;, &quot;default&quot;: &quot;[Venue — to be confirmed]&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Venue&quot;},
+  &quot;venueAddress&quot;: {&quot;editor&quot;: &quot;text&quot;, &quot;default&quot;: &quot;New Kingston, Kingston, Jamaica&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Venue&quot;},
+  &quot;showHotels&quot;: {&quot;editor&quot;: &quot;boolean&quot;, &quot;default&quot;: true, &quot;tsType&quot;: &quot;boolean&quot;, &quot;section&quot;: &quot;Hotels&quot;},
+  &quot;hotelDeadline&quot;: {&quot;editor&quot;: &quot;text&quot;, &quot;default&quot;: &quot;[date]&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Hotels&quot;},
+  &quot;visaReviewed&quot;: {&quot;editor&quot;: &quot;text&quot;, &quot;default&quot;: &quot;August 2026&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Entry requirements&quot;}
+}">
+class Component extends DCLogic {
+  // Reusable host-city template — swap these values when the conference rotates.
+  hotels = [
+    { name: "Hotel block A", distance: "Walking distance to the venue", rate: "US$—" },
+    { name: "Hotel block B", distance: "5 min transfer", rate: "US$—" },
+    { name: "Hotel block C", distance: "10 min transfer", rate: "US$—" }
+  ];
+  renderVals() {
+    return {
+      hostCity: this.props.hostCity ?? "Kingston",
+      hostCountry: this.props.hostCountry ?? "Jamaica",
+      confDates: this.props.confDates ?? "dates to be confirmed",
+      venueName: this.props.venueName ?? "[Venue — to be confirmed]",
+      venueAddress: this.props.venueAddress ?? "New Kingston, Kingston, Jamaica",
+      visaReviewed: this.props.visaReviewed ?? "August 2026",
+      hotelDeadline: this.props.hotelDeadline ?? "[date]",
+      showHotels: (this.props.showHotels ?? true) && this.hotels.length > 0,
+      hotels: this.hotels
+    };
+  }
+}
+</script>
+</body>
+</html>

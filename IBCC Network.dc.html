@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet data-dc-atomics>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<script src="./image-slot.js"></script>
+<style>
+body{margin:0;background:#FAF7F2;font-family:'Inter',-apple-system,sans-serif;color:#3D3A36}
+a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
+::placeholder{color:#6B6560}
+
+.nvg{position:relative}
+.nvg .nvm{display:none;position:absolute;top:100%;left:-18px;background:#FAF7F2;border:1px solid #D9D2C7;border-radius:8px;padding:10px 0;min-width:240px;box-shadow:0 10px 28px rgba(26,26,26,.14);flex-direction:column;z-index:70}
+.nvg:hover .nvm{display:flex}
+.nvm a{display:block;padding:8px 20px;font-size:14px;font-weight:400;color:#3D3A36;white-space:nowrap}
+.nvm a:hover{background:#F3E9D2;color:#0F6E56}
+</style>
+</helmet>
+<div style="min-width:1240px">
+<header style="display:flex;align-items:center;gap:32px;padding:14px 48px;background:#FAF7F2;border-bottom:1px solid #D9D2C7;position:relative;z-index:60">
+  <a href="IBCC Home.dc.html" style="font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:24px;letter-spacing:2px;color:#1A1A1A">IBCC</a>
+  <nav style="display:flex;gap:26px;flex:1;font-size:14px;font-weight:500;align-items:center">
+    <div class="nvg"><a href="IBCC Network.dc.html" style="display:inline-block;padding:8px 0 6px;color:#0F6E56;border-bottom:2px solid #0F6E56">Our Network <span style="font-size:10px;color:#6B6560">▾</span></a><div class="nvm"><a href="IBCC Network.dc.html#directory">Network Directory</a><a href="IBCC Network.dc.html#chapters">IBCC Chapters</a><a href="IBCC Corridors.dc.html">Global Business Corridors</a></div></div>
+    <div class="nvg"><a href="IBCC Trade.dc.html" style="display:inline-block;padding:8px 0 6px;color:#1A1A1A">Business &amp; Trade <span style="font-size:10px;color:#6B6560">▾</span></a><div class="nvm"><a href="IBCC Trade.dc.html">Trade &amp; Business Hub</a><a href="IBCC Market Entry.dc.html">Market Entry &amp; Export Support</a><a href="IBCC Trade Missions.dc.html">Trade Missions &amp; Delegations</a><a href="IBCC Investment.dc.html">Investment &amp; Capital</a><a href="IBCC Groups.dc.html">Business Sectors &amp; Groups</a></div></div>
+    <div class="nvg"><a href="IBCC Policy.dc.html" style="display:inline-block;padding:8px 0 6px;color:#1A1A1A">Policy &amp; Advocacy <span style="font-size:10px;color:#6B6560">▾</span></a><div class="nvm"><a href="IBCC Policy.dc.html">Overview</a><a href="IBCC Campaign Priorities.dc.html">Campaign Priorities</a><a href="IBCC Submissions.dc.html">Submissions &amp; Letters</a><a href="IBCC Data Lab.dc.html">Business Data Lab</a></div></div>
+    <div class="nvg"><a href="IBCC Conference.dc.html" style="display:inline-block;padding:8px 0 6px;color:#1A1A1A">Conference <span style="font-size:10px;color:#6B6560">▾</span></a><div class="nvm"><a href="IBCC Conference.dc.html">Overview</a><a href="IBCC Programme.dc.html">Programme</a><a href="IBCC Speakers.dc.html">Speakers</a><a href="IBCC Registration.dc.html">Registration</a><a href="IBCC Host City.dc.html">Host City</a><a href="IBCC Sponsorship.dc.html">Sponsorship</a></div></div>
+    <div class="nvg"><a href="IBCC Resources.dc.html" style="display:inline-block;padding:8px 0 6px;color:#1A1A1A">Resources <span style="font-size:10px;color:#6B6560">▾</span></a><div class="nvm"><a href="IBCC Resources.dc.html">Knowledge Hub</a><a href="IBCC Chamber Development.dc.html">Chamber Development</a><a href="IBCC Investment.dc.html">Funding &amp; Opportunities</a><a href="IBCC Jobs.dc.html">Job Board</a><a href="IBCC News.dc.html">News &amp; Insights</a></div></div>
+    <div class="nvg"><a href="IBCC About.dc.html" style="display:inline-block;padding:8px 0 6px;color:#1A1A1A">About <span style="font-size:10px;color:#6B6560">▾</span></a><div class="nvm"><a href="IBCC About.dc.html">About IBCC</a><a href="IBCC Strategic Plan.dc.html">Strategic Plan</a><a href="IBCC Governance.dc.html">Governance</a><a href="IBCC Jobs.dc.html">Careers</a><a href="IBCC Contact.dc.html">Contact</a></div></div>
+  </nav>
+  <a href="IBCC Membership.dc.html" style="background:#b9985c;color:#1A1A1A;font-size:14px;font-weight:500;padding:12px 22px;border-radius:6px;white-space:nowrap" style-hover="background:#8A6E14;color:#FAF7F2">Become a Member</a>
+</header>
+
+<section data-screen-label="Chapters hero" style="background:#1A1A1A;padding:88px 64px">
+  <div style="display:flex;gap:64px;align-items:center">
+    <div style="max-width:620px;display:flex;flex-direction:column;gap:22px;flex:1">
+      <div style="font-size:12px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#b9985c">Our network</div>
+      <h1 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:52px;line-height:1.15;color:#FAF7F2">One World. One Network.</h1>
+      <p style="margin:0;font-size:17px;line-height:1.7;color:#B8B2A8;max-width:540px">IBCC operates through chapters on every continent — {{ statChambers }} chambers and associations across {{ statCountries }} countries. Membership in any chapter opens doors in all of them.</p>
+      <div style="display:flex;gap:16px">
+        <a href="IBCC Membership.dc.html" style="background:#b9985c;color:#1A1A1A;font-size:15px;font-weight:500;padding:14px 28px;border-radius:6px" style-hover="background:#8A6E14;color:#FAF7F2">Become an IBCC Member</a>
+        <a href="#directory" style="border:1px solid #FAF7F2;color:#FAF7F2;font-size:15px;font-weight:500;padding:13px 27px;border-radius:6px" style-hover="border-color:#b9985c;color:#b9985c">Find your chapter</a>
+      </div>
+    </div>
+    <div style="flex:1;height:340px;border-radius:8px;overflow:hidden">
+      <image-slot id="network-map" shape="rect" placeholder="World map — chapter pins on every continent"></image-slot>
+    </div>
+  </div>
+</section>
+
+<section data-screen-label="Continents" style="padding:64px 64px;background:#FAF7F2;border-bottom:1px solid #D9D2C7">
+  <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:20px">
+    <sc-for list="{{ continents }}" as="c" hint-placeholder-count="4">
+      <button onClick="{{ c.select }}" style="text-align:left;border:1px solid {{ c.border }};border-radius:8px;padding:28px;background:{{ c.bg }};cursor:pointer;font-family:'Inter',sans-serif;display:flex;flex-direction:column;gap:6px">
+        <span style="font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:40px;color:#0F6E56;line-height:1">{{ c.n }}</span>
+        <span style="font-size:16px;font-weight:500;color:#1A1A1A">{{ c.name }}</span>
+        <span style="font-size:13px;color:#6B6560">chapters · view all →</span>
+      </button>
+    </sc-for>
+  </div>
+</section>
+
+<section id="directory" data-screen-label="Chapter directory" style="padding:64px 64px 88px;background:#FAF7F2">
+  <h2 style="margin:0 0 32px;font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:38px;color:#1A1A1A">Network Directory</h2>
+  <div style="display:flex;gap:10px;align-items:center;margin-bottom:16px;flex-wrap:wrap">
+    <span style="font-size:12px;font-weight:500;letter-spacing:1px;text-transform:uppercase;color:#6B6560;width:72px">Region</span>
+    <sc-for list="{{ regions }}" as="r" hint-placeholder-count="5">
+      <button onClick="{{ r.select }}" style="border:1px solid {{ r.border }};border-radius:999px;padding:8px 20px;font-size:14px;font-weight:500;font-family:'Inter',sans-serif;cursor:pointer;background:{{ r.bg }};color:{{ r.color }}">{{ r.name }}</button>
+    </sc-for>
+  </div>
+  <sc-if value="{{ showCountries }}" hint-placeholder-val="{{ false }}">
+    <div style="display:flex;gap:10px;align-items:center;margin-bottom:16px;flex-wrap:wrap">
+      <span style="font-size:12px;font-weight:500;letter-spacing:1px;text-transform:uppercase;color:#6B6560;width:72px">Country</span>
+      <sc-for list="{{ countries }}" as="c" hint-placeholder-count="4">
+        <button onClick="{{ c.select }}" style="border:1px solid {{ c.border }};border-radius:999px;padding:7px 18px;font-size:13px;font-weight:500;font-family:'Inter',sans-serif;cursor:pointer;background:{{ c.bg }};color:{{ c.color }}">{{ c.name }}</button>
+      </sc-for>
+    </div>
+  </sc-if>
+  <sc-if value="{{ showStates }}" hint-placeholder-val="{{ false }}">
+    <div style="display:flex;gap:10px;align-items:center;margin-bottom:16px;flex-wrap:wrap">
+      <span style="font-size:12px;font-weight:500;letter-spacing:1px;text-transform:uppercase;color:#6B6560;width:72px">State</span>
+      <sc-for list="{{ states }}" as="s" hint-placeholder-count="3">
+        <button onClick="{{ s.select }}" style="border:1px solid {{ s.border }};border-radius:999px;padding:7px 18px;font-size:13px;font-weight:500;font-family:'Inter',sans-serif;cursor:pointer;background:{{ s.bg }};color:{{ s.color }}">{{ s.name }}</button>
+      </sc-for>
+    </div>
+  </sc-if>
+  <div style="display:flex;gap:10px;align-items:center;margin-bottom:40px;flex-wrap:wrap">
+    <span style="font-size:12px;font-weight:500;letter-spacing:1px;text-transform:uppercase;color:#6B6560;width:72px">Type</span>
+    <sc-for list="{{ types }}" as="t" hint-placeholder-count="4">
+      <button onClick="{{ t.select }}" style="border:1px solid {{ t.border }};border-radius:999px;padding:8px 20px;font-size:14px;font-weight:500;font-family:'Inter',sans-serif;cursor:pointer;background:{{ t.bg }};color:{{ t.color }}">{{ t.name }}</button>
+    </sc-for>
+    <div style="flex:1"></div>
+    <div style="font-size:13px;color:#6B6560">{{ count }} chapters</div>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:20px">
+    <sc-for list="{{ visible }}" as="ch" hint-placeholder-count="9">
+      <a href="#" style="display:flex;align-items:center;gap:18px;border:1px solid #D9D2C7;border-radius:8px;padding:24px;color:#3D3A36" style-hover="border-color:#0F6E56">
+        <div style="width:56px;height:56px;border-radius:6px;border:1px solid #D9D2C7;background:#F3E9D2;flex:none;display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:16px;color:#8A6E14">{{ ch.mono }}</div>
+        <div style="min-width:0">
+          <div style="font-family:'Playfair Display',Georgia,serif;font-weight:500;font-size:19px;line-height:1.3;color:#1A1A1A">{{ ch.name }}</div>
+          <div style="font-size:13px;color:#6B6560;margin-top:4px">{{ ch.place }} <span style="color:#0F6E56">↗</span></div>
+          <div style="font-size:11px;font-weight:500;color:{{ ch.typeColor }};margin-top:6px;letter-spacing:.5px;text-transform:uppercase">{{ ch.type }}</div>
+        </div>
+      </a>
+    </sc-for>
+  </div>
+</section>
+
+<section id="chapters" data-screen-label="IBCC Chapter Directory" style="padding:88px 64px;background:#FAF7F2;border-top:1px solid #D9D2C7">
+  <div style="max-width:720px;margin-bottom:48px">
+    <div style="font-size:12px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#0F6E56;margin-bottom:16px">IBCC Chapters</div>
+    <h2 style="margin:0 0 16px;font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:38px;color:#1A1A1A">IBCC Chapter Directory</h2>
+    <p style="margin:0;font-size:16px;line-height:1.8;color:#3D3A36">Chapters are IBCC's own local presence — offices established by the federation in key markets. They are distinct from Member Chambers and Business Associations, which are independent organizations that belong to the network.</p>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:20px">
+    <sc-for list="{{ chapters }}" as="ch" hint-placeholder-count="6">
+      <div style="border:1px solid #D9D2C7;border-radius:8px;padding:28px;display:flex;flex-direction:column;gap:8px">
+        <div style="font-size:11px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#8A6E14">{{ ch.region }}</div>
+        <div style="font-family:'Playfair Display',Georgia,serif;font-weight:500;font-size:22px;color:#1A1A1A">{{ ch.name }}</div>
+        <div style="font-size:14px;color:#6B6560">{{ ch.place }}</div>
+        <div style="font-size:13px;color:#0F6E56;font-weight:500;margin-top:8px">{{ ch.status }}</div>
+      </div>
+    </sc-for>
+  </div>
+</section>
+
+<section data-screen-label="Corridors" style="padding:80px 64px;background:#F3E9D2">
+  <div style="font-size:12px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#8A6E14;margin-bottom:16px">Business corridors</div>
+  <h2 style="margin:0 0 40px;font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:38px;color:#1A1A1A;max-width:620px">Bilateral corridors, chamber to chamber.</h2>
+  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:20px">
+    <div style="border:1px solid #D9D2C7;border-radius:8px;padding:28px;background:#FAF7F2;display:flex;flex-direction:column;gap:10px">
+      <div style="font-family:'Playfair Display',Georgia,serif;font-weight:500;font-size:22px;color:#1A1A1A">Canada–Jamaica Business Corridor</div>
+      <div style="font-size:14px;color:#6B6560;line-height:1.6">Toronto ↔ Kingston — trade missions and reciprocal member access.</div>
+    </div>
+    <div style="border:1px solid #D9D2C7;border-radius:8px;padding:28px;background:#FAF7F2;display:flex;flex-direction:column;gap:10px">
+      <div style="font-family:'Playfair Display',Georgia,serif;font-weight:500;font-size:22px;color:#1A1A1A">US–Ghana Business Corridor</div>
+      <div style="font-size:14px;color:#6B6560;line-height:1.6">Atlanta ↔ Accra — diaspora investment and market entry.</div>
+    </div>
+    <div style="border:1px solid #D9D2C7;border-radius:8px;padding:28px;background:#FAF7F2;display:flex;flex-direction:column;gap:10px">
+      <div style="font-family:'Playfair Display',Georgia,serif;font-weight:500;font-size:22px;color:#1A1A1A">UK–Nigeria Business Corridor</div>
+      <div style="font-size:14px;color:#6B6560;line-height:1.6">London ↔ Lagos — the network's highest-volume referral route.</div>
+    </div>
+  </div>
+</section>
+
+<section data-screen-label="Badge kit + register" style="padding:88px 64px;background:#E4F0EB">
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:24px">
+    <div style="border:1px solid #D9D2C7;border-radius:8px;padding:40px;background:#FAF7F2;display:flex;flex-direction:column;gap:16px">
+      <div style="font-size:12px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#0F6E56">For member chambers</div>
+      <h2 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:28px;color:#1A1A1A">The "Proud Member" badge kit.</h2>
+      <p style="margin:0;font-size:15px;line-height:1.7;color:#6B6560">Display the IBCC mark on your chamber's site and link back to the network — global visibility, reciprocated.</p>
+      <a href="#" style="align-self:flex-start;border:1px solid #0F6E56;color:#0F6E56;font-size:15px;font-weight:500;padding:12px 24px;border-radius:6px;margin-top:auto" style-hover="border-color:#085041;color:#085041">Download the badge kit</a>
+    </div>
+    <div style="border:1px solid #D9D2C7;border-radius:8px;padding:40px;background:#FAF7F2;display:flex;flex-direction:column;gap:16px">
+      <div style="font-size:12px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#0F6E56">No chapter in your territory?</div>
+      <h2 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:28px;color:#1A1A1A">Start a chapter.</h2>
+      <p style="margin:0;font-size:15px;line-height:1.7;color:#6B6560">Chambers and associations register their chapter directly — the secretariat verifies every listing before it joins the map.</p>
+      <a href="IBCC Membership.dc.html" style="align-self:flex-start;background:#b9985c;color:#1A1A1A;font-size:15px;font-weight:500;padding:12px 24px;border-radius:6px;margin-top:auto" style-hover="background:#8A6E14;color:#FAF7F2">Start a chapter</a>
+    </div>
+  </div>
+</section>
+
+<footer style="background:#1A1A1A;padding:32px 64px;display:flex;justify-content:space-between;align-items:center;font-size:13px;color:#6B6560">
+  <div>© 2026 International Black Chamber of Commerce</div>
+  <div style="display:flex;gap:24px">
+    <a href="IBCC Home.dc.html" style="color:#B8B2A8" style-hover="color:#FAF7F2">Home</a>
+    <a href="IBCC Conference.dc.html" style="color:#B8B2A8" style-hover="color:#FAF7F2">Conference</a>
+    <a href="IBCC Membership.dc.html" style="color:#B8B2A8" style-hover="color:#FAF7F2">What We Offer</a>
+  </div>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { region: "All", country: "All", state_: "All", type: "All" };
+  orgs = [
+    { mono: "CB", name: "Canadian Black Chamber of Commerce", place: "Toronto, Canada", region: "Americas", country: "Canada", state: "Ontario", type: "Member Chamber" },
+    { mono: "VB", name: "Vancouver Black Business Chamber", place: "Vancouver, Canada", region: "Americas", country: "Canada", state: "British Columbia", type: "Member Chamber" },
+    { mono: "AT", name: "Atlanta Black Chamber", place: "Atlanta, USA", region: "Americas", country: "United States", state: "Georgia", type: "Member Chamber" },
+    { mono: "HB", name: "Houston Black Chamber", place: "Houston, USA", region: "Americas", country: "United States", state: "Texas", type: "Member Chamber" },
+    { mono: "SP", name: "Câmara Negra de Comércio", place: "São Paulo, Brazil", region: "Americas", country: "Brazil", state: "São Paulo", type: "Member Chamber" },
+    { mono: "LN", name: "Lagos Black Business Chamber", place: "Lagos, Nigeria", region: "Africa", country: "Nigeria", state: "Lagos State", type: "Member Chamber" },
+    { mono: "AB", name: "Abuja Chamber of Black Commerce", place: "Abuja, Nigeria", region: "Africa", country: "Nigeria", state: "FCT Abuja", type: "Member Chamber" },
+    { mono: "AC", name: "Accra Business Chamber", place: "Accra, Ghana", region: "Africa", country: "Ghana", state: "Greater Accra", type: "Member Chamber" },
+    { mono: "JB", name: "Johannesburg Black Chamber", place: "Johannesburg, South Africa", region: "Africa", country: "South Africa", state: "Gauteng", type: "Member Chamber" },
+    { mono: "NB", name: "Nairobi Chamber of Commerce", place: "Nairobi, Kenya", region: "Africa", country: "Kenya", state: "Nairobi County", type: "Member Chamber" },
+    { mono: "KJ", name: "Kingston Chamber of Black Commerce", place: "Kingston, Jamaica", region: "Caribbean", country: "Jamaica", state: "Kingston Parish", type: "Member Chamber" },
+    { mono: "PS", name: "Port of Spain Business Chamber", place: "Port of Spain, Trinidad", region: "Caribbean", country: "Trinidad & Tobago", state: "Port of Spain", type: "Member Chamber" },
+    { mono: "BB", name: "Bridgetown Chamber", place: "Bridgetown, Barbados", region: "Caribbean", country: "Barbados", state: "St. Michael", type: "Member Chamber" },
+    { mono: "UK", name: "Black Business Chamber UK", place: "London, UK", region: "Europe", country: "United Kingdom", state: "Greater London", type: "Member Chamber" },
+    { mono: "MC", name: "Manchester Black Business Chamber", place: "Manchester, UK", region: "Europe", country: "United Kingdom", state: "Greater Manchester", type: "Member Chamber" },
+    { mono: "PA", name: "Chambre Noire du Commerce", place: "Paris, France", region: "Europe", country: "France", state: "Île-de-France", type: "Member Chamber" },
+    { mono: "AM", name: "Zwarte Kamer van Koophandel", place: "Amsterdam, Netherlands", region: "Europe", country: "Netherlands", state: "North Holland", type: "Member Chamber" },
+    { mono: "BA", name: "Black Business Association", place: "Toronto, Canada", region: "Americas", country: "Canada", state: "Ontario", type: "Business Association" },
+    { mono: "DN", name: "Diaspora Business Network", place: "London, UK", region: "Europe", country: "United Kingdom", state: "Greater London", type: "Business Association" },
+    { mono: "WB", name: "Women in Black Business Alliance", place: "Atlanta, USA", region: "Americas", country: "United States", state: "Georgia", type: "Business Association" },
+    { mono: "OC", name: "Ontario Chamber of Commerce", place: "Toronto, Canada", region: "Americas", country: "Canada", state: "Ontario", type: "Affiliate Chamber" },
+    { mono: "LC", name: "London Chamber of Commerce", place: "London, UK", region: "Europe", country: "United Kingdom", state: "Greater London", type: "Affiliate Chamber" }
+  ];
+  renderVals() {
+    const regionNames = ["All", "Africa", "Americas", "Caribbean", "Europe"];
+    const typeNames = ["All", "Member Chamber", "Business Association", "Affiliate Chamber"];
+    const { region, country, state_, type } = this.state;
+    const pill = (name, active, onSelect) => ({
+      name,
+      select: onSelect,
+      bg: name === active ? "#0F6E56" : "transparent",
+      color: name === active ? "#FAF7F2" : "#3D3A36",
+      border: name === active ? "#0F6E56" : "#D9D2C7"
+    });
+    const inRegion = this.orgs.filter(o => region === "All" || o.region === region);
+    const countryNames = ["All", ...[...new Set(inRegion.map(o => o.country))].sort()];
+    const inCountry = inRegion.filter(o => country === "All" || o.country === country);
+    const stateNames = ["All", ...[...new Set(inCountry.map(o => o.state))].sort()];
+    const visible = inCountry.filter(o => (state_ === "All" || o.state === state_) && (type === "All" || o.type === type));
+    return {
+      chapters: [
+        { region: "Americas", name: "IBCC North America", place: "Toronto, Canada", status: "Active" },
+        { region: "Americas", name: "IBCC United States", place: "Atlanta, USA", status: "Active" },
+        { region: "Caribbean", name: "IBCC Caribbean", place: "Kingston, Jamaica", status: "Active" },
+        { region: "Africa", name: "IBCC West Africa", place: "Lagos, Nigeria", status: "Active" },
+        { region: "Africa", name: "IBCC East & Southern Africa", place: "Johannesburg, South Africa", status: "In formation" },
+        { region: "Europe", name: "IBCC Europe", place: "London, UK", status: "In formation" },
+        { region: "Americas", name: "IBCC Latin America", place: "São Paulo, Brazil", status: "Planned" }
+      ],
+      statChambers: this.props.statChambers ?? "24",
+      statCountries: this.props.statCountries ?? "12",
+      regions: regionNames.map(n => pill(n, region, () => this.setState({ region: n, country: "All", state_: "All" }))),
+      continents: ["Africa", "Americas", "Caribbean", "Europe"].map(n => ({
+        name: n,
+        n: this.orgs.filter(o => o.region === n).length,
+        select: () => this.setState({ region: n, country: "All", state_: "All" }),
+        bg: region === n ? "#E4F0EB" : "#FAF7F2",
+        border: region === n ? "#0F6E56" : "#D9D2C7"
+      })),
+      showCountries: region !== "All",
+      countries: countryNames.map(n => pill(n, country, () => this.setState({ country: n, state_: "All" }))),
+      showStates: country !== "All" && stateNames.length > 2,
+      states: stateNames.map(n => pill(n, state_, () => this.setState({ state_: n }))),
+      types: typeNames.map(n => ({ ...pill(n, type, () => this.setState({ type: n })), name: n === "All" ? "All" : n + "s" })),
+      visible: visible.map(o => ({ ...o, typeColor: o.type === "Member Chamber" ? "#0F6E56" : o.type === "Business Association" ? "#8A6E14" : "#6B6560" })),
+      count: visible.length
+    };
+  }
+}
+</script>
+</body>
+</html>

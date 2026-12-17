@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet data-dc-atomics>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<script src="./image-slot.js"></script>
+<style>
+body{margin:0;background:#FAF7F2;font-family:'Inter',-apple-system,sans-serif;color:#3D3A36}
+a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
+::placeholder{color:#6B6560}
+
+.nvg{position:relative}
+.nvg .nvm{display:none;position:absolute;top:100%;left:-18px;background:#FAF7F2;border:1px solid #D9D2C7;border-radius:8px;padding:10px 0;min-width:240px;box-shadow:0 10px 28px rgba(26,26,26,.14);flex-direction:column;z-index:70}
+.nvg:hover .nvm{display:flex}
+.nvm a{display:block;padding:8px 20px;font-size:14px;font-weight:400;color:#3D3A36;white-space:nowrap}
+.nvm a:hover{background:#F3E9D2;color:#0F6E56}
+</style>
+</helmet>
+<div style="min-width:1240px">
+<div data-screen-label="News ticker" style="display:flex;align-items:center;gap:16px;background:#1A1A1A;padding:9px 64px;font-size:13px">
+  <span style="font-size:10px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#b9985c;flex:none">News flash</span>
+  <span style="color:#FAF7F2">{{ tickerItem }}</span>
+  <div style="flex:1"></div>
+  <a href="IBCC News.dc.html" style="color:#b9985c;font-weight:500" style-hover="color:#FAF7F2">All news →</a>
+</div>
+<header style="display:flex;align-items:center;gap:32px;padding:14px 48px;background:#FAF7F2;border-bottom:1px solid #D9D2C7;position:relative;z-index:60">
+  <a href="IBCC Home.dc.html" style="font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:24px;letter-spacing:2px;color:#1A1A1A">IBCC</a>
+  <nav style="display:flex;gap:26px;flex:1;font-size:14px;font-weight:500;align-items:center">
+    <div class="nvg"><a href="IBCC Network.dc.html" style="display:inline-block;padding:8px 0 6px;color:#1A1A1A">Our Network <span style="font-size:10px;color:#6B6560">▾</span></a><div class="nvm"><a href="IBCC Network.dc.html#directory">Network Directory</a><a href="IBCC Network.dc.html#chapters">IBCC Chapters</a><a href="IBCC Corridors.dc.html">Global Business Corridors</a></div></div>
+    <div class="nvg"><a href="IBCC Trade.dc.html" style="display:inline-block;padding:8px 0 6px;color:#1A1A1A">Business &amp; Trade <span style="font-size:10px;color:#6B6560">▾</span></a><div class="nvm"><a href="IBCC Trade.dc.html">Trade &amp; Business Hub</a><a href="IBCC Market Entry.dc.html">Market Entry &amp; Export Support</a><a href="IBCC Trade Missions.dc.html">Trade Missions &amp; Delegations</a><a href="IBCC Investment.dc.html">Investment &amp; Capital</a><a href="IBCC Groups.dc.html">Business Sectors &amp; Groups</a></div></div>
+    <div class="nvg"><a href="IBCC Policy.dc.html" style="display:inline-block;padding:8px 0 6px;color:#1A1A1A">Policy &amp; Advocacy <span style="font-size:10px;color:#6B6560">▾</span></a><div class="nvm"><a href="IBCC Policy.dc.html">Overview</a><a href="IBCC Campaign Priorities.dc.html">Campaign Priorities</a><a href="IBCC Submissions.dc.html">Submissions &amp; Letters</a><a href="IBCC Data Lab.dc.html">Business Data Lab</a></div></div>
+    <div class="nvg"><a href="IBCC Conference.dc.html" style="display:inline-block;padding:8px 0 6px;color:#1A1A1A">Conference <span style="font-size:10px;color:#6B6560">▾</span></a><div class="nvm"><a href="IBCC Conference.dc.html">Overview</a><a href="IBCC Programme.dc.html">Programme</a><a href="IBCC Speakers.dc.html">Speakers</a><a href="IBCC Registration.dc.html">Registration</a><a href="IBCC Host City.dc.html">Host City</a><a href="IBCC Sponsorship.dc.html">Sponsorship</a></div></div>
+    <div class="nvg"><a href="IBCC Resources.dc.html" style="display:inline-block;padding:8px 0 6px;color:#1A1A1A">Resources <span style="font-size:10px;color:#6B6560">▾</span></a><div class="nvm"><a href="IBCC Resources.dc.html">Knowledge Hub</a><a href="IBCC Chamber Development.dc.html">Chamber Development</a><a href="IBCC Investment.dc.html">Funding &amp; Opportunities</a><a href="IBCC Jobs.dc.html">Job Board</a><a href="IBCC News.dc.html">News &amp; Insights</a></div></div>
+    <div class="nvg"><a href="IBCC About.dc.html" style="display:inline-block;padding:8px 0 6px;color:#1A1A1A">About <span style="font-size:10px;color:#6B6560">▾</span></a><div class="nvm"><a href="IBCC About.dc.html">About IBCC</a><a href="IBCC Strategic Plan.dc.html">Strategic Plan</a><a href="IBCC Governance.dc.html">Governance</a><a href="IBCC Jobs.dc.html">Careers</a><a href="IBCC Contact.dc.html">Contact</a></div></div>
+  </nav>
+  <a href="IBCC Membership.dc.html" style="background:#b9985c;color:#1A1A1A;font-size:14px;font-weight:500;padding:12px 22px;border-radius:6px;white-space:nowrap" style-hover="background:#8A6E14;color:#FAF7F2">Become a Member</a>
+</header>
+
+<section data-screen-label="Hero" style="position:relative;height:620px;background:#1A1A1A">
+  <div style="position:absolute;inset:0;opacity:{{ heroOp0 }};transition:opacity 1.2s"><image-slot id="home-hero-1" shape="rect" placeholder="Hero 1 — plenary, warm editorial light" style="position:absolute;inset:0;width:100%;height:100%"></image-slot></div>
+  <div style="position:absolute;inset:0;opacity:{{ heroOp1 }};transition:opacity 1.2s;pointer-events:none"><image-slot id="home-hero-2" shape="rect" placeholder="Hero 2 — delegation handshake" style="position:absolute;inset:0;width:100%;height:100%"></image-slot></div>
+  <div style="position:absolute;inset:0;opacity:{{ heroOp2 }};transition:opacity 1.2s;pointer-events:none"><image-slot id="home-hero-3" shape="rect" placeholder="Hero 3 — host-city skyline" style="position:absolute;inset:0;width:100%;height:100%"></image-slot></div>
+  <div style="position:absolute;inset:0;background:linear-gradient(90deg,rgba(26,26,26,.75) 0%,rgba(26,26,26,.45) 55%,rgba(26,26,26,.12) 100%);pointer-events:none"></div>
+  <div style="position:absolute;inset:0;display:flex;align-items:center;padding:0 64px;pointer-events:none">
+    <div style="max-width:680px;display:flex;flex-direction:column;gap:24px">
+      <div style="font-size:12px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#b9985c">A chamber of chambers</div>
+      <h1 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:54px;line-height:1.15;color:#FAF7F2">The global federation of Black chambers of commerce.</h1>
+      <p style="margin:0;font-size:17px;line-height:1.7;color:#FAF7F2;max-width:540px">One membership, every market: members of any chamber in the network gain introductions, market advice, and trusted contacts in every other member territory.</p>
+      <div style="display:flex;gap:16px;pointer-events:auto">
+        <a href="IBCC Membership.dc.html" style="background:#b9985c;color:#1A1A1A;font-size:15px;font-weight:500;padding:14px 28px;border-radius:6px" style-hover="background:#8A6E14;color:#FAF7F2">Become a Member</a>
+        <a href="IBCC Conference.dc.html" style="border:1px solid #FAF7F2;color:#FAF7F2;font-size:15px;font-weight:500;padding:13px 27px;border-radius:6px" style-hover="border-color:#b9985c;color:#b9985c">Attend the Conference</a>
+      </div>
+    </div>
+  </div>
+  <div style="position:absolute;right:64px;bottom:24px;display:flex;gap:8px">
+    <sc-for list="{{ heroDots }}" as="d" hint-placeholder-count="3">
+      <button onClick="{{ d.go }}" style="width:10px;height:10px;border-radius:50%;border:1px solid #FAF7F2;background:{{ d.bg }};cursor:pointer;padding:0"></button>
+    </sc-for>
+  </div>
+</section>
+
+<section data-screen-label="Audience router" style="padding:56px 64px;background:#FAF7F2">
+  <div style="display:flex;align-items:center;gap:24px;margin-bottom:24px">
+    <div style="font-family:'Playfair Display',Georgia,serif;font-weight:500;font-size:24px;color:#1A1A1A">I am a…</div>
+    <div style="flex:1;height:1px;background:#D9D2C7"></div>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:20px">
+    <a href="IBCC Membership.dc.html" style="display:flex;flex-direction:column;gap:10px;border:1px solid #D9D2C7;border-radius:8px;padding:24px;color:#3D3A36" style-hover="border-color:#0F6E56">
+      <div style="font-family:'Playfair Display',Georgia,serif;font-weight:500;font-size:20px;color:#1A1A1A">Chamber President</div>
+      <div style="font-size:13px;color:#6B6560;line-height:1.6">Why federate, and what membership delivers.</div>
+      <div style="color:#0F6E56;font-size:13px;font-weight:500">What we offer →</div>
+    </a>
+    <a href="IBCC Membership.dc.html" style="display:flex;flex-direction:column;gap:10px;border:1px solid #D9D2C7;border-radius:8px;padding:24px;color:#3D3A36" style-hover="border-color:#0F6E56">
+      <div style="font-family:'Playfair Display',Georgia,serif;font-weight:500;font-size:20px;color:#1A1A1A">Business Association</div>
+      <div style="font-size:13px;color:#6B6560;line-height:1.6">Affiliate membership for Black business associations.</div>
+      <div style="color:#0F6E56;font-size:13px;font-weight:500">Affiliate membership →</div>
+    </a>
+    <a href="IBCC Conference.dc.html" style="display:flex;flex-direction:column;gap:10px;border:1px solid #D9D2C7;border-radius:8px;padding:24px;color:#3D3A36" style-hover="border-color:#0F6E56">
+      <div style="font-family:'Playfair Display',Georgia,serif;font-weight:500;font-size:20px;color:#1A1A1A">Sponsor or Partner</div>
+      <div style="font-size:13px;color:#6B6560;line-height:1.6">Reach the leaders of Black commerce in one room.</div>
+      <div style="color:#0F6E56;font-size:13px;font-weight:500">Sponsorship →</div>
+    </a>
+    <a href="IBCC Contact.dc.html" style="display:flex;flex-direction:column;gap:10px;border:1px solid #D9D2C7;border-radius:8px;padding:24px;color:#3D3A36" style-hover="border-color:#0F6E56">
+      <div style="font-family:'Playfair Display',Georgia,serif;font-weight:500;font-size:20px;color:#1A1A1A">Media</div>
+      <div style="font-size:13px;color:#6B6560;line-height:1.6">Coverage resources and press contacts.</div>
+      <div style="color:#0F6E56;font-size:13px;font-weight:500">Press room →</div>
+    </a>
+  </div>
+</section>
+
+<section data-screen-label="Service tiles" style="padding:80px 64px;background:#F3E9D2">
+  <h2 style="margin:0 0 40px;font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:38px;color:#1A1A1A">What can we do to help?</h2>
+  <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:16px">
+    <sc-for list="{{ services }}" as="s" hint-placeholder-count="8">
+      <a href="{{ s.href }}" style="display:flex;flex-direction:column;gap:8px;border:1px solid #D9D2C7;border-radius:8px;padding:22px;background:#FAF7F2;color:#3D3A36" style-hover="border-color:#0F6E56">
+        <div style="font-size:15px;font-weight:500;color:#1A1A1A">{{ s.title }}</div>
+        <div style="font-size:13px;color:#6B6560;line-height:1.6">{{ s.desc }}</div>
+      </a>
+    </sc-for>
+  </div>
+</section>
+
+<section data-screen-label="Stats + pillars" style="padding:80px 64px 0;background:#FAF7F2">
+  <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:32px;padding-bottom:64px;border-bottom:1px solid #D9D2C7">
+    <div style="text-align:center;display:flex;flex-direction:column;gap:8px">
+      <div style="font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:56px;color:#1A1A1A">{{ statChambers }}</div>
+      <div style="font-size:13px;color:#6B6560">Member chambers</div>
+    </div>
+    <div style="text-align:center;display:flex;flex-direction:column;gap:8px">
+      <div style="font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:56px;color:#1A1A1A">{{ statCountries }}</div>
+      <div style="font-size:13px;color:#6B6560">Countries</div>
+    </div>
+    <div style="text-align:center;display:flex;flex-direction:column;gap:8px">
+      <div style="font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:56px;color:#1A1A1A">{{ statBusinesses }}</div>
+      <div style="font-size:13px;color:#6B6560">Businesses represented</div>
+    </div>
+    <div style="text-align:center;display:flex;flex-direction:column;gap:8px">
+      <div style="font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:56px;color:#1A1A1A">{{ statDelegates }}</div>
+      <div style="font-size:13px;color:#6B6560">Annual delegates</div>
+    </div>
+  </div>
+  <div style="padding:80px 0 96px">
+    <div style="font-size:12px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#8A6E14;margin-bottom:16px">What we do</div>
+    <h2 style="margin:0 0 48px;font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:38px;line-height:1.2;color:#1A1A1A;max-width:620px">Three commitments to every member.</h2>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:24px">
+      <div style="border:1px solid #D9D2C7;border-radius:8px;padding:32px;display:flex;flex-direction:column;gap:14px">
+        <div style="font-family:'Playfair Display',Georgia,serif;font-weight:500;font-size:24px;color:#1A1A1A">Convene</div>
+        <p style="margin:0;font-size:15px;line-height:1.7">The Annual Black Chamber Conference and year-round leadership forums bring chamber executives to one table.</p>
+      </div>
+      <div style="border:1px solid #D9D2C7;border-radius:8px;padding:32px;display:flex;flex-direction:column;gap:14px">
+        <div style="font-family:'Playfair Display',Georgia,serif;font-weight:500;font-size:24px;color:#1A1A1A">Connect</div>
+        <p style="margin:0;font-size:15px;line-height:1.7">Reciprocal access moves business between member chambers on every continent.</p>
+      </div>
+      <div style="border:1px solid #D9D2C7;border-radius:8px;padding:32px;display:flex;flex-direction:column;gap:14px">
+        <div style="font-family:'Playfair Display',Georgia,serif;font-weight:500;font-size:24px;color:#1A1A1A">Champion</div>
+        <p style="margin:0;font-size:15px;line-height:1.7">One collective voice for Black enterprise on climate, tariffs, labour, and immigration.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section data-screen-label="Network preview" style="padding:96px 64px;background:#E4F0EB">
+  <div style="display:flex;align-items:flex-end;justify-content:space-between;margin-bottom:40px;gap:32px">
+    <div>
+      <div style="font-size:12px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#0F6E56;margin-bottom:16px">Our network</div>
+      <h2 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:38px;line-height:1.2;color:#1A1A1A">One World. One Network.</h2>
+    </div>
+    <a href="IBCC Network.dc.html" style="flex:none;border:1px solid #0F6E56;color:#0F6E56;font-size:15px;font-weight:500;padding:13px 27px;border-radius:6px" style-hover="border-color:#085041;color:#085041">Explore Our Network</a>
+  </div>
+  <div style="border:1px solid #D9D2C7;border-radius:8px;overflow:hidden;height:320px;background:#FAF7F2">
+    <image-slot id="home-map" shape="rect" placeholder="World map — click a region to see its chambers (interactive on the Network page)"></image-slot>
+  </div>
+  <div style="display:flex;gap:10px;margin-top:20px">
+    <a href="IBCC Network.dc.html" style="border:1px solid #D9D2C7;border-radius:999px;padding:8px 20px;font-size:14px;font-weight:500;color:#3D3A36" style-hover="border-color:#0F6E56;color:#0F6E56">Africa</a>
+    <a href="IBCC Network.dc.html" style="border:1px solid #D9D2C7;border-radius:999px;padding:8px 20px;font-size:14px;font-weight:500;color:#3D3A36" style-hover="border-color:#0F6E56;color:#0F6E56">Americas</a>
+    <a href="IBCC Network.dc.html" style="border:1px solid #D9D2C7;border-radius:999px;padding:8px 20px;font-size:14px;font-weight:500;color:#3D3A36" style-hover="border-color:#0F6E56;color:#0F6E56">Caribbean</a>
+    <a href="IBCC Network.dc.html" style="border:1px solid #D9D2C7;border-radius:999px;padding:8px 20px;font-size:14px;font-weight:500;color:#3D3A36" style-hover="border-color:#0F6E56;color:#0F6E56">Europe</a>
+  </div>
+</section>
+
+<section data-screen-label="Conference banner" style="padding:88px 64px;background:#FAF7F2;border-bottom:1px solid #D9D2C7">
+  <div style="display:flex;align-items:center;gap:64px">
+    <div style="flex:1;display:flex;flex-direction:column;gap:18px">
+      <div style="display:flex;gap:12px;align-items:center">
+        <div style="font-size:12px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#8A6E14">Flagship event</div>
+        <span style="font-size:11px;font-weight:500;border:1px solid #b9985c;color:#8A6E14;border-radius:999px;padding:2px 10px">Host city: confirm Friday</span>
+      </div>
+      <h2 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:38px;line-height:1.2;color:#1A1A1A">Annual Black Chamber Conference <span style="color:#8A6E14">2026</span></h2>
+      <div style="font-size:17px;color:#3D3A36">{{ confCity }} · {{ confDates }}</div>
+      <p style="margin:0;font-size:17px;line-height:1.7;color:#6B6560;max-width:480px">Where the leaders of Black commerce meet — every global Black chamber, in one place, for the first time.</p>
+      <div style="display:flex;gap:20px;align-items:center;margin-top:6px">
+        <a href="IBCC Conference.dc.html" style="background:#b9985c;color:#1A1A1A;font-size:15px;font-weight:500;padding:14px 28px;border-radius:6px" style-hover="background:#8A6E14;color:#FAF7F2">Register Your Delegation</a>
+        <a href="IBCC Conference.dc.html" style="font-size:15px;font-weight:500">Explore the conference →</a>
+      </div>
+    </div>
+    <div style="width:460px;height:300px;border-radius:8px;overflow:hidden;flex:none">
+      <image-slot id="home-conf" shape="rect" placeholder="Conference flyer image"></image-slot>
+    </div>
+  </div>
+</section>
+
+<section data-screen-label="Latest news" style="padding:88px 64px;background:#FAF7F2">
+  <div style="display:flex;align-items:flex-end;justify-content:space-between;margin-bottom:40px">
+    <h2 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:38px;color:#1A1A1A">News &amp; insights</h2>
+    <a href="IBCC News.dc.html" style="font-size:15px;font-weight:500">All news →</a>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:20px">
+    <sc-for list="{{ news }}" as="n" hint-placeholder-count="4">
+      <a href="IBCC News.dc.html" style="display:flex;flex-direction:column;border:1px solid #D9D2C7;border-radius:8px;overflow:hidden;color:#3D3A36" style-hover="border-color:#0F6E56">
+        <div style="height:150px"><image-slot id="{{ n.slot }}" shape="rect" placeholder="Article photo"></image-slot></div>
+        <div style="padding:20px;display:flex;flex-direction:column;gap:8px">
+          <div style="font-size:11px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#8A6E14">{{ n.cat }}</div>
+          <div style="font-family:'Playfair Display',Georgia,serif;font-weight:500;font-size:18px;line-height:1.3;color:#1A1A1A">{{ n.title }}</div>
+          <div style="font-size:13px;color:#6B6560">{{ n.date }}</div>
+        </div>
+      </a>
+    </sc-for>
+  </div>
+</section>
+
+<section data-screen-label="Sponsors + testimonial" style="padding:80px 64px;background:#F3E9D2">
+  <div style="display:flex;gap:80px;align-items:flex-start">
+    <div style="flex:1">
+      <div style="font-size:12px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#8A6E14;margin-bottom:24px">Patrons &amp; sponsors</div>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:14px">
+        <div style="height:72px;border:1px solid #D9D2C7;border-radius:8px;overflow:hidden;background:#FAF7F2"><image-slot id="spon-1" shape="rect" placeholder="Sponsor logo"></image-slot></div>
+        <div style="height:72px;border:1px solid #D9D2C7;border-radius:8px;overflow:hidden;background:#FAF7F2"><image-slot id="spon-2" shape="rect" placeholder="Sponsor logo"></image-slot></div>
+        <div style="height:72px;border:1px solid #D9D2C7;border-radius:8px;overflow:hidden;background:#FAF7F2"><image-slot id="spon-3" shape="rect" placeholder="Sponsor logo"></image-slot></div>
+        <div style="height:72px;border:1px solid #D9D2C7;border-radius:8px;overflow:hidden;background:#FAF7F2"><image-slot id="spon-4" shape="rect" placeholder="Sponsor logo"></image-slot></div>
+        <div style="height:72px;border:1px solid #D9D2C7;border-radius:8px;overflow:hidden;background:#FAF7F2"><image-slot id="spon-5" shape="rect" placeholder="Sponsor logo"></image-slot></div>
+        <div style="height:72px;border:1px solid #D9D2C7;border-radius:8px;overflow:hidden;background:#FAF7F2"><image-slot id="spon-6" shape="rect" placeholder="Sponsor logo"></image-slot></div>
+      </div>
+    </div>
+    <div style="flex:1;display:flex;flex-direction:column;gap:24px">
+      <div style="font-size:12px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#8A6E14">From the network</div>
+      <blockquote style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:500;font-size:26px;line-height:1.45;color:#1A1A1A">"Member testimonial — a chamber president on what reciprocal access delivered."</blockquote>
+      <div style="display:flex;align-items:center;gap:14px">
+        <div style="width:48px;height:48px;border-radius:50%;overflow:hidden;flex:none"><image-slot id="testi-1" shape="circle" placeholder="Portrait"></image-slot></div>
+        <div>
+          <div style="font-size:14px;font-weight:500;color:#1A1A1A">Name</div>
+          <div style="font-size:13px;color:#6B6560">President, member chamber</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section data-screen-label="Magazine + newsletter" style="padding:72px 64px;background:#FAF7F2;border-top:1px solid #D9D2C7;display:flex;gap:64px;align-items:center">
+  <div style="flex:1;display:flex;gap:24px;align-items:center">
+    <div style="width:120px;height:160px;border-radius:6px;overflow:hidden;flex:none;border:1px solid #D9D2C7"><image-slot id="mag-cover" shape="rect" placeholder="Magazine cover"></image-slot></div>
+    <div>
+      <div style="font-size:12px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#8A6E14;margin-bottom:8px">Member magazine</div>
+      <h2 style="margin:0 0 8px;font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:24px;color:#1A1A1A">The IBCC member magazine, bi-monthly.</h2>
+      <a href="IBCC News.dc.html" style="font-size:14px;font-weight:500">Read the latest issue →</a>
+    </div>
+  </div>
+  <div style="flex:1;display:flex;flex-direction:column;gap:16px">
+    <div>
+      <h2 style="margin:0 0 6px;font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:24px;color:#1A1A1A">Briefings for chamber leaders.</h2>
+      <p style="margin:0;font-size:14px;color:#6B6560">A short monthly note on the network, the conference, and Black economies worldwide.</p>
+    </div>
+    <div style="display:flex;gap:12px">
+      <input type="email" placeholder="Work email" style="border:1px solid #D9D2C7;border-radius:6px;padding:12px 16px;font-size:15px;font-family:'Inter',sans-serif;background:transparent;color:#3D3A36;flex:1;outline:none">
+      <button style="background:#1A1A1A;color:#FAF7F2;font-size:15px;font-weight:500;padding:12px 24px;border-radius:6px;border:none;cursor:pointer;font-family:'Inter',sans-serif" style-hover="background:#3D3A36">Subscribe</button>
+    </div>
+  </div>
+</section>
+
+<footer style="background:#1A1A1A;padding:72px 64px 40px">
+  <div style="display:flex;gap:80px;padding-bottom:56px;border-bottom:1px solid rgba(250,247,242,.18)">
+    <div style="max-width:300px;display:flex;flex-direction:column;gap:12px">
+      <div style="font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:22px;color:#FAF7F2;line-height:1.3">International Black Chamber of Commerce</div>
+      <div style="font-size:11px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#b9985c">One World. One Network.</div>
+    </div>
+    <div style="display:flex;gap:56px;flex:1;justify-content:flex-end">
+      <div style="display:flex;flex-direction:column;gap:12px;font-size:14px">
+        <div style="font-size:12px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#6B6560">Federation</div>
+        <a href="IBCC Network.dc.html" style="color:#B8B2A8" style-hover="color:#FAF7F2">Our Network</a>
+        <a href="IBCC Membership.dc.html" style="color:#B8B2A8" style-hover="color:#FAF7F2">What We Offer</a>
+        <a href="IBCC About.dc.html" style="color:#B8B2A8" style-hover="color:#FAF7F2">About</a>
+        <a href="IBCC Groups.dc.html" style="color:#B8B2A8" style-hover="color:#FAF7F2">Business Sectors &amp; Groups</a>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:12px;font-size:14px">
+        <div style="font-size:12px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#6B6560">Programs</div>
+        <a href="IBCC Conference.dc.html" style="color:#B8B2A8" style-hover="color:#FAF7F2">Conference</a>
+        <a href="IBCC Policy.dc.html" style="color:#B8B2A8" style-hover="color:#FAF7F2">Policy &amp; Campaigns</a>
+        <a href="IBCC Trade.dc.html" style="color:#B8B2A8" style-hover="color:#FAF7F2">Trade &amp; Services</a>
+        <a href="IBCC Investment.dc.html" style="color:#B8B2A8" style-hover="color:#FAF7F2">Investment &amp; Capital</a>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:12px;font-size:14px">
+        <div style="font-size:12px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#6B6560">Connect</div>
+        <a href="IBCC Jobs.dc.html" style="color:#B8B2A8" style-hover="color:#FAF7F2">Job Board</a>
+        <a href="IBCC Resources.dc.html" style="color:#B8B2A8" style-hover="color:#FAF7F2">Resources</a>
+        <a href="IBCC News.dc.html" style="color:#B8B2A8" style-hover="color:#FAF7F2">News &amp; Insights</a>
+        <a href="IBCC Contact.dc.html" style="color:#B8B2A8" style-hover="color:#FAF7F2">Contact</a>
+      </div>
+    </div>
+  </div>
+  <div style="display:flex;justify-content:space-between;padding-top:28px;font-size:13px;color:#6B6560">
+    <div>© 2026 International Black Chamber of Commerce</div>
+    <div style="display:flex;gap:24px">
+      <a href="#" style="color:#6B6560" style-hover="color:#B8B2A8">Privacy Policy</a>
+      <a href="#" style="color:#6B6560" style-hover="color:#B8B2A8">Terms</a>
+      <a href="#" style="color:#6B6560" style-hover="color:#B8B2A8">Charter</a>
+    </div>
+  </div>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{
+  &quot;confCity&quot;: {&quot;editor&quot;: &quot;text&quot;, &quot;default&quot;: &quot;Jamaica&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Conference&quot;},
+  &quot;confDates&quot;: {&quot;editor&quot;: &quot;text&quot;, &quot;default&quot;: &quot;Dates to be confirmed&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Conference&quot;},
+  &quot;statChambers&quot;: {&quot;editor&quot;: &quot;text&quot;, &quot;default&quot;: &quot;24&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Footprint stats&quot;},
+  &quot;statCountries&quot;: {&quot;editor&quot;: &quot;text&quot;, &quot;default&quot;: &quot;12&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Footprint stats&quot;},
+  &quot;statBusinesses&quot;: {&quot;editor&quot;: &quot;text&quot;, &quot;default&quot;: &quot;30,000+&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Footprint stats&quot;},
+  &quot;statDelegates&quot;: {&quot;editor&quot;: &quot;text&quot;, &quot;default&quot;: &quot;500&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Footprint stats&quot;}
+}">
+class Component extends DCLogic {
+  state = { hero: 0, tick: 0 };
+  tickerItems = [
+    "IBCC statement on tariff changes affecting cross-border Black trade",
+    "Membership applications now open — free first year for member chambers",
+    "First Annual Black Chamber Conference: Jamaica announced as host"
+  ];
+  componentDidMount() {
+    this.heroTimer = setInterval(() => this.setState(s => ({ hero: (s.hero + 1) % 3 })), 6000);
+    this.tickTimer = setInterval(() => this.setState(s => ({ tick: (s.tick + 1) % this.tickerItems.length })), 5000);
+  }
+  componentWillUnmount() { clearInterval(this.heroTimer); clearInterval(this.tickTimer); }
+  renderVals() {
+    const h = this.state.hero;
+    return {
+      tickerItem: this.tickerItems[this.state.tick],
+      heroOp0: h === 0 ? 1 : 0, heroOp1: h === 1 ? 1 : 0, heroOp2: h === 2 ? 1 : 0,
+      heroDots: [0, 1, 2].map(i => ({ go: () => this.setState({ hero: i }), bg: i === h ? "#FAF7F2" : "transparent" })),
+      statChambers: this.props.statChambers ?? "24",
+      statCountries: this.props.statCountries ?? "12",
+      statBusinesses: this.props.statBusinesses ?? "30,000+",
+      statDelegates: this.props.statDelegates ?? "500",
+      confCity: this.props.confCity ?? "Jamaica",
+      confDates: this.props.confDates ?? "Dates to be confirmed",
+      services: [
+        { title: "Make connections", desc: "Reciprocal introductions across every member territory.", href: "IBCC Network.dc.html" },
+        { title: "Access finance", desc: "Participating banks and Black-owned institutions.", href: "IBCC Investment.dc.html" },
+        { title: "Win contracts", desc: "Procurement hub for members.", href: "IBCC Membership.dc.html" },
+        { title: "Trade internationally", desc: "Documentation, training, and trade missions.", href: "IBCC Trade.dc.html" },
+        { title: "Grow your skills", desc: "Skills and employment hub.", href: "IBCC Membership.dc.html" },
+        { title: "Get business advice", desc: "Ask the Expert and information services.", href: "IBCC Membership.dc.html" },
+        { title: "Find talent", desc: "The chamber-sector job board.", href: "IBCC Jobs.dc.html" },
+        { title: "Raise your profile", desc: "Member spotlights and the magazine.", href: "IBCC News.dc.html" }
+      ],
+      news: [
+        { slot: "news-1", cat: "Announcements", title: "IBCC welcomes three founding member chambers", date: "June 2026" },
+        { slot: "news-2", cat: "Chamber spotlights", title: "Spotlight: the chamber connecting Lagos to the world", date: "July 2026" },
+        { slot: "news-3", cat: "Conference news", title: "Jamaica named first conference host", date: "August 2026" },
+        { slot: "news-4", cat: "Research", title: "The State of the Global African Diaspora Economy 2026", date: "May 2026" }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>

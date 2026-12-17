@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet data-dc-atomics>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FAF7F2;font-family:'Inter',-apple-system,sans-serif;color:#3D3A36}
+a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
+::placeholder{color:#6B6560}
+.nvg{position:relative}
+.nvg .nvm{display:none;position:absolute;top:100%;left:-18px;background:#FAF7F2;border:1px solid #D9D2C7;border-radius:8px;padding:10px 0;min-width:240px;box-shadow:0 10px 28px rgba(26,26,26,.14);flex-direction:column;z-index:70}
+.nvg:hover .nvm{display:flex}
+.nvm a{display:block;padding:8px 20px;font-size:14px;font-weight:400;color:#3D3A36;white-space:nowrap}
+.nvm a:hover{background:#F3E9D2;color:#0F6E56}
+</style>
+</helmet>
+<div style="min-width:1240px">
+<header style="display:flex;align-items:center;gap:32px;padding:14px 48px;background:#FAF7F2;border-bottom:1px solid #D9D2C7;position:relative;z-index:60">
+  <a href="IBCC Home.dc.html" style="font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:24px;letter-spacing:2px;color:#1A1A1A">IBCC</a>
+  <nav style="display:flex;gap:26px;flex:1;font-size:14px;font-weight:500;align-items:center">
+    <div class="nvg"><a href="IBCC Network.dc.html" style="display:inline-block;padding:8px 0 6px;color:#1A1A1A">Our Network <span style="font-size:10px;color:#6B6560">▾</span></a><div class="nvm"><a href="IBCC Network.dc.html#directory">Network Directory</a><a href="IBCC Chapters.dc.html">IBCC Chapters</a><a href="IBCC Corridors.dc.html">Global Business Corridors</a></div></div>
+    <div class="nvg"><a href="IBCC Trade.dc.html" style="display:inline-block;padding:8px 0 6px;color:#1A1A1A">Business &amp; Trade <span style="font-size:10px;color:#6B6560">▾</span></a><div class="nvm"><a href="IBCC Trade.dc.html">Trade &amp; Business Hub</a><a href="IBCC Market Entry.dc.html">Market Entry &amp; Export Support</a><a href="IBCC Trade Missions.dc.html">Trade Missions &amp; Delegations</a><a href="IBCC Investment.dc.html">Investment &amp; Capital</a><a href="IBCC Groups.dc.html">Business Sectors &amp; Groups</a></div></div>
+    <div class="nvg"><a href="IBCC Policy.dc.html" style="display:inline-block;padding:8px 0 6px;color:#1A1A1A">Policy &amp; Advocacy <span style="font-size:10px;color:#6B6560">▾</span></a><div class="nvm"><a href="IBCC Policy.dc.html">Overview</a><a href="IBCC Campaign Priorities.dc.html">Campaign Priorities</a><a href="IBCC Submissions.dc.html">Submissions &amp; Letters</a><a href="IBCC Data Lab.dc.html">Business Data Lab</a></div></div>
+    <div class="nvg"><a href="IBCC Conference.dc.html" style="display:inline-block;padding:8px 0 6px;color:#0F6E56;border-bottom:2px solid #0F6E56">Conference <span style="font-size:10px;color:#6B6560">▾</span></a><div class="nvm"><a href="IBCC Conference.dc.html">Overview</a><a href="IBCC Programme.dc.html">Programme</a><a href="IBCC Speakers.dc.html">Speakers</a><a href="IBCC Registration.dc.html">Registration</a><a href="IBCC Host City.dc.html">Host City</a><a href="IBCC Sponsorship.dc.html">Sponsorship</a></div></div>
+    <div class="nvg"><a href="IBCC Resources.dc.html" style="display:inline-block;padding:8px 0 6px;color:#1A1A1A">Resources <span style="font-size:10px;color:#6B6560">▾</span></a><div class="nvm"><a href="IBCC Resources.dc.html">Knowledge Hub</a><a href="IBCC Chamber Development.dc.html">Chamber Development</a><a href="IBCC Investment.dc.html">Funding &amp; Opportunities</a><a href="IBCC Jobs.dc.html">Job Board</a><a href="IBCC News.dc.html">News &amp; Insights</a></div></div>
+    <div class="nvg"><a href="IBCC About.dc.html" style="display:inline-block;padding:8px 0 6px;color:#1A1A1A">About <span style="font-size:10px;color:#6B6560">▾</span></a><div class="nvm"><a href="IBCC About.dc.html">About IBCC</a><a href="IBCC Strategic Plan.dc.html">Strategic Plan</a><a href="IBCC Governance.dc.html">Governance</a><a href="IBCC Jobs.dc.html">Careers</a><a href="IBCC Contact.dc.html">Contact</a></div></div>
+  </nav>
+  <a href="IBCC Membership.dc.html" style="background:#b9985c;color:#1A1A1A;font-size:14px;font-weight:500;padding:12px 22px;border-radius:6px;white-space:nowrap" style-hover="background:#8A6E14;color:#FAF7F2">Become a Member</a>
+</header>
+
+<section data-screen-label="Header" style="padding:96px 64px 56px;background:#FAF7F2">
+  <div style="max-width:760px;display:flex;flex-direction:column;gap:20px">
+    <div style="font-size:12px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#0F6E56">Registration · {{ confCity }} · {{ confDates }}</div>
+    <h1 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:52px;line-height:1.15;color:#1A1A1A">Take your seat at the table.</h1>
+    <p style="margin:0;font-size:17px;line-height:1.8;max-width:640px">For chamber leaders and their delegations, the businesses they serve, and the partners investing in Black economies.</p>
+    <p style="margin:0;font-size:13px;color:#6B6560">{{ regStatusLine }}</p>
+  </div>
+</section>
+
+<section data-screen-label="Attending as what" style="padding:56px 64px;background:#FAF7F2;border-top:1px solid #D9D2C7">
+  <h2 style="margin:0 0 12px;font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:32px;color:#1A1A1A">Who is attending as what</h2>
+  <p style="margin:0 0 32px;font-size:15px;color:#6B6560;max-width:640px">Four attendee types, two registration paths. Getting this right before registering is what prevents a chamber sending someone who arrives unable to vote.</p>
+  <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:20px">
+    <div style="border:1px solid #0F6E56;border-radius:8px;padding:26px;background:#E4F0EB;display:flex;flex-direction:column;gap:8px">
+      <div style="font-family:'Playfair Display',Georgia,serif;font-weight:500;font-size:20px;color:#1A1A1A">Voting delegate</div>
+      <div style="font-size:14px;line-height:1.7;color:#3D3A36">Accredited by a Member Chamber to represent it in federation business. Requires accreditation before the deadline below.</div>
+    </div>
+    <div style="border:1px solid #D9D2C7;border-radius:8px;padding:26px;display:flex;flex-direction:column;gap:8px">
+      <div style="font-family:'Playfair Display',Georgia,serif;font-weight:500;font-size:20px;color:#1A1A1A">Chamber attendee</div>
+      <div style="font-size:14px;line-height:1.7;color:#6B6560">Staff or board of a member chamber, attending without a vote.</div>
+    </div>
+    <div style="border:1px solid #D9D2C7;border-radius:8px;padding:26px;display:flex;flex-direction:column;gap:8px">
+      <div style="font-family:'Playfair Display',Georgia,serif;font-weight:500;font-size:20px;color:#1A1A1A">Business delegate</div>
+      <div style="font-size:14px;line-height:1.7;color:#6B6560">A business attending, typically through its local chamber's delegation.</div>
+    </div>
+    <div style="border:1px solid #D9D2C7;border-radius:8px;padding:26px;display:flex;flex-direction:column;gap:8px">
+      <div style="font-family:'Playfair Display',Georgia,serif;font-weight:500;font-size:20px;color:#1A1A1A">Observer</div>
+      <div style="font-size:14px;line-height:1.7;color:#6B6560">Affiliate, affiliate chamber, corporate member, or guest. Federation business is members-only; observers attend the open programme.</div>
+    </div>
+  </div>
+</section>
+
+<sc-if value="{{ showRates }}" hint-placeholder-val="{{ false }}">
+  <section data-screen-label="Rates" style="padding:80px 64px;background:#FAF7F2;border-top:1px solid #D9D2C7">
+    <h2 style="margin:0 0 12px;font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:38px;color:#1A1A1A">Rates</h2>
+    <p style="margin:0 0 40px;font-size:15px;color:#6B6560;max-width:640px">Early rates until {{ earlyDeadline }}; standard rates until registration closes. Every pass includes all open sessions, materials, lunches, and receptions.</p>
+    <div style="display:flex;flex-direction:column;gap:20px">
+      <sc-for list="{{ rates }}" as="r">
+        <div style="border:1px solid {{ r.border }};border-radius:8px;padding:32px 40px;background:{{ r.bg }};display:flex;gap:48px;align-items:center">
+          <div style="flex:none;width:280px">
+            <div style="font-family:'Playfair Display',Georgia,serif;font-weight:500;font-size:24px;color:#1A1A1A">{{ r.name }}</div>
+            <div style="font-size:13px;color:#6B6560;margin-top:4px">{{ r.who }}</div>
+          </div>
+          <div style="flex:1;font-size:14px;line-height:1.7;color:#3D3A36">{{ r.includes }}</div>
+          <div style="flex:none;width:200px;text-align:right">
+            <div style="font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:30px;color:#1A1A1A">{{ r.early }}</div>
+            <div style="font-size:13px;color:#6B6560">early · {{ r.standard }} standard</div>
+          </div>
+        </div>
+      </sc-for>
+    </div>
+    <p style="margin:24px 0 0;font-size:14px;color:#6B6560">The member–non-member gap is a membership benefit, not a penalty — <a href="IBCC Membership.dc.html">apply for membership</a> and register at the member rate.</p>
+  </section>
+</sc-if>
+<sc-if value="{{ showRatesPending }}" hint-placeholder-val="{{ true }}">
+  <section data-screen-label="Rates pending" style="padding:64px;background:#FAF7F2;border-top:1px solid #D9D2C7">
+    <div style="border:1px solid #D9D2C7;border-radius:8px;padding:36px 44px;display:flex;align-items:center;gap:48px;max-width:1000px">
+      <div style="flex:1">
+        <h2 style="margin:0 0 8px;font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:28px;color:#1A1A1A">Rates publish soon.</h2>
+        <p style="margin:0;font-size:15px;line-height:1.7;color:#6B6560">Member and non-member rates, early and standard, with group rates for delegations — announced with the registration opening. Leave an email and we'll notify you the day they publish.</p>
+      </div>
+      <div style="display:flex;gap:12px;flex:none">
+        <input type="email" placeholder="Work email" style="border:1px solid #D9D2C7;border-radius:6px;padding:12px 16px;font-size:15px;font-family:'Inter',sans-serif;background:transparent;color:#3D3A36;width:240px;outline:none">
+        <button style="background:#1A1A1A;color:#FAF7F2;font-size:15px;font-weight:500;padding:12px 24px;border-radius:6px;border:none;cursor:pointer;font-family:'Inter',sans-serif" style-hover="background:#3D3A36">Notify me</button>
+      </div>
+    </div>
+  </section>
+</sc-if>
+
+<section data-screen-label="Accreditation" style="padding:80px 64px;background:#1A1A1A">
+  <div style="display:flex;gap:64px;align-items:flex-start">
+    <div style="flex:none;width:320px">
+      <div style="font-size:12px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#b9985c;margin-bottom:16px">For member chambers</div>
+      <h2 style="margin:0 0 16px;font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:34px;line-height:1.2;color:#FAF7F2">Delegate accreditation.</h2>
+      <p style="margin:0;font-size:14px;line-height:1.7;color:#B8B2A8">Accreditation closes {{ accreditationDeadline }} — before general registration — so credentials are verified ahead of travel.</p>
+    </div>
+    <div style="flex:1;display:grid;grid-template-columns:1fr 1fr;gap:20px;max-width:760px">
+      <div style="border:1px solid rgba(250,247,242,.2);border-radius:8px;padding:24px 28px">
+        <div style="font-size:13px;font-weight:500;color:#FAF7F2;margin-bottom:8px">Votes held</div>
+        <p style="margin:0;font-size:14px;line-height:1.7;color:#B8B2A8">One vote per Member Chamber, regardless of size or market — every chamber attends the assembly as an equal.</p>
+      </div>
+      <div style="border:1px solid rgba(250,247,242,.2);border-radius:8px;padding:24px 28px">
+        <div style="font-size:13px;font-weight:500;color:#FAF7F2;margin-bottom:8px">How to accredit</div>
+        <p style="margin:0;font-size:14px;line-height:1.7;color:#B8B2A8">The chamber names its voting representative in writing to the secretariat, signed by its president or board.</p>
+      </div>
+      <div style="border:1px solid rgba(250,247,242,.2);border-radius:8px;padding:24px 28px">
+        <div style="font-size:13px;font-weight:500;color:#FAF7F2;margin-bottom:8px">Documentation</div>
+        <p style="margin:0;font-size:14px;line-height:1.7;color:#B8B2A8">The accreditation letter and the representative's registration — nothing else. A template is provided on request.</p>
+      </div>
+      <div style="border:1px solid rgba(250,247,242,.2);border-radius:8px;padding:24px 28px">
+        <div style="font-size:13px;font-weight:500;color:#FAF7F2;margin-bottom:8px">Substitution</div>
+        <p style="margin:0;font-size:14px;line-height:1.7;color:#B8B2A8">A chamber may substitute its accredited representative up to the deadline by a fresh letter; after it, only with secretariat approval.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="register" data-screen-label="Register" style="padding:88px 64px;background:#FAF7F2">
+  <div style="display:flex;gap:80px;align-items:flex-start">
+    <div style="flex:1;max-width:440px">
+      <h2 style="margin:0 0 16px;font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:38px;color:#1A1A1A">Register</h2>
+      <p style="margin:0 0 16px;font-size:15px;line-height:1.8;color:#3D3A36">One form, only what's needed now — dietary, accessibility, and session details are collected closer to the event.</p>
+      <p style="margin:0;font-size:14px;line-height:1.7;color:#6B6560">Need a visa? Request the invitation letter here, in the form — it's issued within five business days and shouldn't wait for a separate enquiry. Travel guidance is on <a href="IBCC Host City.dc.html">Host City</a>.</p>
+    </div>
+    <div style="flex:1;max-width:560px;border:1px solid #D9D2C7;border-radius:8px;padding:40px;display:flex;flex-direction:column;gap:18px">
+      <label style="display:flex;flex-direction:column;gap:7px;font-size:13px;font-weight:500;color:#1A1A1A">Attending as
+        <select style="border:1px solid #D9D2C7;border-radius:6px;padding:12px 14px;font-size:15px;font-family:'Inter',sans-serif;background:transparent;color:#3D3A36;outline:none">
+          <option>Voting delegate — accredited by a Member Chamber</option>
+          <option>Chamber attendee — member chamber staff or board</option>
+          <option>Business delegate</option>
+          <option>Observer — affiliate, partner, corporate, or guest</option>
+        </select>
+      </label>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:18px">
+        <label style="display:flex;flex-direction:column;gap:7px;font-size:13px;font-weight:500;color:#1A1A1A">Name
+          <input type="text" placeholder="Full name" style="border:1px solid #D9D2C7;border-radius:6px;padding:12px 14px;font-size:15px;font-family:'Inter',sans-serif;background:transparent;color:#3D3A36;outline:none">
+        </label>
+        <label style="display:flex;flex-direction:column;gap:7px;font-size:13px;font-weight:500;color:#1A1A1A">Work email
+          <input type="email" placeholder="you@organisation.org" style="border:1px solid #D9D2C7;border-radius:6px;padding:12px 14px;font-size:15px;font-family:'Inter',sans-serif;background:transparent;color:#3D3A36;outline:none">
+        </label>
+      </div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:18px">
+        <label style="display:flex;flex-direction:column;gap:7px;font-size:13px;font-weight:500;color:#1A1A1A">Organisation &amp; role
+          <input type="text" placeholder="Organisation, title" style="border:1px solid #D9D2C7;border-radius:6px;padding:12px 14px;font-size:15px;font-family:'Inter',sans-serif;background:transparent;color:#3D3A36;outline:none">
+        </label>
+        <label style="display:flex;flex-direction:column;gap:7px;font-size:13px;font-weight:500;color:#1A1A1A">Chamber affiliation <span style="font-weight:400;color:#6B6560">(if any)</span>
+          <input type="text" placeholder="Member chamber name" style="border:1px solid #D9D2C7;border-radius:6px;padding:12px 14px;font-size:15px;font-family:'Inter',sans-serif;background:transparent;color:#3D3A36;outline:none">
+        </label>
+      </div>
+      <label style="display:flex;gap:10px;align-items:center;font-size:14px;color:#3D3A36;cursor:pointer">
+        <input type="checkbox" style="width:16px;height:16px;accent-color:#0F6E56">I need an invitation letter for a visa application
+      </label>
+      <label style="display:flex;flex-direction:column;gap:7px;font-size:13px;font-weight:500;color:#1A1A1A">Dietary or accessibility requirements <span style="font-weight:400;color:#6B6560">(optional)</span>
+        <input type="text" placeholder="Anything we should arrange" style="border:1px solid #D9D2C7;border-radius:6px;padding:12px 14px;font-size:15px;font-family:'Inter',sans-serif;background:transparent;color:#3D3A36;outline:none">
+      </label>
+      <button style="align-self:flex-start;background:#b9985c;color:#1A1A1A;font-size:15px;font-weight:500;padding:13px 26px;border-radius:6px;border:none;cursor:pointer;font-family:'Inter',sans-serif" style-hover="background:#8A6E14;color:#FAF7F2">Register</button>
+    </div>
+  </div>
+</section>
+
+<section data-screen-label="Delegations" style="padding:0 64px 72px;background:#FAF7F2">
+  <div style="border:1px solid #0F6E56;border-radius:8px;background:#E4F0EB;padding:36px 44px;display:flex;align-items:center;gap:48px">
+    <div style="flex:1">
+      <h2 style="margin:0 0 8px;font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:28px;color:#1A1A1A">Registering a delegation?</h2>
+      <p style="margin:0;font-size:15px;line-height:1.7;color:#3D3A36">Chambers travelling as a group register through the secretariat — one conversation covers the whole delegation, accreditation, and the group rate.</p>
+    </div>
+    <a href="IBCC Contact.dc.html" style="flex:none;border:1px solid #0F6E56;color:#0F6E56;font-size:15px;font-weight:500;padding:13px 27px;border-radius:6px" style-hover="border-color:#085041;color:#085041">Register a delegation</a>
+  </div>
+</section>
+
+<section data-screen-label="Included and policies" style="padding:0 64px 72px;background:#FAF7F2">
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:24px">
+    <div style="border:1px solid #D9D2C7;border-radius:8px;padding:32px 36px">
+      <div style="font-size:12px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#8A6E14;margin-bottom:16px">What is included</div>
+      <div style="display:flex;flex-direction:column;gap:8px;font-size:14px;line-height:1.7;color:#3D3A36">
+        <div>✓ All open sessions and materials</div>
+        <div>✓ Lunches and the welcome reception</div>
+        <div>✓ Closing gala and awards evening</div>
+        <div>✓ Delegation networking programme</div>
+        <div style="color:#6B6560">✗ Travel and accommodation — see <a href="IBCC Host City.dc.html">Host City</a> for flights, hotels, and the conference rate blocks</div>
+      </div>
+    </div>
+    <div style="border:1px solid #D9D2C7;border-radius:8px;padding:32px 36px">
+      <div style="font-size:12px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#8A6E14;margin-bottom:16px">Cancellation &amp; substitution</div>
+      <div style="display:flex;flex-direction:column;gap:10px;font-size:14px;line-height:1.7;color:#3D3A36">
+        <div><span style="font-weight:500;color:#1A1A1A">Substitution:</span> an organisation may substitute its attendee at any time at no charge — the seat belongs to the organisation, not the person.</div>
+        <div><span style="font-weight:500;color:#1A1A1A">Cancellation:</span> full refund until {{ refundDeadline }}; 50% thereafter until registration closes; no refund after close. Registration transfers to the next edition where a visa is refused.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section data-screen-label="Next steps" style="padding:0 64px 72px;background:#FAF7F2">
+  <div style="border-top:1px solid #D9D2C7;padding-top:28px;display:flex;gap:40px;font-size:14px;font-weight:500">
+    <a href="IBCC Host City.dc.html">Travel &amp; hotels — Host City →</a>
+    <a href="IBCC Programme.dc.html">The programme →</a>
+    <a href="IBCC Contact.dc.html">Registration queries — the secretariat →</a>
+  </div>
+</section>
+
+<footer style="background:#1A1A1A;padding:32px 64px;display:flex;justify-content:space-between;align-items:center;font-size:13px;color:#6B6560">
+  <div>© 2026 International Black Chamber of Commerce</div>
+  <div style="display:flex;gap:24px">
+    <a href="IBCC Home.dc.html" style="color:#B8B2A8" style-hover="color:#FAF7F2">Home</a>
+    <a href="IBCC Conference.dc.html" style="color:#B8B2A8" style-hover="color:#FAF7F2">Conference</a>
+    <a href="IBCC Contact.dc.html" style="color:#B8B2A8" style-hover="color:#FAF7F2">Contact</a>
+  </div>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{
+  &quot;ratesPublished&quot;: {&quot;editor&quot;: &quot;boolean&quot;, &quot;default&quot;: false, &quot;tsType&quot;: &quot;boolean&quot;, &quot;section&quot;: &quot;Rates&quot;},
+  &quot;regStatusLine&quot;: {&quot;editor&quot;: &quot;text&quot;, &quot;default&quot;: &quot;Registration opens with the published rates — leave an email below to be notified.&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Status&quot;},
+  &quot;earlyDeadline&quot;: {&quot;editor&quot;: &quot;text&quot;, &quot;default&quot;: &quot;[date]&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Rates&quot;},
+  &quot;accreditationDeadline&quot;: {&quot;editor&quot;: &quot;text&quot;, &quot;default&quot;: &quot;[date — before general registration closes]&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Accreditation&quot;},
+  &quot;refundDeadline&quot;: {&quot;editor&quot;: &quot;text&quot;, &quot;default&quot;: &quot;[date]&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Policies&quot;},
+  &quot;confDates&quot;: {&quot;editor&quot;: &quot;text&quot;, &quot;default&quot;: &quot;dates to be confirmed&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Conference&quot;}
+}">
+class Component extends DCLogic {
+  // Rates hidden until set — flip ratesPublished (Tweak) when they are.
+  rates = [
+    { name: "Member chamber", who: "Voting delegates, chamber attendees, and business delegates of member chambers", includes: "Full pass — all open sessions, materials, meals, receptions, delegation networking. Assembly access for accredited voting delegates.", early: "$—", standard: "$—", border: "#0F6E56", bg: "#E4F0EB" },
+    { name: "Non-member", who: "Businesses and organisations outside the network", includes: "Full open-programme pass — sessions, materials, meals, receptions. No assembly access.", early: "$—", standard: "$—", border: "#D9D2C7", bg: "#FAF7F2" },
+    { name: "Delegation (5+)", who: "Chambers registering five or more attendees together", includes: "Member rate less a group discount, one invoice, accreditation handled in the same conversation.", early: "$—", standard: "$—", border: "#D9D2C7", bg: "#FAF7F2" }
+  ];
+  renderVals() {
+    const published = this.props.ratesPublished ?? false;
+    return {
+      confCity: this.props.confCity ?? "Kingston, Jamaica",
+      confDates: this.props.confDates ?? "dates to be confirmed",
+      regStatusLine: this.props.regStatusLine ?? "Registration opens with the published rates — leave an email below to be notified.",
+      earlyDeadline: this.props.earlyDeadline ?? "[date]",
+      accreditationDeadline: this.props.accreditationDeadline ?? "[date — before general registration closes]",
+      refundDeadline: this.props.refundDeadline ?? "[date]",
+      showRates: published,
+      showRatesPending: !published,
+      rates: this.rates
+    };
+  }
+}
+</script>
+</body>
+</html>

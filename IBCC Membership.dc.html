@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet data-dc-atomics>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FAF7F2;font-family:'Inter',-apple-system,sans-serif;color:#3D3A36}
+a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
+::placeholder{color:#6B6560}
+
+.nvg{position:relative}
+.nvg .nvm{display:none;position:absolute;top:100%;left:-18px;background:#FAF7F2;border:1px solid #D9D2C7;border-radius:8px;padding:10px 0;min-width:240px;box-shadow:0 10px 28px rgba(26,26,26,.14);flex-direction:column;z-index:70}
+.nvg:hover .nvm{display:flex}
+.nvm a{display:block;padding:8px 20px;font-size:14px;font-weight:400;color:#3D3A36;white-space:nowrap}
+.nvm a:hover{background:#F3E9D2;color:#0F6E56}
+</style>
+</helmet>
+<div style="min-width:1240px">
+<header style="display:flex;align-items:center;gap:32px;padding:14px 48px;background:#FAF7F2;border-bottom:1px solid #D9D2C7;position:relative;z-index:60">
+  <a href="IBCC Home.dc.html" style="font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:24px;letter-spacing:2px;color:#1A1A1A">IBCC</a>
+  <nav style="display:flex;gap:26px;flex:1;font-size:14px;font-weight:500;align-items:center">
+    <div class="nvg"><a href="IBCC Network.dc.html" style="display:inline-block;padding:8px 0 6px;color:#1A1A1A">Our Network <span style="font-size:10px;color:#6B6560">▾</span></a><div class="nvm"><a href="IBCC Network.dc.html#directory">Network Directory</a><a href="IBCC Network.dc.html#chapters">IBCC Chapters</a><a href="IBCC Corridors.dc.html">Global Business Corridors</a></div></div>
+    <div class="nvg"><a href="IBCC Trade.dc.html" style="display:inline-block;padding:8px 0 6px;color:#1A1A1A">Business &amp; Trade <span style="font-size:10px;color:#6B6560">▾</span></a><div class="nvm"><a href="IBCC Trade.dc.html">Trade &amp; Business Hub</a><a href="IBCC Market Entry.dc.html">Market Entry &amp; Export Support</a><a href="IBCC Trade Missions.dc.html">Trade Missions &amp; Delegations</a><a href="IBCC Investment.dc.html">Investment &amp; Capital</a><a href="IBCC Groups.dc.html">Business Sectors &amp; Groups</a></div></div>
+    <div class="nvg"><a href="IBCC Policy.dc.html" style="display:inline-block;padding:8px 0 6px;color:#1A1A1A">Policy &amp; Advocacy <span style="font-size:10px;color:#6B6560">▾</span></a><div class="nvm"><a href="IBCC Policy.dc.html">Overview</a><a href="IBCC Campaign Priorities.dc.html">Campaign Priorities</a><a href="IBCC Submissions.dc.html">Submissions &amp; Letters</a><a href="IBCC Data Lab.dc.html">Business Data Lab</a></div></div>
+    <div class="nvg"><a href="IBCC Conference.dc.html" style="display:inline-block;padding:8px 0 6px;color:#1A1A1A">Conference <span style="font-size:10px;color:#6B6560">▾</span></a><div class="nvm"><a href="IBCC Conference.dc.html">Overview</a><a href="IBCC Programme.dc.html">Programme</a><a href="IBCC Speakers.dc.html">Speakers</a><a href="IBCC Registration.dc.html">Registration</a><a href="IBCC Host City.dc.html">Host City</a><a href="IBCC Sponsorship.dc.html">Sponsorship</a></div></div>
+    <div class="nvg"><a href="IBCC Resources.dc.html" style="display:inline-block;padding:8px 0 6px;color:#1A1A1A">Resources <span style="font-size:10px;color:#6B6560">▾</span></a><div class="nvm"><a href="IBCC Resources.dc.html">Knowledge Hub</a><a href="IBCC Chamber Development.dc.html">Chamber Development</a><a href="IBCC Investment.dc.html">Funding &amp; Opportunities</a><a href="IBCC Jobs.dc.html">Job Board</a><a href="IBCC News.dc.html">News &amp; Insights</a></div></div>
+    <div class="nvg"><a href="IBCC About.dc.html" style="display:inline-block;padding:8px 0 6px;color:#1A1A1A">About <span style="font-size:10px;color:#6B6560">▾</span></a><div class="nvm"><a href="IBCC About.dc.html">About IBCC</a><a href="IBCC Strategic Plan.dc.html">Strategic Plan</a><a href="IBCC Governance.dc.html">Governance</a><a href="IBCC Jobs.dc.html">Careers</a><a href="IBCC Contact.dc.html">Contact</a></div></div>
+  </nav>
+  <a href="#apply" style="background:#b9985c;color:#1A1A1A;font-size:14px;font-weight:500;padding:12px 22px;border-radius:6px;white-space:nowrap" style-hover="background:#8A6E14;color:#FAF7F2">Become a Member</a>
+</header>
+
+<section data-screen-label="Hero" style="padding:88px 64px;background:#FAF7F2;border-bottom:1px solid #D9D2C7">
+  <div style="max-width:760px;display:flex;flex-direction:column;gap:22px">
+    <div style="font-size:12px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#0F6E56">What we offer</div>
+    <h1 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:52px;line-height:1.15;color:#1A1A1A">One membership. Every market.</h1>
+    <p style="margin:0;font-size:17px;line-height:1.7;max-width:620px">A member of any chamber in the IBCC network gains B2B introductions, local market advice, and trusted contacts in every other member territory. That is the deal — everything below builds on it.</p>
+  </div>
+</section>
+
+<section data-screen-label="Ways to join" style="padding:88px 64px;background:#FAF7F2">
+  <h2 style="margin:0 0 12px;font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:38px;color:#1A1A1A">Ways to join</h2>
+  <p style="margin:0 0 48px;font-size:15px;color:#6B6560;max-width:600px">Four categories of membership, each vetted by the membership committee.</p>
+  <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:24px">
+    <div style="border:1px solid #0F6E56;border-radius:8px;padding:36px;background:#E4F0EB;display:flex;flex-direction:column;gap:14px">
+      <div style="display:flex;justify-content:space-between;align-items:center">
+        <div style="font-family:'Playfair Display',Georgia,serif;font-weight:500;font-size:26px;color:#1A1A1A">Member Chambers</div>
+        <span style="font-size:11px;font-weight:500;border:1px solid #0F6E56;color:#0F6E56;border-radius:999px;padding:2px 10px;white-space:nowrap">Free first year</span>
+      </div>
+      <p style="margin:0;font-size:15px;line-height:1.7">Black chambers of commerce, national and local — the core of the federation. Tiers by chamber size below.</p>
+      <a href="#tiers" style="font-size:14px;font-weight:500;margin-top:auto">See tiers →</a>
+    </div>
+    <div style="border:1px solid #D9D2C7;border-radius:8px;padding:36px;display:flex;flex-direction:column;gap:14px">
+      <div style="font-family:'Playfair Display',Georgia,serif;font-weight:500;font-size:26px;color:#1A1A1A">Business Associations</div>
+      <p style="margin:0;font-size:15px;line-height:1.7">Black business associations — sector, diaspora, and professional groups. Plug your association into the network and its business groups.</p>
+      <a href="IBCC Groups.dc.html" style="font-size:14px;font-weight:500;margin-top:auto">Business groups →</a>
+    </div>
+    <div style="border:1px solid #D9D2C7;border-radius:8px;padding:36px;display:flex;flex-direction:column;gap:14px">
+      <div style="font-family:'Playfair Display',Georgia,serif;font-weight:500;font-size:26px;color:#1A1A1A">Corporate &amp; Patron Members</div>
+      <p style="margin:0;font-size:15px;line-height:1.7">Medium and large organizations critical to the Black economy. Patron membership is the top tier, with conference and awards visibility. Not open to small businesses or startups — those join through their local member chamber.</p>
+      <a href="IBCC Conference.dc.html" style="font-size:14px;font-weight:500;margin-top:auto">Sponsorship →</a>
+    </div>
+    <div style="border:1px solid #D9D2C7;border-radius:8px;padding:36px;display:flex;flex-direction:column;gap:14px">
+      <div style="display:flex;justify-content:space-between;align-items:center">
+        <div style="font-family:'Playfair Display',Georgia,serif;font-weight:500;font-size:26px;color:#1A1A1A">Affiliate Chambers</div>
+        <span style="font-size:11px;font-weight:500;border:1px solid #b9985c;color:#8A6E14;border-radius:999px;padding:2px 10px;white-space:nowrap">Confirm Friday</span>
+      </div>
+      <p style="margin:0;font-size:15px;line-height:1.7">Non-Black chambers of commerce join as affiliates — connected to the network for reciprocal introductions, listed separately from the Black chamber network.</p>
+      <a href="IBCC Network.dc.html" style="font-size:14px;font-weight:500;margin-top:auto">See the network →</a>
+    </div>
+  </div>
+</section>
+
+<section id="tiers" data-screen-label="Tiers" style="padding:88px 64px;background:#F3E9D2">
+  <div style="text-align:center;margin-bottom:48px">
+    <h2 style="margin:0 0 12px;font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:38px;color:#1A1A1A">Member chamber tiers</h2>
+    <p style="margin:0;font-size:15px;color:#6B6560">Dues scale with your chamber's membership. Every tier carries the full benefit set.</p>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:24px;max-width:1080px;margin:0 auto">
+    <div style="border:1px solid #D9D2C7;border-radius:8px;padding:40px;background:#FAF7F2;display:flex;flex-direction:column;gap:14px">
+      <div style="font-size:12px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#6B6560">Emerging</div>
+      <div style="font-family:'Playfair Display',Georgia,serif;font-weight:500;font-size:24px;color:#1A1A1A">Under 100 members</div>
+      <p style="margin:0;font-size:15px;line-height:1.7">For newer city and regional chambers building their base.</p>
+      <div style="font-size:14px;color:#6B6560;margin-top:auto">2 conference delegates at member rate</div>
+    </div>
+    <div style="border:1px solid #0F6E56;border-radius:8px;padding:40px;background:#E4F0EB;display:flex;flex-direction:column;gap:14px">
+      <div style="font-size:12px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#0F6E56">Established</div>
+      <div style="font-family:'Playfair Display',Georgia,serif;font-weight:500;font-size:24px;color:#1A1A1A">100–500 members</div>
+      <p style="margin:0;font-size:15px;line-height:1.7">For city and state chambers with an active membership body.</p>
+      <div style="font-size:14px;color:#6B6560;margin-top:auto">5 conference delegates at member rate</div>
+    </div>
+    <div style="border:1px solid #D9D2C7;border-radius:8px;padding:40px;background:#FAF7F2;display:flex;flex-direction:column;gap:14px">
+      <div style="font-size:12px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#6B6560">National</div>
+      <div style="font-family:'Playfair Display',Georgia,serif;font-weight:500;font-size:24px;color:#1A1A1A">500+ members</div>
+      <p style="margin:0;font-size:15px;line-height:1.7">For national chambers and federations representing whole markets.</p>
+      <div style="font-size:14px;color:#6B6560;margin-top:auto">10 conference delegates at member rate</div>
+    </div>
+  </div>
+</section>
+
+<section data-screen-label="Services and benefits" style="padding:88px 64px;background:#FAF7F2">
+  <h2 style="margin:0 0 48px;font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:38px;color:#1A1A1A">Member services &amp; benefits</h2>
+  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:20px">
+    <sc-for list="{{ benefits }}" as="b" hint-placeholder-count="9">
+      <div style="display:flex;gap:14px;border:1px solid #D9D2C7;border-radius:8px;padding:24px">
+        <div style="color:#0F6E56;font-weight:500;flex:none">✓</div>
+        <div>
+          <div style="display:flex;gap:8px;align-items:center;margin-bottom:6px;flex-wrap:wrap">
+            <div style="font-size:15px;font-weight:500;color:#1A1A1A">{{ b.title }}</div>
+            <sc-if value="{{ b.phase2 }}" hint-placeholder-val="{{ false }}"><span style="font-size:10px;font-weight:500;border:1px solid #b9985c;color:#8A6E14;border-radius:999px;padding:1px 8px">Phase 2</span></sc-if>
+          </div>
+          <div style="font-size:14px;line-height:1.6;color:#6B6560">{{ b.desc }}</div>
+        </div>
+      </div>
+    </sc-for>
+  </div>
+</section>
+
+<section data-screen-label="Support hubs" style="padding:88px 64px;background:#E4F0EB">
+  <h2 style="margin:0 0 12px;font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:38px;color:#1A1A1A">Member support &amp; advice</h2>
+  <p style="margin:0 0 40px;font-size:15px;color:#6B6560;max-width:600px">Five hubs, staffed by the secretariat and the network's experts.</p>
+  <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:16px">
+    <div style="border:1px solid #D9D2C7;border-radius:8px;padding:24px;background:#FAF7F2;display:flex;flex-direction:column;gap:8px">
+      <div style="font-size:15px;font-weight:500;color:#1A1A1A">Business information</div>
+      <div style="font-size:13px;color:#6B6560;line-height:1.6">Market research on request.</div>
+    </div>
+    <div style="border:1px solid #D9D2C7;border-radius:8px;padding:24px;background:#FAF7F2;display:flex;flex-direction:column;gap:8px">
+      <div style="font-size:15px;font-weight:500;color:#1A1A1A">Ask the Expert</div>
+      <div style="font-size:13px;color:#6B6560;line-height:1.6">Legal, HR, and tax questions answered.</div>
+    </div>
+    <a href="IBCC Investment.dc.html" style="border:1px solid #D9D2C7;border-radius:8px;padding:24px;background:#FAF7F2;display:flex;flex-direction:column;gap:8px;color:#3D3A36" style-hover="border-color:#0F6E56">
+      <div style="font-size:15px;font-weight:500;color:#1A1A1A">Access to Finance</div>
+      <div style="font-size:13px;color:#6B6560;line-height:1.6">Banks and capital, by country. →</div>
+    </a>
+    <div style="border:1px solid #D9D2C7;border-radius:8px;padding:24px;background:#FAF7F2;display:flex;flex-direction:column;gap:8px">
+      <div style="font-size:15px;font-weight:500;color:#1A1A1A">Procurement</div>
+      <div style="font-size:13px;color:#6B6560;line-height:1.6">Contract opportunities for members.</div>
+    </div>
+    <div style="border:1px solid #D9D2C7;border-radius:8px;padding:24px;background:#FAF7F2;display:flex;flex-direction:column;gap:8px">
+      <div style="font-size:15px;font-weight:500;color:#1A1A1A">Skills &amp; Employment</div>
+      <div style="font-size:13px;color:#6B6560;line-height:1.6">Training and the chamber job board.</div>
+    </div>
+  </div>
+</section>
+
+<section data-screen-label="How it works" style="padding:80px 64px;background:#1A1A1A">
+  <div style="display:flex;gap:48px;align-items:flex-start">
+    <h2 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:38px;color:#FAF7F2;flex:none;max-width:280px">A vetted process, not a checkout.</h2>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:32px;flex:1">
+      <div>
+        <div style="font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:32px;color:#b9985c;margin-bottom:12px">01</div>
+        <div style="font-size:15px;font-weight:500;color:#FAF7F2;margin-bottom:8px">Apply</div>
+        <div style="font-size:14px;line-height:1.7;color:#B8B2A8">Submit the application below with your organization's charter and leadership details.</div>
+      </div>
+      <div>
+        <div style="font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:32px;color:#b9985c;margin-bottom:12px">02</div>
+        <div style="font-size:15px;font-weight:500;color:#FAF7F2;margin-bottom:8px">Board review</div>
+        <div style="font-size:14px;line-height:1.7;color:#B8B2A8">The membership committee reviews applications monthly and may request a call.</div>
+      </div>
+      <div>
+        <div style="font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:32px;color:#b9985c;margin-bottom:12px">03</div>
+        <div style="font-size:15px;font-weight:500;color:#FAF7F2;margin-bottom:8px">Welcome</div>
+        <div style="font-size:14px;line-height:1.7;color:#B8B2A8">On approval, your organization joins the network listing, receives the member badge kit, and member rates apply at once.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="apply" data-screen-label="Application" style="padding:88px 64px;background:#FAF7F2">
+  <div style="max-width:720px;margin:0 auto">
+    <h2 style="margin:0 0 12px;font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:38px;color:#1A1A1A">Apply for membership</h2>
+    <p style="margin:0 0 40px;font-size:15px;color:#6B6560">The secretariat responds to every application within ten business days.</p>
+    <div style="display:flex;flex-direction:column;gap:20px">
+      <label style="display:flex;flex-direction:column;gap:8px;font-size:13px;font-weight:500;color:#1A1A1A">Membership category
+        <select style="border:1px solid #D9D2C7;border-radius:6px;padding:12px 16px;font-size:15px;font-family:'Inter',sans-serif;background:transparent;color:#3D3A36;outline:none">
+          <option>Member Chamber</option>
+          <option>Business Association</option>
+          <option>Corporate / Patron Member</option>
+          <option>Affiliate Chamber</option>
+        </select>
+      </label>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px">
+        <label style="display:flex;flex-direction:column;gap:8px;font-size:13px;font-weight:500;color:#1A1A1A">Organization name
+          <input type="text" placeholder="e.g. Canadian Black Chamber of Commerce" style="border:1px solid #D9D2C7;border-radius:6px;padding:12px 16px;font-size:15px;font-family:'Inter',sans-serif;background:transparent;color:#3D3A36;outline:none">
+        </label>
+        <label style="display:flex;flex-direction:column;gap:8px;font-size:13px;font-weight:500;color:#1A1A1A">Country
+          <input type="text" placeholder="Country" style="border:1px solid #D9D2C7;border-radius:6px;padding:12px 16px;font-size:15px;font-family:'Inter',sans-serif;background:transparent;color:#3D3A36;outline:none">
+        </label>
+      </div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px">
+        <label style="display:flex;flex-direction:column;gap:8px;font-size:13px;font-weight:500;color:#1A1A1A">President / Executive Director
+          <input type="text" placeholder="Full name" style="border:1px solid #D9D2C7;border-radius:6px;padding:12px 16px;font-size:15px;font-family:'Inter',sans-serif;background:transparent;color:#3D3A36;outline:none">
+        </label>
+        <label style="display:flex;flex-direction:column;gap:8px;font-size:13px;font-weight:500;color:#1A1A1A">Size (chambers: member count)
+          <select style="border:1px solid #D9D2C7;border-radius:6px;padding:12px 16px;font-size:15px;font-family:'Inter',sans-serif;background:transparent;color:#3D3A36;outline:none">
+            <option>Emerging — under 100 members</option>
+            <option>Established — 100–500 members</option>
+            <option>National — 500+ members</option>
+            <option>Not a chamber</option>
+          </select>
+        </label>
+      </div>
+      <label style="display:flex;flex-direction:column;gap:8px;font-size:13px;font-weight:500;color:#1A1A1A">Why your organization is applying
+        <textarea rows="5" placeholder="A few sentences on your organization and what you seek from the federation." style="border:1px solid #D9D2C7;border-radius:6px;padding:12px 16px;font-size:15px;font-family:'Inter',sans-serif;background:transparent;color:#3D3A36;outline:none;resize:vertical"></textarea>
+      </label>
+      <button style="align-self:flex-start;background:#b9985c;color:#1A1A1A;font-size:15px;font-weight:500;padding:14px 28px;border-radius:6px;border:none;cursor:pointer;font-family:'Inter',sans-serif" style-hover="background:#8A6E14;color:#FAF7F2">Apply for Membership</button>
+    </div>
+  </div>
+</section>
+
+<footer style="background:#1A1A1A;padding:32px 64px;display:flex;justify-content:space-between;align-items:center;font-size:13px;color:#6B6560">
+  <div>© 2026 International Black Chamber of Commerce</div>
+  <div style="display:flex;gap:24px">
+    <a href="IBCC Home.dc.html" style="color:#B8B2A8" style-hover="color:#FAF7F2">Home</a>
+    <a href="IBCC Network.dc.html" style="color:#B8B2A8" style-hover="color:#FAF7F2">Our Network</a>
+    <a href="IBCC Conference.dc.html" style="color:#B8B2A8" style-hover="color:#FAF7F2">Conference</a>
+  </div>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  renderVals() {
+    return {
+      benefits: [
+        { title: "Reciprocal access", desc: "Introductions, market advice, and trusted contacts in every member territory — the business engine.", phase2: false },
+        { title: "Discounted delegation passes", desc: "Member-rate conference registration for your whole delegation.", phase2: false },
+        { title: "Global network listing", desc: "Your profile in the IBCC directory, visible to sponsors and peer chambers.", phase2: false },
+        { title: "The member badge kit", desc: "The 'Proud member of IBCC' mark for your own site, linked back to the network.", phase2: false },
+        { title: "Collective advocacy", desc: "One voice on climate, tariffs, labour, and immigration.", phase2: false },
+        { title: "Peer roundtables", desc: "Quarterly closed-door sessions with presidents of chambers your size.", phase2: false },
+        { title: "Member offers & discounts", desc: "Negotiated savings from patrons and corporate members.", phase2: false },
+        { title: "Venue finder & boardroom hire", desc: "Meeting space through member chambers in every territory.", phase2: true },
+        { title: "Dispute resolution", desc: "Arbitration and mediation for cross-border member disputes.", phase2: true }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>
