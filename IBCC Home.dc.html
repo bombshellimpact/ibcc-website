@@ -12,6 +12,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
 <script src="./image-slot.js"></script>
+<script src="./assets/cursor.js"></script>
 <style>
 :root{--gutter:max(96px,calc((100vw - 1320px)/2))}
 body{font-weight:300 !important}
@@ -149,22 +150,22 @@ a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
 </section>
 
 <section data-screen-label="Stats + pillars" style="padding:80px var(--gutter) 0;background:#FFFFFF">
-  <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:32px;margin:-80px calc(-1 * var(--gutter)) 72px;padding:72px var(--gutter);background:#0F6E56">
+  <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:32px;margin:-80px calc(-1 * var(--gutter)) 72px;padding:72px var(--gutter);background:linear-gradient(120deg,#C9A86A 0%,#b9985c 55%,#A8864A 100%)">
     <div style="text-align:center;display:flex;flex-direction:column;gap:8px">
-      <div style="font-family:'DM Sans',sans-serif;font-weight:400;font-size:56px;color:#FFFFFF;letter-spacing:-0.025em">{{ statChambers }}</div>
-      <div style="font-size:13px;color:#D9EDE5">Member chambers</div>
+      <div style="font-family:'DM Sans',sans-serif;font-weight:400;font-size:56px;color:#000000;letter-spacing:-0.025em">{{ statChambers }}</div>
+      <div style="font-size:13px;color:#2A2214">Member chambers</div>
     </div>
     <div style="text-align:center;display:flex;flex-direction:column;gap:8px">
-      <div style="font-family:'DM Sans',sans-serif;font-weight:400;font-size:56px;color:#FFFFFF;letter-spacing:-0.025em">{{ statCountries }}</div>
-      <div style="font-size:13px;color:#D9EDE5">Countries</div>
+      <div style="font-family:'DM Sans',sans-serif;font-weight:400;font-size:56px;color:#000000;letter-spacing:-0.025em">{{ statCountries }}</div>
+      <div style="font-size:13px;color:#2A2214">Countries</div>
     </div>
     <div style="text-align:center;display:flex;flex-direction:column;gap:8px">
-      <div style="font-family:'DM Sans',sans-serif;font-weight:400;font-size:56px;color:#FFFFFF;letter-spacing:-0.025em">{{ statBusinesses }}</div>
-      <div style="font-size:13px;color:#D9EDE5">Businesses represented</div>
+      <div style="font-family:'DM Sans',sans-serif;font-weight:400;font-size:56px;color:#000000;letter-spacing:-0.025em">{{ statBusinesses }}</div>
+      <div style="font-size:13px;color:#2A2214">Businesses represented</div>
     </div>
     <div style="text-align:center;display:flex;flex-direction:column;gap:8px">
-      <div style="font-family:'DM Sans',sans-serif;font-weight:400;font-size:56px;color:#FFFFFF;letter-spacing:-0.025em">{{ statDelegates }}</div>
-      <div style="font-size:13px;color:#D9EDE5">Annual delegates</div>
+      <div style="font-family:'DM Sans',sans-serif;font-weight:400;font-size:56px;color:#000000;letter-spacing:-0.025em">{{ statDelegates }}</div>
+      <div style="font-size:13px;color:#2A2214">Annual delegates</div>
     </div>
   </div>
   <div style="padding:80px 0 96px">
