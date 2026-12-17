@@ -15,14 +15,13 @@
 <style>
 :root{--gutter:max(96px,calc((100vw - 1320px)/2))}
 body{font-weight:300 !important}
-.iam-card{transition:border-color .25s}
-.iam-card:hover,.iam-card:focus-visible{border-color:#b9985c !important}
-.help-tile{transition:background-color .25s,border-color .25s}
-.help-tile .ht-t,.help-tile .ht-d{transition:color .25s}
-.help-tile:hover,.help-tile:focus-visible{background:#000 !important;border-color:#000 !important}
-.help-tile:hover .ht-t,.help-tile:focus-visible .ht-t{color:#FFFFFF !important}
-.help-tile:hover .ht-d,.help-tile:focus-visible .ht-d{color:#C9A86A !important}
-@media (prefers-reduced-motion: reduce){.iam-card,.help-tile,.help-tile *{transition:none !important}}
+.iam-card{transition:background-color .25s,border-color .25s}
+.iam-card .iam-t,.iam-card .iam-d,.iam-card .iam-l{transition:color .25s}
+.iam-card:hover,.iam-card:focus-visible{background:#000 !important;border-color:#000 !important}
+.iam-card:hover .iam-t,.iam-card:focus-visible .iam-t{color:#FFFFFF !important}
+.iam-card:hover .iam-d,.iam-card:focus-visible .iam-d{color:#D5D9DE !important}
+.iam-card:hover .iam-l,.iam-card:focus-visible .iam-l{color:#C9A86A !important}
+@media (prefers-reduced-motion: reduce){.iam-card,.iam-card *{transition:none !important}}
 .cx-btn{border-radius:999px !important;display:inline-flex;align-items:center;gap:8px}
 .cx-btn::after{content:"\2197";font-size:.95em;line-height:1}
 .cx-eyebrow{display:inline-flex !important;align-items:center;gap:14px}
@@ -81,42 +80,42 @@ a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
   </div>
 </section>
 
-<section data-screen-label="Audience router" style="padding:64px var(--gutter);background:#000000">
+<section data-screen-label="Audience router" style="padding:56px var(--gutter);background:#FFFFFF">
   <div style="display:flex;align-items:center;gap:24px;margin-bottom:24px">
-    <div style="font-family:'DM Sans',sans-serif;font-weight:400;font-size:24px;color:#FFFFFF;letter-spacing:-0.025em">I am a…</div>
-    <div style="flex:1;height:1px;background:#2E2E2E"></div>
+    <div style="font-family:'DM Sans',sans-serif;font-weight:400;font-size:24px;color:#101824;letter-spacing:-0.025em">I am a…</div>
+    <div style="flex:1;height:1px;background:#DDE3E6"></div>
   </div>
   <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:20px">
-    <a href="IBCC Membership.dc.html" class="iam-card" style="display:flex;flex-direction:column;gap:10px;border:1px solid #2E2E2E;border-radius:0;padding:24px;background:#121212;color:#FFFFFF">
-      <div class="iam-t" style="font-family:'DM Sans',sans-serif;font-weight:400;font-size:20px;color:#FFFFFF">Chamber President</div>
-      <div class="iam-d" style="font-size:13px;color:#B8BEC5;line-height:1.6">Why federate, and what membership delivers.</div>
-      <div class="iam-l" style="color:#C9A86A;font-size:13px;font-weight:500">What we offer →</div>
+    <a href="IBCC Membership.dc.html" class="iam-card" style="display:flex;flex-direction:column;gap:10px;border:1px solid #DDE3E6;border-radius:0;padding:24px;color:#2B3441">
+      <div class="iam-t" style="font-family:'DM Sans',sans-serif;font-weight:400;font-size:20px;color:#101824">Chamber President</div>
+      <div class="iam-d" style="font-size:13px;color:#5E6670;line-height:1.6">Why federate, and what membership delivers.</div>
+      <div class="iam-l" style="color:#0F6E56;font-size:13px;font-weight:500">What we offer →</div>
     </a>
-    <a href="IBCC Membership.dc.html" class="iam-card" style="display:flex;flex-direction:column;gap:10px;border:1px solid #2E2E2E;border-radius:0;padding:24px;background:#121212;color:#FFFFFF">
-      <div class="iam-t" style="font-family:'DM Sans',sans-serif;font-weight:400;font-size:20px;color:#FFFFFF">Business Association</div>
-      <div class="iam-d" style="font-size:13px;color:#B8BEC5;line-height:1.6">Affiliate membership for Black business associations.</div>
-      <div class="iam-l" style="color:#C9A86A;font-size:13px;font-weight:500">Affiliate membership →</div>
+    <a href="IBCC Membership.dc.html" class="iam-card" style="display:flex;flex-direction:column;gap:10px;border:1px solid #DDE3E6;border-radius:0;padding:24px;color:#2B3441">
+      <div class="iam-t" style="font-family:'DM Sans',sans-serif;font-weight:400;font-size:20px;color:#101824">Business Association</div>
+      <div class="iam-d" style="font-size:13px;color:#5E6670;line-height:1.6">Affiliate membership for Black business associations.</div>
+      <div class="iam-l" style="color:#0F6E56;font-size:13px;font-weight:500">Affiliate membership →</div>
     </a>
-    <a href="IBCC Conference.dc.html" class="iam-card" style="display:flex;flex-direction:column;gap:10px;border:1px solid #2E2E2E;border-radius:0;padding:24px;background:#121212;color:#FFFFFF">
-      <div class="iam-t" style="font-family:'DM Sans',sans-serif;font-weight:400;font-size:20px;color:#FFFFFF">Sponsor or Partner</div>
-      <div class="iam-d" style="font-size:13px;color:#B8BEC5;line-height:1.6">Reach the leaders of Black commerce in one room.</div>
-      <div class="iam-l" style="color:#C9A86A;font-size:13px;font-weight:500">Sponsorship →</div>
+    <a href="IBCC Conference.dc.html" class="iam-card" style="display:flex;flex-direction:column;gap:10px;border:1px solid #DDE3E6;border-radius:0;padding:24px;color:#2B3441">
+      <div class="iam-t" style="font-family:'DM Sans',sans-serif;font-weight:400;font-size:20px;color:#101824">Sponsor or Partner</div>
+      <div class="iam-d" style="font-size:13px;color:#5E6670;line-height:1.6">Reach the leaders of Black commerce in one room.</div>
+      <div class="iam-l" style="color:#0F6E56;font-size:13px;font-weight:500">Sponsorship →</div>
     </a>
-    <a href="IBCC Contact.dc.html" class="iam-card" style="display:flex;flex-direction:column;gap:10px;border:1px solid #2E2E2E;border-radius:0;padding:24px;background:#121212;color:#FFFFFF">
-      <div class="iam-t" style="font-family:'DM Sans',sans-serif;font-weight:400;font-size:20px;color:#FFFFFF">Media</div>
-      <div class="iam-d" style="font-size:13px;color:#B8BEC5;line-height:1.6">Coverage resources and press contacts.</div>
-      <div class="iam-l" style="color:#C9A86A;font-size:13px;font-weight:500">Press room →</div>
+    <a href="IBCC Contact.dc.html" class="iam-card" style="display:flex;flex-direction:column;gap:10px;border:1px solid #DDE3E6;border-radius:0;padding:24px;color:#2B3441">
+      <div class="iam-t" style="font-family:'DM Sans',sans-serif;font-weight:400;font-size:20px;color:#101824">Media</div>
+      <div class="iam-d" style="font-size:13px;color:#5E6670;line-height:1.6">Coverage resources and press contacts.</div>
+      <div class="iam-l" style="color:#0F6E56;font-size:13px;font-weight:500">Press room →</div>
     </a>
   </div>
 </section>
 
-<section data-screen-label="Service tiles" style="padding:80px var(--gutter);background:#F0F3F4">
-  <h2 style="margin:0 0 40px;font-family:'DM Sans',sans-serif;font-weight:400;font-size:38px;color:#101824;letter-spacing:-0.025em">What can we do to help?</h2>
+<section data-screen-label="Service tiles" style="padding:88px var(--gutter);background:#000000">
+  <h2 style="margin:0 0 40px;font-family:'DM Sans',sans-serif;font-weight:400;font-size:38px;color:#FFFFFF;letter-spacing:-0.025em">What can we do to help?</h2>
   <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:16px">
     <sc-for list="{{ services }}" as="s" hint-placeholder-count="8">
-      <a href="{{ s.href }}" class="help-tile" style="display:flex;flex-direction:column;gap:8px;border:1px solid #DDE3E6;border-radius:0;padding:22px;background:#FFFFFF;color:#2B3441">
-        <div class="ht-t" style="font-size:15px;font-weight:500;color:#101824">{{ s.title }}</div>
-        <div class="ht-d" style="font-size:13px;color:#5E6670;line-height:1.6">{{ s.desc }}</div>
+      <a href="{{ s.href }}" style="display:flex;flex-direction:column;gap:8px;border:1px solid #2E2E2E;border-radius:0;padding:22px;background:#121212;color:#FFFFFF" style-hover="border-color:#b9985c">
+        <div style="font-size:15px;font-weight:500;color:#FFFFFF">{{ s.title }}</div>
+        <div style="font-size:13px;color:#B8BEC5;line-height:1.6">{{ s.desc }}</div>
       </a>
     </sc-for>
   </div>
