@@ -79,7 +79,7 @@ a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
   </div>
   <div style="position:absolute;inset:0;display:flex;align-items:center;padding:0 var(--gutter) 110px;pointer-events:none;opacity:{{ heroOp0 }};visibility:{{ heroVis0 }};transition:opacity .8s">
     <div style="max-width:680px;display:flex;flex-direction:column;gap:24px">
-      <div class="cx-eyebrow" style="font-size:12px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#b9985c">Annual Black Chamber Conference</div>
+      <div class="cx-eyebrow" style="font-size:12px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#b9985c">Annual International Black Chamber Conference</div>
       <h1 style="margin:0;font-family:'DM Sans',sans-serif;font-weight:400;font-size:54px;line-height:1.15;color:#FFFFFF;letter-spacing:-0.025em">The first conference.<br><span style="white-space:nowrap">{{ confCity }} 2027.</span></h1>
       <p style="margin:0;font-size:17px;line-height:1.7;color:#FFFFFF;max-width:540px">The leaders of Black commerce, in one room for the first time — hosted by the Canadian Black Chamber of Commerce. {{ confDates }}.</p>
       <div style="display:flex;gap:16px;pointer-events:auto">
@@ -174,7 +174,7 @@ a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
     <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:24px">
       <div style="border:1px solid #DDE3E6;border-radius:0;padding:32px;display:flex;flex-direction:column;gap:14px">
         <div style="font-family:'DM Sans',sans-serif;font-weight:400;font-size:24px;color:#000000;letter-spacing:-0.025em">Convene</div>
-        <p style="margin:0;font-size:15px;line-height:1.7">The Annual Black Chamber Conference and year-round leadership forums bring chamber executives to one table.</p>
+        <p style="margin:0;font-size:15px;line-height:1.7">The Annual International Black Chamber Conference and year-round leadership forums bring chamber executives to one table.</p>
       </div>
       <div style="border:1px solid #DDE3E6;border-radius:0;padding:32px;display:flex;flex-direction:column;gap:14px">
         <div style="font-family:'DM Sans',sans-serif;font-weight:400;font-size:24px;color:#000000;letter-spacing:-0.025em">Connect</div>
@@ -196,7 +196,7 @@ a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
     </div>
     <a class="cx-btn" href="IBCC Network.dc.html" style="flex:none;border:1px solid #C9A86A;color:#C9A86A;font-size:15px;font-weight:500;padding:13px 27px;border-radius:999px" style-hover="background:#C9A86A;color:#000000">Explore Our Network</a>
   </div>
-  <a href="IBCC Network.dc.html" aria-label="See all chapters on the Network page" style="display:block;border:1px solid #2E2E2E;border-radius:0;overflow:hidden;background:#0B0B0B" style-hover="border-color:#C9A86A">
+  <a href="IBCC Network.dc.html" aria-label="See all chapters on the Network page" style="display:block;border:1px solid #FFFFFF;border-radius:0;overflow:hidden;background:#FFFFFF" style-hover="border-color:#C9A86A">
     <img src="assets/world-map.svg" alt="World map of IBCC chapters: Toronto, Atlanta, Kingston, São Paulo, London, Lagos and Johannesburg" style="display:block;width:100%;height:auto">
   </a>
   <div style="display:flex;gap:10px;margin-top:20px">
@@ -214,7 +214,7 @@ a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
         <div class="cx-eyebrow" style="font-size:12px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#8A6E14">Flagship event</div>
         <span style="font-size:11px;font-weight:500;border:1px solid #b9985c;color:#8A6E14;border-radius:999px;padding:2px 10px">Host city: confirm Friday</span>
       </div>
-      <h2 style="margin:0;font-family:'DM Sans',sans-serif;font-weight:400;font-size:38px;line-height:1.2;color:#000000;letter-spacing:-0.025em">Annual Black Chamber Conference<br><span style="color:#8A6E14;white-space:nowrap">{{ confCity }} 2027</span></h2>
+      <h2 style="margin:0;font-family:'DM Sans',sans-serif;font-weight:400;font-size:38px;line-height:1.2;color:#000000;letter-spacing:-0.025em">Annual International Black Chamber Conference<br><span style="color:#8A6E14;white-space:nowrap">{{ confCity }} 2027</span></h2>
       <div style="font-size:17px;color:#2B3441">{{ confDates }}</div>
       <p style="margin:0;font-size:17px;line-height:1.7;color:#5E6670;max-width:480px">Where the leaders of Black commerce meet — every global Black chamber, in one place, for the first time.</p>
       <div style="display:flex;gap:20px;align-items:center;margin-top:6px">
@@ -223,7 +223,7 @@ a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
       </div>
     </div>
     <div style="width:460px;height:300px;border-radius:0;overflow:hidden;flex:none">
-      <image-slot id="home-conf" shape="rect" placeholder="Conference flyer image"></image-slot>
+      <img src="assets/home-hero-conference.jpg" alt="Delegates at a Toronto conference reception, with the CN Tower through the windows" style="display:block;width:100%;height:100%;object-fit:cover;object-position:62% 40%">
     </div>
   </div>
 </section>
@@ -235,7 +235,7 @@ a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
   </div>
   <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:20px">
     <sc-for list="{{ news }}" as="n" hint-placeholder-count="4">
-      <a href="IBCC News.dc.html" style="display:flex;flex-direction:column;border:1px solid #DDE3E6;border-radius:8px;overflow:hidden;color:#2B3441" style-hover="border-color:#0F6E56">
+      <a href="IBCC Article.dc.html" style="display:flex;flex-direction:column;border:1px solid #DDE3E6;border-radius:8px;overflow:hidden;color:#2B3441" style-hover="border-color:#0F6E56">
         <div style="height:150px"><image-slot id="{{ n.slot }}" shape="rect" placeholder="Article photo"></image-slot></div>
         <div style="padding:20px;display:flex;flex-direction:column;gap:8px">
           <div class="cx-eyebrow" style="font-size:11px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#8A6E14">{{ n.cat }}</div>
@@ -349,7 +349,7 @@ class Component extends DCLogic {
   tickerItems = [
     "IBCC statement on tariff changes affecting cross-border Black trade",
     "Membership applications now open — free first year for member chambers",
-    "First Annual Black Chamber Conference: Toronto announced as host"
+    "First Annual International Black Chamber Conference: Toronto announced as host"
   ];
   componentDidMount() {
     this.startHero = () => { clearInterval(this.heroTimer); this.heroTimer = setInterval(() => this.setState(s => ({ hero: (s.hero + 1) % 2 })), 7000); };

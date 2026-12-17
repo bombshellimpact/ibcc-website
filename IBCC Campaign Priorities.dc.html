@@ -48,7 +48,7 @@ a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
   <div style="max-width:760px;display:flex;flex-direction:column;gap:20px">
     <div class="cx-eyebrow" style="font-size:12px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#0F6E56">Campaign priorities</div>
     <h1 style="margin:0;font-family:'DM Sans',sans-serif;font-weight:400;font-size:52px;line-height:1.15;color:#000000;letter-spacing:-0.025em">The issues we campaign on.</h1>
-    <p style="margin:0;font-size:17px;line-height:1.8;max-width:640px">These are the issues the federation campaigns on, set by its member chambers. Priorities are reviewed annually at the Annual Black Chamber Conference.</p>
+    <p style="margin:0;font-size:17px;line-height:1.8;max-width:640px">These are the issues the federation campaigns on, set by its member chambers. Priorities are reviewed annually at the Annual International Black Chamber Conference.</p>
     <p style="margin:0;font-size:13px;color:#5E6670">{{ cycleLine }}</p>
   </div>
 </section>
@@ -140,7 +140,7 @@ a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
 </div>
 </x-dc>
 <script type="text/x-dc" data-dc-script data-props="{
-  &quot;cycleLine&quot;: {&quot;editor&quot;: &quot;text&quot;, &quot;default&quot;: &quot;Current cycle: proposed for ratification at the first Annual Black Chamber Conference, Toronto 2027.&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Status&quot;}
+  &quot;cycleLine&quot;: {&quot;editor&quot;: &quot;text&quot;, &quot;default&quot;: &quot;Current cycle: proposed for ratification at the first Annual International Black Chamber Conference, Toronto 2027.&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Status&quot;}
 }">
 class Component extends DCLogic {
   // All Proposed until the membership convenes. "Achieved" is deliberately not used at launch.
@@ -178,7 +178,7 @@ class Component extends DCLogic {
   ];
   renderVals() {
     return {
-      cycleLine: this.props.cycleLine ?? "Current cycle: proposed for ratification at the first Annual Black Chamber Conference, Toronto 2027.",
+      cycleLine: this.props.cycleLine ?? "Current cycle: proposed for ratification at the first Annual International Black Chamber Conference, Toronto 2027.",
       priorities: this.data.map((p, i) => ({
         ...p,
         lead: p.lead.replace("&amp;", "&"),
