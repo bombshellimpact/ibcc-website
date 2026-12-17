@@ -12,6 +12,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
 <style>
+:root{--gutter:max(96px,calc((100vw - 1320px)/2))}
 body{margin:0;background:#FAF7F2;font-family:'Inter',-apple-system,sans-serif;color:#3D3A36}
 a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
 .nvg{position:relative}
@@ -22,7 +23,7 @@ a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
 </style>
 </helmet>
 <div style="min-width:1240px">
-<header style="display:flex;align-items:center;gap:32px;padding:14px 48px;background:#FAF7F2;border-bottom:1px solid #D9D2C7;position:relative;z-index:60">
+<header style="display:flex;align-items:center;gap:32px;padding:14px var(--gutter);background:#FAF7F2;border-bottom:1px solid #D9D2C7;position:relative;z-index:60">
   <a href="IBCC Home.dc.html" style="font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:24px;letter-spacing:2px;color:#1A1A1A">IBCC</a>
   <nav style="display:flex;gap:26px;flex:1;font-size:14px;font-weight:500;align-items:center">
     <div class="nvg"><a href="IBCC Network.dc.html" style="display:inline-block;padding:8px 0 6px;color:#1A1A1A">Our Network <span style="font-size:10px;color:#6B6560">▾</span></a><div class="nvm"><a href="IBCC Network.dc.html#directory">Network Directory</a><a href="IBCC Chapters.dc.html">IBCC Chapters</a><a href="IBCC Corridors.dc.html">Global Business Corridors</a></div></div>
@@ -35,7 +36,7 @@ a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
   <a href="IBCC Membership.dc.html" style="background:#b9985c;color:#1A1A1A;font-size:14px;font-weight:500;padding:12px 22px;border-radius:6px;white-space:nowrap" style-hover="background:#8A6E14;color:#FAF7F2">Become a Member</a>
 </header>
 
-<section data-screen-label="Header" style="padding:96px 64px 64px;background:#FAF7F2">
+<section data-screen-label="Header" style="padding:96px var(--gutter) 64px;background:#FAF7F2">
   <div style="max-width:760px;display:flex;flex-direction:column;gap:20px">
     <div style="font-size:12px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#0F6E56">Policy &amp; advocacy</div>
     <h1 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:52px;line-height:1.15;color:#1A1A1A">One voice, where it counts.</h1>
@@ -43,7 +44,7 @@ a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
   </div>
 </section>
 
-<section data-screen-label="Our mandate" style="padding:80px 64px;background:#F3E9D2;border-top:1px solid #D9D2C7;border-bottom:1px solid #D9D2C7">
+<section data-screen-label="Our mandate" style="padding:80px var(--gutter);background:#F3E9D2;border-top:1px solid #D9D2C7;border-bottom:1px solid #D9D2C7">
   <div style="display:flex;gap:80px;align-items:flex-start">
     <div style="flex:none;width:300px">
       <div style="font-size:12px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#8A6E14;margin-bottom:16px">Our mandate</div>
@@ -71,7 +72,7 @@ a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
   </div>
 </section>
 
-<section id="priorities" data-screen-label="What we advocate for" style="padding:88px 64px;background:#FAF7F2">
+<section id="priorities" data-screen-label="What we advocate for" style="padding:88px var(--gutter);background:#FAF7F2">
   <h2 style="margin:0 0 12px;font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:38px;color:#1A1A1A">What we advocate for</h2>
   <p style="margin:0 0 48px;font-size:15px;color:#6B6560;max-width:620px">Four standing themes, agreed by the membership. Live campaigns within them are set out in Campaign Priorities.</p>
   <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:20px">
@@ -98,7 +99,7 @@ a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
   </div>
 </section>
 
-<section data-screen-label="How positions are set" style="padding:88px 64px;background:#FAF7F2;border-top:1px solid #D9D2C7">
+<section data-screen-label="How positions are set" style="padding:88px var(--gutter);background:#FAF7F2;border-top:1px solid #D9D2C7">
   <div style="display:flex;gap:64px;align-items:flex-start">
     <div style="flex:none;max-width:300px">
       <div style="font-size:12px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#8A6E14;margin-bottom:16px">The machinery</div>
@@ -129,7 +130,7 @@ a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
   </div>
 </section>
 
-<section id="representations" data-screen-label="Recent representations" style="padding:72px 64px;background:#FAF7F2;border-top:1px solid #D9D2C7">
+<section id="representations" data-screen-label="Recent representations" style="padding:72px var(--gutter);background:#FAF7F2;border-top:1px solid #D9D2C7">
   <sc-if value="{{ showRepresentations }}" hint-placeholder-val="{{ false }}">
     <div style="display:flex;align-items:flex-end;justify-content:space-between;margin-bottom:32px">
       <h2 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:32px;color:#1A1A1A">Recent representations</h2>
@@ -151,7 +152,7 @@ a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
   </sc-if>
 </section>
 
-<section id="evidence" data-screen-label="Evidence" style="padding:72px 64px;background:#E4F0EB">
+<section id="evidence" data-screen-label="Evidence" style="padding:72px var(--gutter);background:#E4F0EB">
   <div style="display:flex;gap:64px;align-items:center">
     <div style="flex:1">
       <div style="font-size:12px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#0F6E56;margin-bottom:12px">Evidence</div>
@@ -166,7 +167,7 @@ a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
   </div>
 </section>
 
-<section data-screen-label="Section navigation" style="padding:72px 64px;background:#FAF7F2">
+<section data-screen-label="Section navigation" style="padding:72px var(--gutter);background:#FAF7F2">
   <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:20px">
     <a href="IBCC Campaign Priorities.dc.html" style="border:1px solid #D9D2C7;border-radius:8px;padding:26px 28px;color:#3D3A36;display:flex;flex-direction:column;gap:8px" style-hover="border-color:#0F6E56">
       <div style="font-family:'Playfair Display',Georgia,serif;font-weight:500;font-size:20px;color:#1A1A1A">Campaign Priorities</div>
@@ -183,7 +184,7 @@ a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
   </div>
 </section>
 
-<section data-screen-label="Contact" style="padding:0 64px 72px;background:#FAF7F2">
+<section data-screen-label="Contact" style="padding:0 var(--gutter) 72px;background:#FAF7F2">
   <div style="border-top:1px solid #D9D2C7;padding-top:32px;display:flex;gap:80px;max-width:1000px">
     <div style="flex:1">
       <div style="font-size:12px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#6B6560;margin-bottom:10px">Policy contact</div>
@@ -196,7 +197,7 @@ a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
   </div>
 </section>
 
-<footer style="background:#1A1A1A;padding:32px 64px;display:flex;justify-content:space-between;align-items:center;font-size:13px;color:#6B6560">
+<footer style="background:#1A1A1A;padding:32px var(--gutter);display:flex;justify-content:space-between;align-items:center;font-size:13px;color:#6B6560">
   <div>© 2026 International Black Chamber of Commerce</div>
   <div style="display:flex;gap:24px">
     <a href="IBCC Home.dc.html" style="color:#B8B2A8" style-hover="color:#FAF7F2">Home</a>

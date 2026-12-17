@@ -13,6 +13,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
 <script src="./image-slot.js"></script>
 <style>
+:root{--gutter:max(96px,calc((100vw - 1320px)/2))}
 body{margin:0;background:#FAF7F2;font-family:'Inter',-apple-system,sans-serif;color:#3D3A36}
 a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
 
@@ -24,7 +25,7 @@ a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
 </style>
 </helmet>
 <div style="min-width:1200px">
-<header style="display:flex;align-items:center;gap:32px;padding:14px 48px;background:#FAF7F2;border-bottom:1px solid #D9D2C7;position:relative;z-index:60">
+<header style="display:flex;align-items:center;gap:32px;padding:14px var(--gutter);background:#FAF7F2;border-bottom:1px solid #D9D2C7;position:relative;z-index:60">
   <a href="IBCC Home.dc.html" style="font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:24px;letter-spacing:2px;color:#1A1A1A">IBCC</a>
   <nav style="display:flex;gap:26px;flex:1;font-size:14px;font-weight:500;align-items:center">
     <div class="nvg"><a href="IBCC Network.dc.html" style="display:inline-block;padding:8px 0 6px;color:#1A1A1A">Our Network <span style="font-size:10px;color:#6B6560">▾</span></a><div class="nvm"><a href="IBCC Network.dc.html#directory">Network Directory</a><a href="IBCC Network.dc.html#chapters">IBCC Chapters</a><a href="IBCC Corridors.dc.html">Global Business Corridors</a></div></div>
@@ -37,12 +38,12 @@ a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
   <a href="IBCC Membership.dc.html" style="background:#b9985c;color:#1A1A1A;font-size:14px;font-weight:500;padding:12px 22px;border-radius:6px;white-space:nowrap" style-hover="background:#8A6E14;color:#FAF7F2">Become a Member</a>
 </header>
 
-<section data-screen-label="News hero" style="padding:96px 64px 40px;background:#FAF7F2">
+<section data-screen-label="News hero" style="padding:96px var(--gutter) 40px;background:#FAF7F2">
   <div style="font-size:12px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#8A6E14;margin-bottom:16px">News &amp; Insights</div>
   <h1 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:52px;line-height:1.15;color:#1A1A1A">From the network.</h1>
 </section>
 
-<section data-screen-label="Article listing" style="padding:0 64px 96px;background:#FAF7F2">
+<section data-screen-label="Article listing" style="padding:0 var(--gutter) 96px;background:#FAF7F2">
   <div style="display:flex;gap:10px;align-items:center;margin:32px 0 40px;flex-wrap:wrap;border-top:1px solid #D9D2C7;padding-top:32px">
     <sc-for list="{{ cats }}" as="c" hint-placeholder-count="5">
       <button onClick="{{ c.select }}" style="border:1px solid {{ c.border }};border-radius:999px;padding:8px 20px;font-size:14px;font-weight:500;font-family:'Inter',sans-serif;cursor:pointer;background:{{ c.bg }};color:{{ c.color }}">{{ c.name }}</button>
@@ -64,7 +65,7 @@ a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
   </div>
 </section>
 
-<section data-screen-label="Newsletter" style="padding:72px 64px;background:#1A1A1A">
+<section data-screen-label="Newsletter" style="padding:72px var(--gutter);background:#1A1A1A">
   <div style="display:flex;align-items:center;gap:48px">
     <div style="flex:1">
       <h2 style="margin:0 0 8px;font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:28px;color:#FAF7F2">Briefings for chamber leaders.</h2>
@@ -77,7 +78,7 @@ a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
   </div>
 </section>
 
-<footer style="background:#1A1A1A;border-top:1px solid rgba(250,247,242,.18);padding:32px 64px;display:flex;justify-content:space-between;align-items:center;font-size:13px;color:#6B6560">
+<footer style="background:#1A1A1A;border-top:1px solid rgba(250,247,242,.18);padding:32px var(--gutter);display:flex;justify-content:space-between;align-items:center;font-size:13px;color:#6B6560">
   <div>© 2026 International Black Chamber of Commerce</div>
   <div style="display:flex;gap:24px">
     <a href="IBCC Home.dc.html" style="color:#B8B2A8" style-hover="color:#FAF7F2">Home</a>

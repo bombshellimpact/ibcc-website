@@ -13,6 +13,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
 <script src="./image-slot.js"></script>
 <style>
+:root{--gutter:max(96px,calc((100vw - 1320px)/2))}
 body{margin:0;background:#FAF7F2;font-family:'Inter',-apple-system,sans-serif;color:#3D3A36}
 a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
 .nvg{position:relative}
@@ -23,7 +24,7 @@ a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
 </style>
 </helmet>
 <div style="min-width:1240px">
-<header style="display:flex;align-items:center;gap:32px;padding:14px 48px;background:#FAF7F2;border-bottom:1px solid #D9D2C7;position:relative;z-index:60">
+<header style="display:flex;align-items:center;gap:32px;padding:14px var(--gutter);background:#FAF7F2;border-bottom:1px solid #D9D2C7;position:relative;z-index:60">
   <a href="IBCC Home.dc.html" style="font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:24px;letter-spacing:2px;color:#1A1A1A">IBCC</a>
   <nav style="display:flex;gap:26px;flex:1;font-size:14px;font-weight:500;align-items:center">
     <div class="nvg"><a href="IBCC Network.dc.html" style="display:inline-block;padding:8px 0 6px;color:#1A1A1A">Our Network <span style="font-size:10px;color:#6B6560">▾</span></a><div class="nvm"><a href="IBCC Network.dc.html#directory">Network Directory</a><a href="IBCC Chapters.dc.html">IBCC Chapters</a><a href="IBCC Corridors.dc.html">Global Business Corridors</a></div></div>
@@ -36,7 +37,7 @@ a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
   <a href="IBCC Membership.dc.html" style="background:#b9985c;color:#1A1A1A;font-size:14px;font-weight:500;padding:12px 22px;border-radius:6px;white-space:nowrap" style-hover="background:#8A6E14;color:#FAF7F2">Become a Member</a>
 </header>
 
-<section data-screen-label="Header" style="padding:96px 64px 64px;background:#FAF7F2">
+<section data-screen-label="Header" style="padding:96px var(--gutter) 64px;background:#FAF7F2">
   <div style="display:flex;gap:64px;align-items:center">
     <div style="flex:1;max-width:560px;display:flex;flex-direction:column;gap:20px">
       <div style="font-size:12px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#0F6E56">Host city · {{ confDates }}</div>
@@ -49,7 +50,7 @@ a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
   </div>
 </section>
 
-<section data-screen-label="Local business context" style="padding:72px 64px;background:#F3E9D2">
+<section data-screen-label="Local business context" style="padding:72px var(--gutter);background:#F3E9D2">
   <div style="display:flex;gap:80px;align-items:flex-start">
     <div style="flex:none;width:300px">
       <div style="font-size:12px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#8A6E14;margin-bottom:16px">The host market</div>
@@ -66,7 +67,7 @@ a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
   </div>
 </section>
 
-<section data-screen-label="Venue" style="padding:88px 64px;background:#FAF7F2">
+<section data-screen-label="Venue" style="padding:88px var(--gutter);background:#FAF7F2">
   <div style="display:flex;gap:64px;align-items:flex-start">
     <div style="flex:1;display:flex;flex-direction:column;gap:16px;max-width:480px">
       <div style="font-size:12px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#8A6E14">The venue</div>
@@ -80,7 +81,7 @@ a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
   </div>
 </section>
 
-<section data-screen-label="Getting there" style="padding:88px 64px;background:#FAF7F2;border-top:1px solid #D9D2C7">
+<section data-screen-label="Getting there" style="padding:88px var(--gutter);background:#FAF7F2;border-top:1px solid #D9D2C7">
   <h2 style="margin:0 0 12px;font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:38px;color:#1A1A1A">Getting there</h2>
   <p style="margin:0 0 40px;font-size:15px;color:#6B6560;max-width:640px">Arrive at Norman Manley International Airport (KIN), Kingston. Approximate direct flight times from member markets:</p>
   <div style="display:flex;flex-direction:column;max-width:880px">
@@ -112,7 +113,7 @@ a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
   </div>
 </section>
 
-<section data-screen-label="Entry requirements" style="padding:80px 64px;background:#F3E9D2">
+<section data-screen-label="Entry requirements" style="padding:80px var(--gutter);background:#F3E9D2">
   <div style="display:flex;gap:64px;align-items:flex-start">
     <div style="flex:none;width:300px">
       <div style="font-size:12px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#8A6E14;margin-bottom:16px">Entry requirements</div>
@@ -128,7 +129,7 @@ a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
 </section>
 
 <sc-if value="{{ showHotels }}" hint-placeholder-val="{{ true }}">
-  <section data-screen-label="Where to stay" style="padding:88px 64px;background:#FAF7F2">
+  <section data-screen-label="Where to stay" style="padding:88px var(--gutter);background:#FAF7F2">
     <h2 style="margin:0 0 12px;font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:38px;color:#1A1A1A">Where to stay</h2>
     <p style="margin:0 0 40px;font-size:15px;color:#6B6560;max-width:640px">Room blocks are held at conference rates until {{ hotelDeadline }} — book with the code in your registration confirmation.</p>
     <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:20px">
@@ -144,7 +145,7 @@ a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
   </section>
 </sc-if>
 
-<section data-screen-label="While you are here" style="padding:88px 64px;background:#FAF7F2;border-top:1px solid #D9D2C7">
+<section data-screen-label="While you are here" style="padding:88px var(--gutter);background:#FAF7F2;border-top:1px solid #D9D2C7">
   <div style="display:flex;gap:64px;align-items:flex-start">
     <div style="flex:none;width:300px">
       <h2 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:34px;line-height:1.2;color:#1A1A1A">While you are here.</h2>
@@ -169,7 +170,7 @@ a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
   </div>
 </section>
 
-<section data-screen-label="Practical notes" style="padding:72px 64px;background:#F3E9D2">
+<section data-screen-label="Practical notes" style="padding:72px var(--gutter);background:#F3E9D2">
   <h2 style="margin:0 0 32px;font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:32px;color:#1A1A1A">Practical notes</h2>
   <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:2px;border:1px solid #D9D2C7;border-radius:8px;overflow:hidden;background:#D9D2C7">
     <div style="background:#FAF7F2;padding:20px 24px"><div style="font-size:11px;font-weight:500;letter-spacing:1px;text-transform:uppercase;color:#8A6E14;margin-bottom:6px">Currency</div><div style="font-size:14px;line-height:1.6">Jamaican dollar (JMD); US dollars and cards widely accepted in Kingston</div></div>
@@ -183,7 +184,7 @@ a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
   </div>
 </section>
 
-<section data-screen-label="Related" style="padding:56px 64px 72px;background:#FAF7F2">
+<section data-screen-label="Related" style="padding:56px var(--gutter) 72px;background:#FAF7F2">
   <div style="border-top:1px solid #D9D2C7;padding-top:28px;display:flex;gap:40px;font-size:14px;font-weight:500">
     <a href="IBCC Registration.dc.html">Registration →</a>
     <a href="IBCC Programme.dc.html">Programme →</a>
@@ -191,7 +192,7 @@ a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
   </div>
 </section>
 
-<footer style="background:#1A1A1A;padding:32px 64px;display:flex;justify-content:space-between;align-items:center;font-size:13px;color:#6B6560">
+<footer style="background:#1A1A1A;padding:32px var(--gutter);display:flex;justify-content:space-between;align-items:center;font-size:13px;color:#6B6560">
   <div>© 2026 International Black Chamber of Commerce</div>
   <div style="display:flex;gap:24px">
     <a href="IBCC Home.dc.html" style="color:#B8B2A8" style-hover="color:#FAF7F2">Home</a>

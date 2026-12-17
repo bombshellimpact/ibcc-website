@@ -14,6 +14,7 @@
 <script src="https://unpkg.com/d3@7.9.0/dist/d3.min.js" integrity="sha384-CjloA8y00+1SDAUkjs099PVfnY2KmDC2BZnws9kh8D/lX1s46w6EPhpXdqMfjK6i" crossorigin="anonymous"></script>
 <script src="https://unpkg.com/topojson-client@3.1.0/dist/topojson-client.min.js" integrity="sha384-Ukv1p/xTma6P4/2bY5KzWBw+ydSpXmhCMtyciIQVDJ1RmOxtCYNMF1uXT9T63H67" crossorigin="anonymous"></script>
 <style>
+:root{--gutter:max(96px,calc((100vw - 1320px)/2))}
 body{margin:0;background:#FAF7F2;font-family:'Inter',-apple-system,sans-serif;color:#3D3A36}
 a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
 .nvg{position:relative}
@@ -24,7 +25,7 @@ a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
 </style>
 </helmet>
 <div style="min-width:1240px">
-<header style="display:flex;align-items:center;gap:32px;padding:14px 48px;background:#FAF7F2;border-bottom:1px solid #D9D2C7;position:relative;z-index:60">
+<header style="display:flex;align-items:center;gap:32px;padding:14px var(--gutter);background:#FAF7F2;border-bottom:1px solid #D9D2C7;position:relative;z-index:60">
   <a href="IBCC Home.dc.html" style="font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:24px;letter-spacing:2px;color:#1A1A1A">IBCC</a>
   <nav style="display:flex;gap:26px;flex:1;font-size:14px;font-weight:500;align-items:center">
     <div class="nvg"><a href="IBCC Network.dc.html" style="display:inline-block;padding:8px 0 6px;color:#0F6E56;border-bottom:2px solid #0F6E56">Our Network <span style="font-size:10px;color:#6B6560">▾</span></a><div class="nvm"><a href="IBCC Network.dc.html#directory">Network Directory</a><a href="IBCC Chapters.dc.html">IBCC Chapters</a><a href="IBCC Corridors.dc.html">Global Business Corridors</a></div></div>
@@ -37,7 +38,7 @@ a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
   <a href="IBCC Membership.dc.html" style="background:#b9985c;color:#1A1A1A;font-size:14px;font-weight:500;padding:12px 22px;border-radius:6px;white-space:nowrap" style-hover="background:#8A6E14;color:#FAF7F2">Become a Member</a>
 </header>
 
-<section data-screen-label="Header" style="padding:96px 64px 56px;background:#FAF7F2">
+<section data-screen-label="Header" style="padding:96px var(--gutter) 56px;background:#FAF7F2">
   <div style="max-width:760px;display:flex;flex-direction:column;gap:20px">
     <div style="font-size:12px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#0F6E56">Global business corridors</div>
     <h1 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:52px;line-height:1.15;color:#1A1A1A">Named routes. Real flow.</h1>
@@ -46,7 +47,7 @@ a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
 </section>
 
 <sc-if value="{{ showMap }}" hint-placeholder-val="{{ true }}">
-  <section data-screen-label="Corridor map" style="padding:0 64px 56px;background:#FAF7F2">
+  <section data-screen-label="Corridor map" style="padding:0 var(--gutter) 56px;background:#FAF7F2">
     <div style="border:1px solid #D9D2C7;border-radius:8px;padding:24px;overflow:hidden">
       <x-import component-from-global-scope="corridor-map" from="./corridor-map.js" corridors="{{ mapData }}" hint-size="100%,540px"></x-import>
       <div style="display:flex;gap:28px;padding:16px 8px 0;font-size:13px;color:#6B6560;align-items:center">
@@ -60,7 +61,7 @@ a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
   </section>
 </sc-if>
 <sc-if value="{{ showThinList }}" hint-placeholder-val="{{ false }}">
-  <section data-screen-label="Thin-state corridors" style="padding:0 64px 56px;background:#FAF7F2">
+  <section data-screen-label="Thin-state corridors" style="padding:0 var(--gutter) 56px;background:#FAF7F2">
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:24px">
       <sc-for list="{{ corridors }}" as="c">
         <a href="#{{ c.id }}" style="border-top:2px solid #1A1A1A;padding:28px 0;color:#3D3A36">
@@ -72,7 +73,7 @@ a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
   </section>
 </sc-if>
 
-<section data-screen-label="Corridor list" style="padding:24px 64px 88px;background:#FAF7F2">
+<section data-screen-label="Corridor list" style="padding:24px var(--gutter) 88px;background:#FAF7F2">
   <div style="display:flex;flex-direction:column;gap:24px">
     <sc-for list="{{ corridors }}" as="c" hint-placeholder-count="3">
       <div id="{{ c.id }}" style="border:1px solid #D9D2C7;border-radius:8px;background:#FAF7F2">
@@ -139,7 +140,7 @@ a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
   </div>
 </section>
 
-<section data-screen-label="How corridors work" style="padding:88px 64px;background:#F3E9D2">
+<section data-screen-label="How corridors work" style="padding:88px var(--gutter);background:#F3E9D2">
   <div style="display:flex;gap:64px;align-items:flex-start">
     <div style="flex:none;max-width:300px">
       <div style="font-size:12px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#8A6E14;margin-bottom:16px">The mechanism</div>
@@ -170,7 +171,7 @@ a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
   </div>
 </section>
 
-<section data-screen-label="Propose a corridor" style="padding:88px 64px;background:#FAF7F2">
+<section data-screen-label="Propose a corridor" style="padding:88px var(--gutter);background:#FAF7F2">
   <div style="border:1px solid #0F6E56;border-radius:8px;background:#E4F0EB;padding:48px 56px;display:flex;align-items:center;gap:48px">
     <div style="flex:1">
       <div style="font-size:12px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#0F6E56;margin-bottom:12px">For member chambers</div>
@@ -181,7 +182,7 @@ a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
   </div>
 </section>
 
-<section data-screen-label="Related links" style="padding:0 64px 72px;background:#FAF7F2">
+<section data-screen-label="Related links" style="padding:0 var(--gutter) 72px;background:#FAF7F2">
   <div style="border-top:1px solid #D9D2C7;padding-top:28px;display:flex;gap:40px;font-size:14px;font-weight:500">
     <a href="IBCC Trade Missions.dc.html">Trade Missions &amp; Delegations →</a>
     <a href="IBCC Resources.dc.html">Cross-Border Trade Quarterly →</a>
@@ -189,7 +190,7 @@ a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
   </div>
 </section>
 
-<footer style="background:#1A1A1A;padding:32px 64px;display:flex;justify-content:space-between;align-items:center;font-size:13px;color:#6B6560">
+<footer style="background:#1A1A1A;padding:32px var(--gutter);display:flex;justify-content:space-between;align-items:center;font-size:13px;color:#6B6560">
   <div>© 2026 International Black Chamber of Commerce</div>
   <div style="display:flex;gap:24px">
     <a href="IBCC Home.dc.html" style="color:#B8B2A8" style-hover="color:#FAF7F2">Home</a>
