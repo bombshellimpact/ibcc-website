@@ -60,11 +60,10 @@ a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
 </header>
 
 <section data-screen-label="Hero" style="position:relative;height:700px;background:#000000">
-  <div style="position:absolute;inset:0;opacity:{{ heroOp0 }};transition:opacity 1.2s"><img src="assets/home-hero.jpg" alt="Black business professionals walking together through a glass-roofed business atrium" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 30%;display:block"></div>
-  <div style="position:absolute;inset:0;opacity:{{ heroOp1 }};transition:opacity 1.2s;pointer-events:none"><image-slot id="home-hero-2" shape="rect" placeholder="Hero 2 — delegation handshake" style="position:absolute;inset:0;width:100%;height:100%"></image-slot></div>
-  <div style="position:absolute;inset:0;opacity:{{ heroOp2 }};transition:opacity 1.2s;pointer-events:none"><image-slot id="home-hero-3" shape="rect" placeholder="Hero 3 — host-city skyline" style="position:absolute;inset:0;width:100%;height:100%"></image-slot></div>
+  <div style="position:absolute;inset:0;opacity:{{ heroOp1 }};transition:opacity 1.2s"><img src="assets/home-hero.jpg" alt="Black business professionals walking together through a glass-roofed business atrium" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 30%;display:block"></div>
+  <div style="position:absolute;inset:0;opacity:{{ heroOp0 }};transition:opacity 1.2s;pointer-events:none"><img src="assets/home-hero-conference.jpg" alt="Delegates shaking hands at a Toronto conference reception, with the CN Tower through the windows" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:70% 40%;display:block"></div>
   <div style="position:absolute;inset:0;background:radial-gradient(55% 75% at 0% 100%,rgba(201,168,106,.38) 0%,rgba(185,152,92,.14) 45%,rgba(0,0,0,0) 75%),radial-gradient(45% 60% at 100% 0%,rgba(201,168,106,.22) 0%,rgba(0,0,0,0) 70%),linear-gradient(90deg,rgba(0,0,0,.92) 0%,rgba(0,0,0,.8) 35%,rgba(0,0,0,.45) 58%,rgba(0,0,0,.1) 80%,rgba(0,0,0,0) 100%);pointer-events:none"></div>
-  <div style="position:absolute;inset:0;display:flex;align-items:center;padding:0 var(--gutter) 110px;pointer-events:none">
+  <div style="position:absolute;inset:0;display:flex;align-items:center;padding:0 var(--gutter) 110px;pointer-events:none;opacity:{{ heroOp1 }};visibility:{{ heroVis1 }};transition:opacity .8s">
     <div style="max-width:680px;display:flex;flex-direction:column;gap:24px">
       <div class="cx-eyebrow" style="font-size:12px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#b9985c">A chamber of chambers</div>
       <h1 style="margin:0;font-family:'DM Sans',sans-serif;font-weight:400;font-size:54px;line-height:1.15;color:#FFFFFF;letter-spacing:-0.025em">The global federation of Black chambers of commerce.</h1>
@@ -75,9 +74,20 @@ a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
       </div>
     </div>
   </div>
-  <div style="position:absolute;right:64px;bottom:24px;display:flex;gap:8px">
+  <div style="position:absolute;inset:0;display:flex;align-items:center;padding:0 var(--gutter) 110px;pointer-events:none;opacity:{{ heroOp0 }};visibility:{{ heroVis0 }};transition:opacity .8s">
+    <div style="max-width:680px;display:flex;flex-direction:column;gap:24px">
+      <div class="cx-eyebrow" style="font-size:12px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#b9985c">Annual Black Chamber Conference</div>
+      <h1 style="margin:0;font-family:'DM Sans',sans-serif;font-weight:400;font-size:54px;line-height:1.15;color:#FFFFFF;letter-spacing:-0.025em">The first conference. {{ confCity }}, 2026.</h1>
+      <p style="margin:0;font-size:17px;line-height:1.7;color:#FFFFFF;max-width:540px">The leaders of Black commerce, in one room for the first time — hosted by the Canadian Black Chamber of Commerce. {{ confDates }}.</p>
+      <div style="display:flex;gap:16px;pointer-events:auto">
+        <a class="cx-btn" href="IBCC Registration.dc.html" style="background:#b9985c;color:#000000;font-size:15px;font-weight:500;padding:14px 28px;border-radius:999px" style-hover="background:#8A6E14;color:#FFFFFF">Register Your Delegation</a>
+        <a class="cx-btn" href="IBCC Conference.dc.html" style="border:1px solid #FFFFFF;color:#FFFFFF;font-size:15px;font-weight:500;padding:13px 27px;border-radius:999px" style-hover="border-color:#b9985c;color:#b9985c">Explore the Conference</a>
+      </div>
+    </div>
+  </div>
+  <div style="position:absolute;right:var(--gutter);bottom:136px;display:flex;gap:10px">
     <sc-for list="{{ heroDots }}" as="d" hint-placeholder-count="3">
-      <button onClick="{{ d.go }}" style="width:10px;height:10px;border-radius:50%;border:1px solid #FFFFFF;background:{{ d.bg }};cursor:pointer;padding:0"></button>
+      <button onClick="{{ d.go }}" aria-label="{{ d.label }}" style="width:10px;height:10px;border-radius:50%;border:1px solid #FFFFFF;background:{{ d.bg }};cursor:pointer;padding:0"></button>
     </sc-for>
   </div>
 </section>
@@ -339,16 +349,20 @@ class Component extends DCLogic {
     "First Annual Black Chamber Conference: Toronto announced as host"
   ];
   componentDidMount() {
-    // Hero rotation paused: only slide 1 has a photo so far. Restore when slides 2 and 3 have images.
+    this.startHero = () => { clearInterval(this.heroTimer); this.heroTimer = setInterval(() => this.setState(s => ({ hero: (s.hero + 1) % 2 })), 7000); };
+    this.rm = window.matchMedia ? window.matchMedia("(prefers-reduced-motion: reduce)") : null;
+    this.onRM = () => { if (this.rm && this.rm.matches) clearInterval(this.heroTimer); else this.startHero(); };
+    if (this.rm && this.rm.addEventListener) this.rm.addEventListener("change", this.onRM);
+    this.onRM();
     this.tickTimer = setInterval(() => this.setState(s => ({ tick: (s.tick + 1) % this.tickerItems.length })), 5000);
   }
-  componentWillUnmount() { clearInterval(this.heroTimer); clearInterval(this.tickTimer); }
+  componentWillUnmount() { if (this.rm && this.rm.removeEventListener) this.rm.removeEventListener("change", this.onRM); clearInterval(this.heroTimer); clearInterval(this.tickTimer); }
   renderVals() {
     const h = this.state.hero;
     return {
       tickerItem: this.tickerItems[this.state.tick],
-      heroOp0: h === 0 ? 1 : 0, heroOp1: h === 1 ? 1 : 0, heroOp2: h === 2 ? 1 : 0,
-      heroDots: [].map(i => ({ go: () => this.setState({ hero: i }), bg: i === h ? "#FFFFFF" : "transparent" })),
+      heroOp0: h === 0 ? 1 : 0, heroOp1: h === 1 ? 1 : 0, heroOp2: 0, heroVis0: h === 0 ? "visible" : "hidden", heroVis1: h === 1 ? "visible" : "hidden",
+      heroDots: [0, 1].map(i => ({ go: () => { this.setState({ hero: i }); this.onRM && this.onRM(); }, bg: i === h ? "#FFFFFF" : "transparent", label: i === 0 ? "Show slide 1: the conference" : "Show slide 2: the federation" })),
       statChambers: this.props.statChambers ?? "24",
       statCountries: this.props.statCountries ?? "12",
       statBusinesses: this.props.statBusinesses ?? "30,000+",
