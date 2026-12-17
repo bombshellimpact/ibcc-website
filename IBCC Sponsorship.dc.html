@@ -199,7 +199,7 @@ a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
 </x-dc>
 <script type="text/x-dc" data-dc-script data-props="{
   &quot;confCity&quot;: {&quot;editor&quot;: &quot;text&quot;, &quot;default&quot;: &quot;Toronto&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Conference&quot;},
-  &quot;confDates&quot;: {&quot;editor&quot;: &quot;text&quot;, &quot;default&quot;: &quot;dates to be confirmed&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Conference&quot;},
+  &quot;confDates&quot;: {&quot;editor&quot;: &quot;text&quot;, &quot;default&quot;: &quot;August 2027&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Conference&quot;},
   &quot;sponsorContact&quot;: {&quot;editor&quot;: &quot;text&quot;, &quot;default&quot;: &quot;[Name]&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Contact&quot;},
   &quot;statDelegates&quot;: {&quot;editor&quot;: &quot;text&quot;, &quot;default&quot;: &quot;500&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Expected figures&quot;}
 }">
@@ -207,7 +207,7 @@ class Component extends DCLogic {
   renderVals() {
     return {
       confCity: this.props.confCity ?? "Toronto",
-      confDates: this.props.confDates ?? "dates to be confirmed",
+      confDates: this.props.confDates ?? "August 2027",
       statChambers: this.props.statChambers ?? "24",
       statCountries: this.props.statCountries ?? "12",
       statBusinesses: this.props.statBusinesses ?? "30,000+",

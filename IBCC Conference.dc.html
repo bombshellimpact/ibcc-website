@@ -63,7 +63,7 @@ a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
         <div class="cx-eyebrow" style="font-size:12px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#8A6E14">The first conference</div>
         <span style="font-size:11px;font-weight:500;border:1px solid #b9985c;color:#8A6E14;border-radius:999px;padding:2px 10px">Hosted by the Canadian Black Chamber of Commerce</span>
       </div>
-      <h1 style="margin:0;font-family:'DM Sans',sans-serif;font-weight:400;font-size:52px;line-height:1.15;color:#000000;letter-spacing:-0.025em">Annual International Black Chamber Conference<br><span style="color:#8A6E14;white-space:nowrap">{{ confCity }} 2027</span></h1>
+      <h1 style="margin:0;font-family:'DM Sans',sans-serif;font-weight:400;font-size:52px;line-height:1.15;color:#000000;letter-spacing:-0.025em">Annual International Black Chamber Conference<br><span style="color:#8A6E14;white-space:nowrap">{{ confCity }}</span></h1>
       <div style="font-size:17px;color:#2B3441">{{ confDates }}</div>
       <p style="margin:0;font-size:17px;line-height:1.7;color:#5E6670;max-width:500px">Where the leaders of Black commerce meet. For the first time, every global Black chamber lands in one place — three days of peer exchange among the presidents and executive directors who run them.</p>
       <div style="display:flex;gap:20px;align-items:center;margin-top:6px">
@@ -222,7 +222,7 @@ a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
 </x-dc>
 <script type="text/x-dc" data-dc-script data-props="{
   &quot;confCity&quot;: {&quot;editor&quot;: &quot;text&quot;, &quot;default&quot;: &quot;Toronto&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Conference&quot;},
-  &quot;confDates&quot;: {&quot;editor&quot;: &quot;text&quot;, &quot;default&quot;: &quot;Dates to be confirmed&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Conference&quot;},
+  &quot;confDates&quot;: {&quot;editor&quot;: &quot;text&quot;, &quot;default&quot;: &quot;August 2027&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Conference&quot;},
   &quot;memberRate&quot;: {&quot;editor&quot;: &quot;text&quot;, &quot;default&quot;: &quot;$895&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Pricing&quot;},
   &quot;nonMemberRate&quot;: {&quot;editor&quot;: &quot;text&quot;, &quot;default&quot;: &quot;$1,495&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Pricing&quot;}
 }">
@@ -230,7 +230,7 @@ class Component extends DCLogic {
   renderVals() {
     return {
       confCity: this.props.confCity ?? "Toronto",
-      confDates: this.props.confDates ?? "Dates to be confirmed",
+      confDates: this.props.confDates ?? "August 2027",
       memberRate: this.props.memberRate ?? "$895",
       nonMemberRate: this.props.nonMemberRate ?? "$1,495",
       savings: "$600",

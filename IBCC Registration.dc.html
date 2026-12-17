@@ -241,7 +241,7 @@ a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
   &quot;earlyDeadline&quot;: {&quot;editor&quot;: &quot;text&quot;, &quot;default&quot;: &quot;[date]&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Rates&quot;},
   &quot;accreditationDeadline&quot;: {&quot;editor&quot;: &quot;text&quot;, &quot;default&quot;: &quot;[date — before general registration closes]&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Accreditation&quot;},
   &quot;refundDeadline&quot;: {&quot;editor&quot;: &quot;text&quot;, &quot;default&quot;: &quot;[date]&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Policies&quot;},
-  &quot;confDates&quot;: {&quot;editor&quot;: &quot;text&quot;, &quot;default&quot;: &quot;dates to be confirmed&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Conference&quot;}
+  &quot;confDates&quot;: {&quot;editor&quot;: &quot;text&quot;, &quot;default&quot;: &quot;August 2027&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Conference&quot;}
 }">
 class Component extends DCLogic {
   // Rates hidden until set — flip ratesPublished (Tweak) when they are.
@@ -254,7 +254,7 @@ class Component extends DCLogic {
     const published = this.props.ratesPublished ?? false;
     return {
       confCity: this.props.confCity ?? "Toronto, Canada",
-      confDates: this.props.confDates ?? "dates to be confirmed",
+      confDates: this.props.confDates ?? "August 2027",
       regStatusLine: this.props.regStatusLine ?? "Registration opens with the published rates — leave an email below to be notified.",
       earlyDeadline: this.props.earlyDeadline ?? "[date]",
       accreditationDeadline: this.props.accreditationDeadline ?? "[date — before general registration closes]",

@@ -80,7 +80,7 @@ a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
   <div style="position:absolute;inset:0;display:flex;align-items:center;padding:0 var(--gutter) 110px;pointer-events:none;opacity:{{ heroOp0 }};visibility:{{ heroVis0 }};transition:opacity .8s">
     <div style="max-width:680px;display:flex;flex-direction:column;gap:24px">
       <div class="cx-eyebrow" style="font-size:12px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#b9985c">Annual International Black Chamber Conference</div>
-      <h1 style="margin:0;font-family:'DM Sans',sans-serif;font-weight:400;font-size:54px;line-height:1.15;color:#FFFFFF;letter-spacing:-0.025em">The first conference.<br><span style="white-space:nowrap">{{ confCity }} 2027.</span></h1>
+      <h1 style="margin:0;font-family:'DM Sans',sans-serif;font-weight:400;font-size:54px;line-height:1.15;color:#FFFFFF;letter-spacing:-0.025em">The first conference.<br><span style="white-space:nowrap">{{ confCity }}.</span></h1>
       <p style="margin:0;font-size:17px;line-height:1.7;color:#FFFFFF;max-width:540px">The leaders of Black commerce, in one room for the first time — hosted by the Canadian Black Chamber of Commerce. {{ confDates }}.</p>
       <div style="display:flex;gap:16px;pointer-events:auto">
         <a class="cx-btn" href="IBCC Registration.dc.html" style="background:#b9985c;color:#000000;font-size:15px;font-weight:500;padding:14px 28px;border-radius:999px" style-hover="background:#0F6E56;color:#FFFFFF">Register Your Delegation</a>
@@ -214,7 +214,7 @@ a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
         <div class="cx-eyebrow" style="font-size:12px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#8A6E14">Flagship event</div>
         <span style="font-size:11px;font-weight:500;border:1px solid #b9985c;color:#8A6E14;border-radius:999px;padding:2px 10px">Hosted by the Canadian Black Chamber of Commerce</span>
       </div>
-      <h2 style="margin:0;font-family:'DM Sans',sans-serif;font-weight:400;font-size:38px;line-height:1.2;color:#000000;letter-spacing:-0.025em">Annual International Black Chamber Conference<br><span style="color:#8A6E14;white-space:nowrap">{{ confCity }} 2027</span></h2>
+      <h2 style="margin:0;font-family:'DM Sans',sans-serif;font-weight:400;font-size:38px;line-height:1.2;color:#000000;letter-spacing:-0.025em">Annual International Black Chamber Conference<br><span style="color:#8A6E14;white-space:nowrap">{{ confCity }}</span></h2>
       <div style="font-size:17px;color:#2B3441">{{ confDates }}</div>
       <p style="margin:0;font-size:17px;line-height:1.7;color:#5E6670;max-width:480px">Where the leaders of Black commerce meet — every global Black chamber, in one place, for the first time.</p>
       <div style="display:flex;gap:20px;align-items:center;margin-top:6px">
@@ -338,7 +338,7 @@ a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
 </x-dc>
 <script type="text/x-dc" data-dc-script data-props="{
   &quot;confCity&quot;: {&quot;editor&quot;: &quot;text&quot;, &quot;default&quot;: &quot;Toronto&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Conference&quot;},
-  &quot;confDates&quot;: {&quot;editor&quot;: &quot;text&quot;, &quot;default&quot;: &quot;Dates to be confirmed&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Conference&quot;},
+  &quot;confDates&quot;: {&quot;editor&quot;: &quot;text&quot;, &quot;default&quot;: &quot;August 2027&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Conference&quot;},
   &quot;statChambers&quot;: {&quot;editor&quot;: &quot;text&quot;, &quot;default&quot;: &quot;24&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Footprint stats&quot;},
   &quot;statCountries&quot;: {&quot;editor&quot;: &quot;text&quot;, &quot;default&quot;: &quot;12&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Footprint stats&quot;},
   &quot;statBusinesses&quot;: {&quot;editor&quot;: &quot;text&quot;, &quot;default&quot;: &quot;30,000+&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Footprint stats&quot;},
@@ -371,7 +371,7 @@ class Component extends DCLogic {
       statBusinesses: this.props.statBusinesses ?? "30,000+",
       statDelegates: this.props.statDelegates ?? "500",
       confCity: this.props.confCity ?? "Toronto",
-      confDates: this.props.confDates ?? "Dates to be confirmed",
+      confDates: this.props.confDates ?? "August 2027",
       services: [
         { title: "Make connections", desc: "Reciprocal introductions across every member territory.", href: "IBCC Network.dc.html" },
         { title: "Access finance", desc: "Participating banks and Black-owned institutions.", href: "IBCC Investment.dc.html" },

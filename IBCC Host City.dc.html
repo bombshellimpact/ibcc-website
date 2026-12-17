@@ -213,7 +213,7 @@ a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
 <script type="text/x-dc" data-dc-script data-props="{
   &quot;hostCity&quot;: {&quot;editor&quot;: &quot;text&quot;, &quot;default&quot;: &quot;Toronto&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Host&quot;},
   &quot;hostCountry&quot;: {&quot;editor&quot;: &quot;text&quot;, &quot;default&quot;: &quot;Canada&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Host&quot;},
-  &quot;confDates&quot;: {&quot;editor&quot;: &quot;text&quot;, &quot;default&quot;: &quot;dates to be confirmed&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Host&quot;},
+  &quot;confDates&quot;: {&quot;editor&quot;: &quot;text&quot;, &quot;default&quot;: &quot;August 2027&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Host&quot;},
   &quot;venueName&quot;: {&quot;editor&quot;: &quot;text&quot;, &quot;default&quot;: &quot;[Venue — to be confirmed]&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Venue&quot;},
   &quot;venueAddress&quot;: {&quot;editor&quot;: &quot;text&quot;, &quot;default&quot;: &quot;Downtown Toronto, Ontario, Canada&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Venue&quot;},
   &quot;showHotels&quot;: {&quot;editor&quot;: &quot;boolean&quot;, &quot;default&quot;: true, &quot;tsType&quot;: &quot;boolean&quot;, &quot;section&quot;: &quot;Hotels&quot;},
@@ -231,7 +231,7 @@ class Component extends DCLogic {
     return {
       hostCity: this.props.hostCity ?? "Toronto",
       hostCountry: this.props.hostCountry ?? "Canada",
-      confDates: this.props.confDates ?? "dates to be confirmed",
+      confDates: this.props.confDates ?? "August 2027",
       venueName: this.props.venueName ?? "[Venue — to be confirmed]",
       venueAddress: this.props.venueAddress ?? "Downtown Toronto, Ontario, Canada",
       visaReviewed: this.props.visaReviewed ?? "August 2026",
