@@ -182,39 +182,6 @@ a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
   </div>
 </section>
 
-<section data-screen-label="Pillars" style="padding:0 var(--gutter);background:#FFFFFF">
-    <div style="padding:96px 0 104px">
-    <div class="cx-eyebrow" style="font-size:12px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#8A6E14;margin-bottom:16px">What we do</div>
-    <h2 style="margin:0 0 48px;font-family:'DM Sans',sans-serif;font-weight:400;font-size:46px;line-height:1.2;color:#000000;max-width:620px;letter-spacing:-0.025em">Three commitments to every member.</h2>
-    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:24px">
-      <div style="border:1px solid #DDE3E6;border-radius:0;padding:32px;display:flex;flex-direction:column;gap:14px">
-        <div style="font-family:'DM Sans',sans-serif;font-weight:400;font-size:24px;color:#000000;letter-spacing:-0.025em">Convene</div>
-        <p style="margin:0;font-size:15px;line-height:1.7">The Annual International Black Chamber Conference and year-round leadership forums bring chamber executives to one table.</p>
-      </div>
-      <div style="border:1px solid #DDE3E6;border-radius:0;padding:32px;display:flex;flex-direction:column;gap:14px">
-        <div style="font-family:'DM Sans',sans-serif;font-weight:400;font-size:24px;color:#000000;letter-spacing:-0.025em">Connect</div>
-        <p style="margin:0;font-size:15px;line-height:1.7">Reciprocal access moves business between member chambers on every continent.</p>
-      </div>
-      <div style="border:1px solid #DDE3E6;border-radius:0;padding:32px;display:flex;flex-direction:column;gap:14px">
-        <div style="font-family:'DM Sans',sans-serif;font-weight:400;font-size:24px;color:#000000;letter-spacing:-0.025em">Champion</div>
-        <p style="margin:0;font-size:15px;line-height:1.7">One collective voice for Black enterprise on climate, tariffs, labour, and immigration.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section data-screen-label="Service tiles" style="padding:88px var(--gutter);background:radial-gradient(80% 120% at 100% 0%,rgba(201,168,106,.34) 0%,rgba(185,152,92,.12) 38%,rgba(0,0,0,0) 68%),radial-gradient(60% 90% at 0% 100%,rgba(185,152,92,.14) 0%,rgba(0,0,0,0) 60%),#000000">
-  <h2 style="margin:0 0 40px;font-family:'DM Sans',sans-serif;font-weight:400;font-size:46px;color:#FFFFFF;letter-spacing:-0.025em">What can we do to help?</h2>
-  <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:16px">
-    <sc-for list="{{ services }}" as="s" hint-placeholder-count="8">
-      <a href="{{ s.href }}" style="display:flex;flex-direction:column;gap:8px;border:1px solid #2E2E2E;border-radius:0;padding:22px;background:#121212;color:#FFFFFF" style-hover="border-color:#b9985c">
-        <div style="font-size:15px;font-weight:500;color:#FFFFFF">{{ s.title }}</div>
-        <div style="font-size:13px;color:#B8BEC5;line-height:1.6">{{ s.desc }}</div>
-      </a>
-    </sc-for>
-  </div>
-</section>
-
 <section data-screen-label="Conference banner" style="padding:88px var(--gutter);background:#FFFFFF;border-bottom:1px solid #DDE3E6">
   <div style="display:flex;align-items:center;gap:64px">
     <div style="flex:1;display:flex;flex-direction:column;gap:18px">
@@ -233,6 +200,18 @@ a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
     <div style="width:460px;height:300px;border-radius:0;overflow:hidden;flex:none">
       <img src="assets/home-hero-conference.jpg" alt="Delegates at a Toronto conference reception, with the CN Tower through the windows" style="display:block;width:100%;height:100%;object-fit:cover;object-position:62% 40%">
     </div>
+  </div>
+</section>
+
+<section data-screen-label="Service tiles" style="padding:88px var(--gutter);background:radial-gradient(80% 120% at 100% 0%,rgba(201,168,106,.34) 0%,rgba(185,152,92,.12) 38%,rgba(0,0,0,0) 68%),radial-gradient(60% 90% at 0% 100%,rgba(185,152,92,.14) 0%,rgba(0,0,0,0) 60%),#000000">
+  <h2 style="margin:0 0 40px;font-family:'DM Sans',sans-serif;font-weight:400;font-size:46px;color:#FFFFFF;letter-spacing:-0.025em">What can we do to help?</h2>
+  <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:16px">
+    <sc-for list="{{ services }}" as="s" hint-placeholder-count="8">
+      <a href="{{ s.href }}" style="display:flex;flex-direction:column;gap:8px;border:1px solid #2E2E2E;border-radius:0;padding:22px;background:#121212;color:#FFFFFF" style-hover="border-color:#b9985c">
+        <div style="font-size:15px;font-weight:500;color:#FFFFFF">{{ s.title }}</div>
+        <div style="font-size:13px;color:#B8BEC5;line-height:1.6">{{ s.desc }}</div>
+      </a>
+    </sc-for>
   </div>
 </section>
 
@@ -255,7 +234,6 @@ a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
     </sc-for>
   </div>
 </section>
-
 
 <section data-screen-label="Magazine + newsletter" style="padding:72px var(--gutter);background:#FFFFFF;border-top:1px solid #DDE3E6;display:flex;gap:64px;align-items:center">
   <div style="flex:1;display:flex;gap:24px;align-items:center">
