@@ -109,13 +109,13 @@ a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
   </div>
 </section>
 
-<section data-screen-label="Service tiles" style="padding:80px var(--gutter);background:#F0F3F4">
-  <h2 style="margin:0 0 40px;font-family:'DM Sans',sans-serif;font-weight:400;font-size:38px;color:#101824;letter-spacing:-0.025em">What can we do to help?</h2>
+<section data-screen-label="Service tiles" style="padding:88px var(--gutter);background:#000000">
+  <h2 style="margin:0 0 40px;font-family:'DM Sans',sans-serif;font-weight:400;font-size:38px;color:#FFFFFF;letter-spacing:-0.025em">What can we do to help?</h2>
   <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:16px">
     <sc-for list="{{ services }}" as="s" hint-placeholder-count="8">
-      <a href="{{ s.href }}" style="display:flex;flex-direction:column;gap:8px;border:1px solid #DDE3E6;border-radius:8px;padding:22px;background:#FFFFFF;color:#2B3441" style-hover="border-color:#0F6E56">
-        <div style="font-size:15px;font-weight:500;color:#101824">{{ s.title }}</div>
-        <div style="font-size:13px;color:#5E6670;line-height:1.6">{{ s.desc }}</div>
+      <a href="{{ s.href }}" style="display:flex;flex-direction:column;gap:8px;border:1px solid #2E2E2E;border-radius:0;padding:22px;background:#121212;color:#FFFFFF" style-hover="border-color:#b9985c">
+        <div style="font-size:15px;font-weight:500;color:#FFFFFF">{{ s.title }}</div>
+        <div style="font-size:13px;color:#B8BEC5;line-height:1.6">{{ s.desc }}</div>
       </a>
     </sc-for>
   </div>
