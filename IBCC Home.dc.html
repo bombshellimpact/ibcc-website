@@ -51,10 +51,10 @@ a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
 </header>
 
 <section data-screen-label="Hero" style="position:relative;height:620px;background:#101824">
-  <div style="position:absolute;inset:0;opacity:{{ heroOp0 }};transition:opacity 1.2s"><image-slot id="home-hero-1" shape="rect" placeholder="Hero 1 — plenary, warm editorial light" style="position:absolute;inset:0;width:100%;height:100%"></image-slot></div>
+  <div style="position:absolute;inset:0;opacity:{{ heroOp0 }};transition:opacity 1.2s"><img src="assets/home-hero.jpg" alt="Black business professionals walking together through a glass-roofed business atrium" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 30%;display:block"></div>
   <div style="position:absolute;inset:0;opacity:{{ heroOp1 }};transition:opacity 1.2s;pointer-events:none"><image-slot id="home-hero-2" shape="rect" placeholder="Hero 2 — delegation handshake" style="position:absolute;inset:0;width:100%;height:100%"></image-slot></div>
   <div style="position:absolute;inset:0;opacity:{{ heroOp2 }};transition:opacity 1.2s;pointer-events:none"><image-slot id="home-hero-3" shape="rect" placeholder="Hero 3 — host-city skyline" style="position:absolute;inset:0;width:100%;height:100%"></image-slot></div>
-  <div style="position:absolute;inset:0;background:linear-gradient(90deg,rgba(16,24,36,.75) 0%,rgba(16,24,36,.45) 55%,rgba(16,24,36,.12) 100%);pointer-events:none"></div>
+  <div style="position:absolute;inset:0;background:linear-gradient(90deg,rgba(16,24,36,.88) 0%,rgba(16,24,36,.72) 38%,rgba(16,24,36,.25) 68%,rgba(16,24,36,.05) 100%);pointer-events:none"></div>
   <div style="position:absolute;inset:0;display:flex;align-items:center;padding:0 var(--gutter);pointer-events:none">
     <div style="max-width:680px;display:flex;flex-direction:column;gap:24px">
       <div class="cx-eyebrow" style="font-size:12px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#b9985c">A chamber of chambers</div>
@@ -302,7 +302,7 @@ a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
 </div>
 </x-dc>
 <script type="text/x-dc" data-dc-script data-props="{
-  &quot;confCity&quot;: {&quot;editor&quot;: &quot;text&quot;, &quot;default&quot;: &quot;Jamaica&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Conference&quot;},
+  &quot;confCity&quot;: {&quot;editor&quot;: &quot;text&quot;, &quot;default&quot;: &quot;Toronto&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Conference&quot;},
   &quot;confDates&quot;: {&quot;editor&quot;: &quot;text&quot;, &quot;default&quot;: &quot;Dates to be confirmed&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Conference&quot;},
   &quot;statChambers&quot;: {&quot;editor&quot;: &quot;text&quot;, &quot;default&quot;: &quot;24&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Footprint stats&quot;},
   &quot;statCountries&quot;: {&quot;editor&quot;: &quot;text&quot;, &quot;default&quot;: &quot;12&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Footprint stats&quot;},
@@ -314,10 +314,10 @@ class Component extends DCLogic {
   tickerItems = [
     "IBCC statement on tariff changes affecting cross-border Black trade",
     "Membership applications now open — free first year for member chambers",
-    "First Annual Black Chamber Conference: Jamaica announced as host"
+    "First Annual Black Chamber Conference: Toronto announced as host"
   ];
   componentDidMount() {
-    this.heroTimer = setInterval(() => this.setState(s => ({ hero: (s.hero + 1) % 3 })), 6000);
+    // Hero rotation paused: only slide 1 has a photo so far. Restore when slides 2 and 3 have images.
     this.tickTimer = setInterval(() => this.setState(s => ({ tick: (s.tick + 1) % this.tickerItems.length })), 5000);
   }
   componentWillUnmount() { clearInterval(this.heroTimer); clearInterval(this.tickTimer); }
@@ -326,12 +326,12 @@ class Component extends DCLogic {
     return {
       tickerItem: this.tickerItems[this.state.tick],
       heroOp0: h === 0 ? 1 : 0, heroOp1: h === 1 ? 1 : 0, heroOp2: h === 2 ? 1 : 0,
-      heroDots: [0, 1, 2].map(i => ({ go: () => this.setState({ hero: i }), bg: i === h ? "#FFFFFF" : "transparent" })),
+      heroDots: [].map(i => ({ go: () => this.setState({ hero: i }), bg: i === h ? "#FFFFFF" : "transparent" })),
       statChambers: this.props.statChambers ?? "24",
       statCountries: this.props.statCountries ?? "12",
       statBusinesses: this.props.statBusinesses ?? "30,000+",
       statDelegates: this.props.statDelegates ?? "500",
-      confCity: this.props.confCity ?? "Jamaica",
+      confCity: this.props.confCity ?? "Toronto",
       confDates: this.props.confDates ?? "Dates to be confirmed",
       services: [
         { title: "Make connections", desc: "Reciprocal introductions across every member territory.", href: "IBCC Network.dc.html" },
@@ -346,7 +346,7 @@ class Component extends DCLogic {
       news: [
         { slot: "news-1", cat: "Announcements", title: "IBCC welcomes three founding member chambers", date: "June 2026" },
         { slot: "news-2", cat: "Chamber spotlights", title: "Spotlight: the chamber connecting Lagos to the world", date: "July 2026" },
-        { slot: "news-3", cat: "Conference news", title: "Jamaica named first conference host", date: "August 2026" },
+        { slot: "news-3", cat: "Conference news", title: "Toronto named first conference host", date: "August 2026" },
         { slot: "news-4", cat: "Research", title: "The State of the Global African Diaspora Economy 2026", date: "May 2026" }
       ]
     };

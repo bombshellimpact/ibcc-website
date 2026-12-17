@@ -69,7 +69,7 @@ a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
       </div>
     </div>
     <div style="width:480px;height:340px;border-radius:0;overflow:hidden;flex:none">
-      <image-slot id="conf-hero" shape="rect" placeholder="Conference flyer image / Jamaica"></image-slot>
+      <image-slot id="conf-hero" shape="rect" placeholder="Conference flyer image / Toronto"></image-slot>
     </div>
   </div>
 </section>
@@ -181,12 +181,12 @@ a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
 <section data-screen-label="Host city" style="padding:88px var(--gutter);background:#FFFFFF">
   <div style="display:flex;align-items:center;gap:64px">
     <div style="width:560px;height:340px;border-radius:0;overflow:hidden;flex:none">
-      <image-slot id="conf-venue" shape="rect" placeholder="Host-city photo — Jamaica"></image-slot>
+      <image-slot id="conf-venue" shape="rect" placeholder="Host-city photo — Toronto"></image-slot>
     </div>
     <div style="flex:1;display:flex;flex-direction:column;gap:16px">
       <div class="cx-eyebrow" style="font-size:12px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#8A6E14">The host city</div>
       <h2 style="margin:0;font-family:'DM Sans',sans-serif;font-weight:400;font-size:38px;color:#101824;letter-spacing:-0.025em">{{ confCity }}</h2>
-      <p style="margin:0;font-size:17px;line-height:1.7;max-width:480px">The conference travels: a rotating host model brings the network to a different member territory each year. The first edition lands in Jamaica — venue, city, and hotel block details follow with registration.</p>
+      <p style="margin:0;font-size:17px;line-height:1.7;max-width:480px">The conference travels: a rotating host model brings the network to a different member territory each year. The first edition lands in Toronto — venue, city, and hotel block details follow with registration.</p>
     </div>
   </div>
 </section>
@@ -218,7 +218,7 @@ a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
 </div>
 </x-dc>
 <script type="text/x-dc" data-dc-script data-props="{
-  &quot;confCity&quot;: {&quot;editor&quot;: &quot;text&quot;, &quot;default&quot;: &quot;Jamaica&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Conference&quot;},
+  &quot;confCity&quot;: {&quot;editor&quot;: &quot;text&quot;, &quot;default&quot;: &quot;Toronto&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Conference&quot;},
   &quot;confDates&quot;: {&quot;editor&quot;: &quot;text&quot;, &quot;default&quot;: &quot;Dates to be confirmed&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Conference&quot;},
   &quot;memberRate&quot;: {&quot;editor&quot;: &quot;text&quot;, &quot;default&quot;: &quot;$895&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Pricing&quot;},
   &quot;nonMemberRate&quot;: {&quot;editor&quot;: &quot;text&quot;, &quot;default&quot;: &quot;$1,495&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Pricing&quot;}
@@ -226,7 +226,7 @@ a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
 class Component extends DCLogic {
   renderVals() {
     return {
-      confCity: this.props.confCity ?? "Jamaica",
+      confCity: this.props.confCity ?? "Toronto",
       confDates: this.props.confDates ?? "Dates to be confirmed",
       memberRate: this.props.memberRate ?? "$895",
       nonMemberRate: this.props.nonMemberRate ?? "$1,495",
