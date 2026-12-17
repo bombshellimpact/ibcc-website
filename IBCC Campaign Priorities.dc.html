@@ -137,7 +137,7 @@ a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
 </div>
 </x-dc>
 <script type="text/x-dc" data-dc-script data-props="{
-  &quot;cycleLine&quot;: {&quot;editor&quot;: &quot;text&quot;, &quot;default&quot;: &quot;Current cycle: proposed for ratification at the first Annual Black Chamber Conference, Toronto 2026.&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Status&quot;}
+  &quot;cycleLine&quot;: {&quot;editor&quot;: &quot;text&quot;, &quot;default&quot;: &quot;Current cycle: proposed for ratification at the first Annual Black Chamber Conference, Toronto 2027.&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Status&quot;}
 }">
 class Component extends DCLogic {
   // All Proposed until the membership convenes. "Achieved" is deliberately not used at launch.
@@ -175,7 +175,7 @@ class Component extends DCLogic {
   ];
   renderVals() {
     return {
-      cycleLine: this.props.cycleLine ?? "Current cycle: proposed for ratification at the first Annual Black Chamber Conference, Toronto 2026.",
+      cycleLine: this.props.cycleLine ?? "Current cycle: proposed for ratification at the first Annual Black Chamber Conference, Toronto 2027.",
       priorities: this.data.map((p, i) => ({
         ...p,
         lead: p.lead.replace("&amp;", "&"),
