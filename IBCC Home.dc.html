@@ -15,6 +15,13 @@
 <style>
 :root{--gutter:max(96px,calc((100vw - 1320px)/2))}
 body{font-weight:300 !important}
+.iam-card{transition:background-color .25s,border-color .25s}
+.iam-card .iam-t,.iam-card .iam-d,.iam-card .iam-l{transition:color .25s}
+.iam-card:hover,.iam-card:focus-visible{background:#000 !important;border-color:#000 !important}
+.iam-card:hover .iam-t,.iam-card:focus-visible .iam-t{color:#FFFFFF !important}
+.iam-card:hover .iam-d,.iam-card:focus-visible .iam-d{color:#D5D9DE !important}
+.iam-card:hover .iam-l,.iam-card:focus-visible .iam-l{color:#C9A86A !important}
+@media (prefers-reduced-motion: reduce){.iam-card,.iam-card *{transition:none !important}}
 .cx-btn{border-radius:999px !important;display:inline-flex;align-items:center;gap:8px}
 .cx-btn::after{content:"\2197";font-size:.95em;line-height:1}
 .cx-eyebrow{display:inline-flex !important;align-items:center;gap:14px}
@@ -79,25 +86,25 @@ a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
     <div style="flex:1;height:1px;background:#DDE3E6"></div>
   </div>
   <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:20px">
-    <a href="IBCC Membership.dc.html" style="display:flex;flex-direction:column;gap:10px;border:1px solid #DDE3E6;border-radius:8px;padding:24px;color:#2B3441" style-hover="border-color:#0F6E56">
-      <div style="font-family:'DM Sans',sans-serif;font-weight:400;font-size:20px;color:#101824">Chamber President</div>
-      <div style="font-size:13px;color:#5E6670;line-height:1.6">Why federate, and what membership delivers.</div>
-      <div style="color:#0F6E56;font-size:13px;font-weight:500">What we offer →</div>
+    <a href="IBCC Membership.dc.html" class="iam-card" style="display:flex;flex-direction:column;gap:10px;border:1px solid #DDE3E6;border-radius:0;padding:24px;color:#2B3441">
+      <div class="iam-t" style="font-family:'DM Sans',sans-serif;font-weight:400;font-size:20px;color:#101824">Chamber President</div>
+      <div class="iam-d" style="font-size:13px;color:#5E6670;line-height:1.6">Why federate, and what membership delivers.</div>
+      <div class="iam-l" style="color:#0F6E56;font-size:13px;font-weight:500">What we offer →</div>
     </a>
-    <a href="IBCC Membership.dc.html" style="display:flex;flex-direction:column;gap:10px;border:1px solid #DDE3E6;border-radius:8px;padding:24px;color:#2B3441" style-hover="border-color:#0F6E56">
-      <div style="font-family:'DM Sans',sans-serif;font-weight:400;font-size:20px;color:#101824">Business Association</div>
-      <div style="font-size:13px;color:#5E6670;line-height:1.6">Affiliate membership for Black business associations.</div>
-      <div style="color:#0F6E56;font-size:13px;font-weight:500">Affiliate membership →</div>
+    <a href="IBCC Membership.dc.html" class="iam-card" style="display:flex;flex-direction:column;gap:10px;border:1px solid #DDE3E6;border-radius:0;padding:24px;color:#2B3441">
+      <div class="iam-t" style="font-family:'DM Sans',sans-serif;font-weight:400;font-size:20px;color:#101824">Business Association</div>
+      <div class="iam-d" style="font-size:13px;color:#5E6670;line-height:1.6">Affiliate membership for Black business associations.</div>
+      <div class="iam-l" style="color:#0F6E56;font-size:13px;font-weight:500">Affiliate membership →</div>
     </a>
-    <a href="IBCC Conference.dc.html" style="display:flex;flex-direction:column;gap:10px;border:1px solid #DDE3E6;border-radius:8px;padding:24px;color:#2B3441" style-hover="border-color:#0F6E56">
-      <div style="font-family:'DM Sans',sans-serif;font-weight:400;font-size:20px;color:#101824">Sponsor or Partner</div>
-      <div style="font-size:13px;color:#5E6670;line-height:1.6">Reach the leaders of Black commerce in one room.</div>
-      <div style="color:#0F6E56;font-size:13px;font-weight:500">Sponsorship →</div>
+    <a href="IBCC Conference.dc.html" class="iam-card" style="display:flex;flex-direction:column;gap:10px;border:1px solid #DDE3E6;border-radius:0;padding:24px;color:#2B3441">
+      <div class="iam-t" style="font-family:'DM Sans',sans-serif;font-weight:400;font-size:20px;color:#101824">Sponsor or Partner</div>
+      <div class="iam-d" style="font-size:13px;color:#5E6670;line-height:1.6">Reach the leaders of Black commerce in one room.</div>
+      <div class="iam-l" style="color:#0F6E56;font-size:13px;font-weight:500">Sponsorship →</div>
     </a>
-    <a href="IBCC Contact.dc.html" style="display:flex;flex-direction:column;gap:10px;border:1px solid #DDE3E6;border-radius:8px;padding:24px;color:#2B3441" style-hover="border-color:#0F6E56">
-      <div style="font-family:'DM Sans',sans-serif;font-weight:400;font-size:20px;color:#101824">Media</div>
-      <div style="font-size:13px;color:#5E6670;line-height:1.6">Coverage resources and press contacts.</div>
-      <div style="color:#0F6E56;font-size:13px;font-weight:500">Press room →</div>
+    <a href="IBCC Contact.dc.html" class="iam-card" style="display:flex;flex-direction:column;gap:10px;border:1px solid #DDE3E6;border-radius:0;padding:24px;color:#2B3441">
+      <div class="iam-t" style="font-family:'DM Sans',sans-serif;font-weight:400;font-size:20px;color:#101824">Media</div>
+      <div class="iam-d" style="font-size:13px;color:#5E6670;line-height:1.6">Coverage resources and press contacts.</div>
+      <div class="iam-l" style="color:#0F6E56;font-size:13px;font-weight:500">Press room →</div>
     </a>
   </div>
 </section>
