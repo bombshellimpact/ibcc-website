@@ -10,101 +10,106 @@
 <helmet data-dc-atomics>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
 <style>
 :root{--gutter:max(96px,calc((100vw - 1320px)/2))}
-body{margin:0;background:#FAF7F2;font-family:'Inter',-apple-system,sans-serif;color:#3D3A36}
+body{font-weight:300 !important}
+.cx-btn{border-radius:999px !important;display:inline-flex;align-items:center;gap:8px}
+.cx-btn::after{content:"\2197";font-size:.95em;line-height:1}
+.cx-eyebrow{display:inline-flex !important;align-items:center;gap:14px}
+.cx-eyebrow::after{content:"";width:28px;height:1px;background:currentColor;opacity:.8}
+body{margin:0;background:#FFFFFF;font-family:'DM Sans',-apple-system,sans-serif;color:#2B3441}
 a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
 .nvg{position:relative}
-.nvg .nvm{display:none;position:absolute;top:100%;left:-18px;background:#FAF7F2;border:1px solid #D9D2C7;border-radius:8px;padding:10px 0;min-width:240px;box-shadow:0 10px 28px rgba(26,26,26,.14);flex-direction:column;z-index:70}
+.nvg .nvm{display:none;position:absolute;top:100%;left:-18px;background:#FFFFFF;border:1px solid #DDE3E6;border-radius:8px;padding:10px 0;min-width:240px;box-shadow:0 10px 28px rgba(16,24,36,.14);flex-direction:column;z-index:70}
 .nvg:hover .nvm{display:flex}
-.nvm a{display:block;padding:8px 20px;font-size:14px;font-weight:400;color:#3D3A36;white-space:nowrap}
-.nvm a:hover{background:#F3E9D2;color:#0F6E56}
+.nvm a{display:block;padding:8px 20px;font-size:14px;font-weight:400;color:#2B3441;white-space:nowrap}
+.nvm a:hover{background:#F0F3F4;color:#0F6E56}
 </style>
 </helmet>
 <div style="min-width:1240px">
-<header style="display:flex;align-items:center;gap:32px;padding:14px var(--gutter);background:#FAF7F2;border-bottom:1px solid #D9D2C7;position:relative;z-index:60">
-  <a href="IBCC Home.dc.html" style="font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:24px;letter-spacing:2px;color:#1A1A1A">IBCC</a>
+<header style="display:flex;align-items:center;gap:32px;padding:14px var(--gutter);background:#FFFFFF;border-bottom:1px solid #DDE3E6;position:relative;z-index:60">
+  <a href="IBCC Home.dc.html" style="font-family:'DM Sans',sans-serif;font-weight:700;font-size:24px;letter-spacing:.5px;color:#101824">IBCC</a>
   <nav style="display:flex;gap:26px;flex:1;font-size:14px;font-weight:500;align-items:center">
-    <div class="nvg"><a href="IBCC Network.dc.html" style="display:inline-block;padding:8px 0 6px;color:#1A1A1A">Our Network <span style="font-size:10px;color:#6B6560">▾</span></a><div class="nvm"><a href="IBCC Network.dc.html#directory">Network Directory</a><a href="IBCC Network.dc.html#chapters">IBCC Chapters</a><a href="IBCC Corridors.dc.html">Global Business Corridors</a></div></div>
-    <div class="nvg"><a href="IBCC Trade.dc.html" style="display:inline-block;padding:8px 0 6px;color:#1A1A1A">Business &amp; Trade <span style="font-size:10px;color:#6B6560">▾</span></a><div class="nvm"><a href="IBCC Trade.dc.html">Trade &amp; Business Hub</a><a href="IBCC Market Entry.dc.html">Market Entry &amp; Export Support</a><a href="IBCC Trade Missions.dc.html">Trade Missions &amp; Delegations</a><a href="IBCC Investment.dc.html">Investment &amp; Capital</a><a href="IBCC Groups.dc.html">Business Sectors &amp; Groups</a></div></div>
-    <div class="nvg"><a href="IBCC Policy.dc.html" style="display:inline-block;padding:8px 0 6px;color:#1A1A1A">Policy &amp; Advocacy <span style="font-size:10px;color:#6B6560">▾</span></a><div class="nvm"><a href="IBCC Policy.dc.html">Overview</a><a href="IBCC Campaign Priorities.dc.html">Campaign Priorities</a><a href="IBCC Submissions.dc.html">Submissions &amp; Letters</a><a href="IBCC Data Lab.dc.html">Business Data Lab</a></div></div>
-    <div class="nvg"><a href="IBCC Conference.dc.html" style="display:inline-block;padding:8px 0 6px;color:#1A1A1A">Conference <span style="font-size:10px;color:#6B6560">▾</span></a><div class="nvm"><a href="IBCC Conference.dc.html">Overview</a><a href="IBCC Programme.dc.html">Programme</a><a href="IBCC Speakers.dc.html">Speakers</a><a href="IBCC Registration.dc.html">Registration</a><a href="IBCC Host City.dc.html">Host City</a><a href="IBCC Sponsorship.dc.html">Sponsorship</a></div></div>
-    <div class="nvg"><a href="IBCC Resources.dc.html" style="display:inline-block;padding:8px 0 6px;color:#1A1A1A">Resources <span style="font-size:10px;color:#6B6560">▾</span></a><div class="nvm"><a href="IBCC Resources.dc.html">Knowledge Hub</a><a href="IBCC Chamber Development.dc.html">Chamber Development</a><a href="IBCC Investment.dc.html">Funding &amp; Opportunities</a><a href="IBCC Jobs.dc.html">Job Board</a><a href="IBCC News.dc.html">News &amp; Insights</a></div></div>
-    <div class="nvg"><a href="IBCC About.dc.html" style="display:inline-block;padding:8px 0 6px;color:#0F6E56;border-bottom:2px solid #0F6E56">About <span style="font-size:10px;color:#6B6560">▾</span></a><div class="nvm"><a href="IBCC About.dc.html">About IBCC</a><a href="IBCC Strategic Plan.dc.html">Strategic Plan</a><a href="IBCC Governance.dc.html">Governance</a><a href="IBCC Jobs.dc.html">Careers</a><a href="IBCC Contact.dc.html">Contact</a></div></div>
+    <div class="nvg"><a href="IBCC Network.dc.html" style="display:inline-block;padding:8px 0 6px;color:#101824">Our Network <span style="font-size:10px;color:#5E6670">▾</span></a><div class="nvm"><a href="IBCC Network.dc.html#directory">Network Directory</a><a href="IBCC Network.dc.html#chapters">IBCC Chapters</a><a href="IBCC Corridors.dc.html">Global Business Corridors</a></div></div>
+    <div class="nvg"><a href="IBCC Trade.dc.html" style="display:inline-block;padding:8px 0 6px;color:#101824">Business &amp; Trade <span style="font-size:10px;color:#5E6670">▾</span></a><div class="nvm"><a href="IBCC Trade.dc.html">Trade &amp; Business Hub</a><a href="IBCC Market Entry.dc.html">Market Entry &amp; Export Support</a><a href="IBCC Trade Missions.dc.html">Trade Missions &amp; Delegations</a><a href="IBCC Investment.dc.html">Investment &amp; Capital</a><a href="IBCC Groups.dc.html">Business Sectors &amp; Groups</a></div></div>
+    <div class="nvg"><a href="IBCC Policy.dc.html" style="display:inline-block;padding:8px 0 6px;color:#101824">Policy &amp; Advocacy <span style="font-size:10px;color:#5E6670">▾</span></a><div class="nvm"><a href="IBCC Policy.dc.html">Overview</a><a href="IBCC Campaign Priorities.dc.html">Campaign Priorities</a><a href="IBCC Submissions.dc.html">Submissions &amp; Letters</a><a href="IBCC Data Lab.dc.html">Business Data Lab</a></div></div>
+    <div class="nvg"><a href="IBCC Conference.dc.html" style="display:inline-block;padding:8px 0 6px;color:#101824">Conference <span style="font-size:10px;color:#5E6670">▾</span></a><div class="nvm"><a href="IBCC Conference.dc.html">Overview</a><a href="IBCC Programme.dc.html">Programme</a><a href="IBCC Speakers.dc.html">Speakers</a><a href="IBCC Registration.dc.html">Registration</a><a href="IBCC Host City.dc.html">Host City</a><a href="IBCC Sponsorship.dc.html">Sponsorship</a></div></div>
+    <div class="nvg"><a href="IBCC Resources.dc.html" style="display:inline-block;padding:8px 0 6px;color:#101824">Resources <span style="font-size:10px;color:#5E6670">▾</span></a><div class="nvm"><a href="IBCC Resources.dc.html">Knowledge Hub</a><a href="IBCC Chamber Development.dc.html">Chamber Development</a><a href="IBCC Investment.dc.html">Funding &amp; Opportunities</a><a href="IBCC Jobs.dc.html">Job Board</a><a href="IBCC News.dc.html">News &amp; Insights</a></div></div>
+    <div class="nvg"><a href="IBCC About.dc.html" style="display:inline-block;padding:8px 0 6px;color:#0F6E56;border-bottom:2px solid #0F6E56">About <span style="font-size:10px;color:#5E6670">▾</span></a><div class="nvm"><a href="IBCC About.dc.html">About IBCC</a><a href="IBCC Strategic Plan.dc.html">Strategic Plan</a><a href="IBCC Governance.dc.html">Governance</a><a href="IBCC Jobs.dc.html">Careers</a><a href="IBCC Contact.dc.html">Contact</a></div></div>
   </nav>
-  <a href="IBCC Membership.dc.html" style="background:#b9985c;color:#1A1A1A;font-size:14px;font-weight:500;padding:12px 22px;border-radius:6px;white-space:nowrap" style-hover="background:#8A6E14;color:#FAF7F2">Become a Member</a>
+  <a class="cx-btn" href="IBCC Membership.dc.html" style="background:#b9985c;color:#101824;font-size:14px;font-weight:500;padding:12px 22px;border-radius:999px;white-space:nowrap" style-hover="background:#8A6E14;color:#FFFFFF">Become a Member</a>
 </header>
 
-<section data-screen-label="Governance hero" style="padding:88px var(--gutter);background:#1A1A1A">
+<section data-screen-label="Governance hero" style="padding:88px var(--gutter);background:#101824">
   <div style="max-width:800px;display:flex;flex-direction:column;gap:22px">
-    <div style="font-size:12px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#b9985c">Governance</div>
-    <h1 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:52px;line-height:1.15;color:#FAF7F2">Authority comes from the members.</h1>
-    <p style="margin:0;font-size:17px;line-height:1.7;color:#B8B2A8;max-width:640px">IBCC is a federation. Its authority comes from its member chambers, and its structures exist to keep it that way.</p>
+    <div class="cx-eyebrow" style="font-size:12px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#b9985c">Governance</div>
+    <h1 style="margin:0;font-family:'DM Sans',sans-serif;font-weight:400;font-size:52px;line-height:1.15;color:#FFFFFF;letter-spacing:-0.025em">Authority comes from the members.</h1>
+    <p style="margin:0;font-size:17px;line-height:1.7;color:#A9B1B8;max-width:640px">IBCC is a federation. Its authority comes from its member chambers, and its structures exist to keep it that way.</p>
   </div>
 </section>
 
-<section data-screen-label="Preamble" style="padding:72px var(--gutter) 0;background:#FAF7F2">
+<section data-screen-label="Preamble" style="padding:72px var(--gutter) 0;background:#FFFFFF">
   <p style="margin:0;font-size:18px;line-height:1.8;max-width:760px">This page sets out how the federation is designed to be governed. The charter will be ratified by the member chambers at the first Annual Black Chamber Conference, at which point the provisions below take effect.</p>
 </section>
 
-<section data-screen-label="The Charter" style="padding:72px var(--gutter);background:#FAF7F2">
-  <div style="border:1px solid #D9D2C7;border-radius:8px;padding:44px 48px;display:flex;gap:64px;align-items:flex-start">
+<section data-screen-label="The Charter" style="padding:72px var(--gutter);background:#FFFFFF">
+  <div style="border:1px solid #DDE3E6;border-radius:0;padding:44px 48px;display:flex;gap:64px;align-items:flex-start">
     <div style="flex:none;width:280px">
-      <h2 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:30px;color:#1A1A1A">The Charter</h2>
+      <h2 style="margin:0;font-family:'DM Sans',sans-serif;font-weight:400;font-size:30px;color:#101824;letter-spacing:-0.025em">The Charter</h2>
     </div>
     <div style="flex:1;display:flex;flex-direction:column;gap:18px">
       <p style="margin:0;font-size:16px;line-height:1.8">The charter is IBCC's founding instrument. It defines the federation's purpose, the categories of membership, the rights and obligations attaching to each, the composition and powers of the board, the role of the secretariat, and the process by which the charter itself may be amended.</p>
-      <p style="margin:0;font-size:16px;line-height:1.8;font-weight:500;color:#1A1A1A">No provision of the charter may be amended without a vote of the member chambers.</p>
-      <a href="#" style="align-self:flex-start;border:1px solid #0F6E56;color:#0F6E56;font-size:15px;font-weight:500;padding:12px 24px;border-radius:6px" style-hover="border-color:#085041;color:#085041">Read the draft charter →</a>
+      <p style="margin:0;font-size:16px;line-height:1.8;font-weight:500;color:#101824">No provision of the charter may be amended without a vote of the member chambers.</p>
+      <a class="cx-btn" href="#" style="align-self:flex-start;border:1px solid #0F6E56;color:#0F6E56;font-size:15px;font-weight:500;padding:12px 24px;border-radius:999px" style-hover="border-color:#085041;color:#085041">Read the draft charter →</a>
     </div>
   </div>
 </section>
 
-<section data-screen-label="Membership categories" style="padding:16px var(--gutter) 72px;background:#FAF7F2">
-  <div style="border:1px solid #D9D2C7;border-radius:8px;padding:44px 48px;display:flex;gap:64px;align-items:flex-start">
+<section data-screen-label="Membership categories" style="padding:16px var(--gutter) 72px;background:#FFFFFF">
+  <div style="border:1px solid #DDE3E6;border-radius:0;padding:44px 48px;display:flex;gap:64px;align-items:flex-start">
     <div style="flex:none;width:280px">
-      <h2 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:30px;color:#1A1A1A">Membership</h2>
-      <p style="margin:16px 0 0;font-size:15px;line-height:1.7;color:#6B6560">The federation recognises four categories of membership.</p>
+      <h2 style="margin:0;font-family:'DM Sans',sans-serif;font-weight:400;font-size:30px;color:#101824;letter-spacing:-0.025em">Membership</h2>
+      <p style="margin:16px 0 0;font-size:15px;line-height:1.7;color:#5E6670">The federation recognises four categories of membership.</p>
     </div>
     <div style="flex:1;display:flex;flex-direction:column">
-      <div style="display:flex;gap:20px;padding:18px 0;border-top:1px solid #EDE8DF">
+      <div style="display:flex;gap:20px;padding:18px 0;border-top:1px solid #E6EAEC">
         <div style="flex:none;width:200px;display:flex;flex-direction:column;gap:4px">
-          <span style="font-size:15px;font-weight:500;color:#1A1A1A">Member Chambers</span>
+          <span style="font-size:15px;font-weight:500;color:#101824">Member Chambers</span>
           <span style="font-size:11px;font-weight:500;letter-spacing:1px;text-transform:uppercase;color:#0F6E56">Voting</span>
         </div>
         <p style="margin:0;font-size:15px;line-height:1.7;flex:1">Black chambers of commerce. Member Chambers hold voting rights, elect the board, and ratify the charter and its amendments.</p>
       </div>
-      <div style="display:flex;gap:20px;padding:18px 0;border-top:1px solid #EDE8DF">
+      <div style="display:flex;gap:20px;padding:18px 0;border-top:1px solid #E6EAEC">
         <div style="flex:none;width:200px;display:flex;flex-direction:column;gap:4px">
-          <span style="font-size:15px;font-weight:500;color:#1A1A1A">Business Associations</span>
+          <span style="font-size:15px;font-weight:500;color:#101824">Business Associations</span>
           <span style="font-size:11px;font-weight:500;letter-spacing:1px;text-transform:uppercase;color:#8A6E14">Non-voting</span>
         </div>
         <p style="margin:0;font-size:15px;line-height:1.7;flex:1">Business associations serving Black enterprise that are not constituted as chambers. Affiliates participate in the network and its programmes.</p>
       </div>
-      <div style="display:flex;gap:20px;padding:18px 0;border-top:1px solid #EDE8DF">
+      <div style="display:flex;gap:20px;padding:18px 0;border-top:1px solid #E6EAEC">
         <div style="flex:none;width:200px;display:flex;flex-direction:column;gap:4px">
-          <span style="font-size:15px;font-weight:500;color:#1A1A1A">Corporate Members</span>
+          <span style="font-size:15px;font-weight:500;color:#101824">Corporate Members</span>
           <span style="font-size:11px;font-weight:500;letter-spacing:1px;text-transform:uppercase;color:#8A6E14">Non-voting</span>
         </div>
         <p style="margin:0;font-size:15px;line-height:1.7;flex:1">Companies supporting the federation's work. Corporate Members hold no vote on federation governance.</p>
       </div>
-      <div style="display:flex;gap:20px;padding:18px 0;border-top:1px solid #EDE8DF">
+      <div style="display:flex;gap:20px;padding:18px 0;border-top:1px solid #E6EAEC">
         <div style="flex:none;width:200px;display:flex;flex-direction:column;gap:4px">
-          <span style="font-size:15px;font-weight:500;color:#1A1A1A">Affiliate Chambers</span>
+          <span style="font-size:15px;font-weight:500;color:#101824">Affiliate Chambers</span>
           <span style="font-size:11px;font-weight:500;letter-spacing:1px;text-transform:uppercase;color:#8A6E14">Non-voting</span>
         </div>
         <p style="margin:0;font-size:15px;line-height:1.7;flex:1">Chambers outside the Black chamber network that maintain a formal relationship with IBCC for trade and reciprocal access purposes. Affiliate Chambers hold no vote.</p>
       </div>
-      <p style="margin:18px 0 0;padding:20px 24px;background:#E4F0EB;border-radius:8px;font-size:15px;line-height:1.7;font-weight:500;color:#1A1A1A">Governance of the federation rests with Member Chambers alone. Corporate and Partner relationships do not confer influence over the federation's direction, positions, or leadership.</p>
+      <p style="margin:18px 0 0;padding:20px 24px;background:#E4F0EB;border-radius:8px;font-size:15px;line-height:1.7;font-weight:500;color:#101824">Governance of the federation rests with Member Chambers alone. Corporate and Partner relationships do not confer influence over the federation's direction, positions, or leadership.</p>
     </div>
   </div>
 </section>
 
-<section data-screen-label="Board and Secretariat" style="padding:0 var(--gutter) 72px;background:#FAF7F2;display:flex;flex-direction:column;gap:32px">
-  <div style="border:1px solid #D9D2C7;border-radius:8px;padding:44px 48px;display:flex;gap:64px;align-items:flex-start">
+<section data-screen-label="Board and Secretariat" style="padding:0 var(--gutter) 72px;background:#FFFFFF;display:flex;flex-direction:column;gap:32px">
+  <div style="border:1px solid #DDE3E6;border-radius:0;padding:44px 48px;display:flex;gap:64px;align-items:flex-start">
     <div style="flex:none;width:280px">
-      <h2 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:30px;color:#1A1A1A">The Board</h2>
+      <h2 style="margin:0;font-family:'DM Sans',sans-serif;font-weight:400;font-size:30px;color:#101824;letter-spacing:-0.025em">The Board</h2>
     </div>
     <div style="flex:1;display:flex;flex-direction:column;gap:18px">
       <p style="margin:0;font-size:16px;line-height:1.8">The board is elected by and accountable to the Member Chambers. It sets the federation's strategic direction, approves the budget, appoints and oversees the secretariat, and reports to the membership annually.</p>
@@ -112,59 +117,59 @@ a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
       <p style="margin:0;font-size:16px;line-height:1.8">Board members serve the federation as a whole. Where a board member's chamber has an interest in a matter before the board, that interest must be declared and the member recused from the decision.</p>
     </div>
   </div>
-  <div style="border:1px solid #D9D2C7;border-radius:8px;padding:44px 48px;display:flex;gap:64px;align-items:flex-start">
+  <div style="border:1px solid #DDE3E6;border-radius:0;padding:44px 48px;display:flex;gap:64px;align-items:flex-start">
     <div style="flex:none;width:280px">
-      <h2 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:30px;color:#1A1A1A">The Secretariat</h2>
+      <h2 style="margin:0;font-family:'DM Sans',sans-serif;font-weight:400;font-size:30px;color:#101824;letter-spacing:-0.025em">The Secretariat</h2>
     </div>
     <div style="flex:1;display:flex;flex-direction:column;gap:18px">
       <p style="margin:0;font-size:16px;line-height:1.8">The secretariat carries out the federation's day-to-day work: administering membership, coordinating the network, delivering the Annual Black Chamber Conference, and executing the strategic plan.</p>
       <p style="margin:0;font-size:16px;line-height:1.8">The secretariat is independent of any individual member chamber and reports to the board. Its independence is structural, not incidental — it ensures that the federation's operations serve the whole network rather than the priorities of its largest or founding members.</p>
     </div>
   </div>
-  <div style="border:1px solid #D9D2C7;border-radius:8px;padding:44px 48px;display:flex;gap:64px;align-items:flex-start">
+  <div style="border:1px solid #DDE3E6;border-radius:0;padding:44px 48px;display:flex;gap:64px;align-items:flex-start">
     <div style="flex:none;width:280px">
-      <h2 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:30px;line-height:1.25;color:#1A1A1A">The Annual Black Chamber Conference</h2>
+      <h2 style="margin:0;font-family:'DM Sans',sans-serif;font-weight:400;font-size:30px;line-height:1.25;color:#101824;letter-spacing:-0.025em">The Annual Black Chamber Conference</h2>
     </div>
     <div style="flex:1;display:flex;flex-direction:column;gap:18px">
       <p style="margin:0;font-size:16px;line-height:1.8">The conference is the federation's governing assembly as well as its flagship event. Member Chambers meet as peers to elect the board, ratify amendments to the charter, review the strategic plan, receive the accounts, and set the federation's priorities for the year ahead.</p>
-      <p style="margin:0;font-size:16px;line-height:1.8;font-weight:500;color:#1A1A1A">Each Member Chamber attends as an equal, regardless of its size or the size of its market.</p>
+      <p style="margin:0;font-size:16px;line-height:1.8;font-weight:500;color:#101824">Each Member Chamber attends as an equal, regardless of its size or the size of its market.</p>
     </div>
   </div>
 </section>
 
-<section data-screen-label="Accountability" style="padding:88px var(--gutter);background:#F3E9D2">
+<section data-screen-label="Accountability" style="padding:88px var(--gutter);background:#F0F3F4">
   <div style="display:flex;gap:64px;align-items:flex-start">
     <div style="flex:none;width:280px">
-      <h2 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:30px;color:#1A1A1A">Accountability</h2>
-      <p style="margin:16px 0 0;font-size:15px;line-height:1.7;color:#6B6560">The federation publishes annually to its membership:</p>
+      <h2 style="margin:0;font-family:'DM Sans',sans-serif;font-weight:400;font-size:30px;color:#101824;letter-spacing:-0.025em">Accountability</h2>
+      <p style="margin:16px 0 0;font-size:15px;line-height:1.7;color:#5E6670">The federation publishes annually to its membership:</p>
     </div>
     <div style="flex:1;display:grid;grid-template-columns:repeat(2,1fr);gap:16px">
-      <div style="border:1px solid #D9D2C7;border-radius:8px;padding:24px;background:#FAF7F2;font-size:15px;line-height:1.6;font-weight:500;color:#1A1A1A">Audited financial accounts</div>
-      <div style="border:1px solid #D9D2C7;border-radius:8px;padding:24px;background:#FAF7F2;font-size:15px;line-height:1.6;font-weight:500;color:#1A1A1A">A report of progress against the strategic plan, including targets missed</div>
-      <div style="border:1px solid #D9D2C7;border-radius:8px;padding:24px;background:#FAF7F2;font-size:15px;line-height:1.6;font-weight:500;color:#1A1A1A">A register of board members and their declared interests</div>
-      <div style="border:1px solid #D9D2C7;border-radius:8px;padding:24px;background:#FAF7F2;font-size:15px;line-height:1.6;font-weight:500;color:#1A1A1A">A record of positions taken by the federation on behalf of its members</div>
+      <div style="border:1px solid #DDE3E6;border-radius:0;padding:24px;background:#FFFFFF;font-size:15px;line-height:1.6;font-weight:500;color:#101824">Audited financial accounts</div>
+      <div style="border:1px solid #DDE3E6;border-radius:0;padding:24px;background:#FFFFFF;font-size:15px;line-height:1.6;font-weight:500;color:#101824">A report of progress against the strategic plan, including targets missed</div>
+      <div style="border:1px solid #DDE3E6;border-radius:0;padding:24px;background:#FFFFFF;font-size:15px;line-height:1.6;font-weight:500;color:#101824">A register of board members and their declared interests</div>
+      <div style="border:1px solid #DDE3E6;border-radius:0;padding:24px;background:#FFFFFF;font-size:15px;line-height:1.6;font-weight:500;color:#101824">A record of positions taken by the federation on behalf of its members</div>
     </div>
   </div>
 </section>
 
-<section data-screen-label="Advisory board" style="padding:72px var(--gutter);background:#FAF7F2">
+<section data-screen-label="Advisory board" style="padding:72px var(--gutter);background:#FFFFFF">
   <div style="display:flex;gap:64px;align-items:flex-start;max-width:1000px">
     <div style="flex:none;width:280px">
-      <h2 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:30px;color:#1A1A1A">Advisory Board</h2>
+      <h2 style="margin:0;font-family:'DM Sans',sans-serif;font-weight:400;font-size:30px;color:#101824;letter-spacing:-0.025em">Advisory Board</h2>
     </div>
     <p style="margin:0;flex:1;font-size:16px;line-height:1.8">The federation maintains an advisory board of external leaders drawn from business, trade, and the wider Black economic community. The advisory board provides counsel and does not hold decision-making authority over the federation.</p>
   </div>
-  <div style="margin-top:56px;border-top:1px solid #D9D2C7;padding-top:32px;max-width:1000px">
-    <p style="margin:0;font-size:15px;line-height:1.7;color:#6B6560"><span style="font-weight:500;color:#1A1A1A">Contact.</span> Questions regarding IBCC's governance may be directed to the secretariat at [address].</p>
+  <div style="margin-top:56px;border-top:1px solid #DDE3E6;padding-top:32px;max-width:1000px">
+    <p style="margin:0;font-size:15px;line-height:1.7;color:#5E6670"><span style="font-weight:500;color:#101824">Contact.</span> Questions regarding IBCC's governance may be directed to the secretariat at [address].</p>
   </div>
 </section>
 
-<footer style="background:#1A1A1A;padding:32px var(--gutter);display:flex;justify-content:space-between;align-items:center;font-size:13px;color:#6B6560">
+<footer style="background:#101824;padding:32px var(--gutter);display:flex;justify-content:space-between;align-items:center;font-size:13px;color:#5E6670">
   <div>© 2026 International Black Chamber of Commerce</div>
   <div style="display:flex;gap:24px">
-    <a href="IBCC Home.dc.html" style="color:#B8B2A8" style-hover="color:#FAF7F2">Home</a>
-    <a href="IBCC About.dc.html" style="color:#B8B2A8" style-hover="color:#FAF7F2">About</a>
-    <a href="IBCC Strategic Plan.dc.html" style="color:#B8B2A8" style-hover="color:#FAF7F2">Strategic Plan</a>
+    <a href="IBCC Home.dc.html" style="color:#A9B1B8" style-hover="color:#FFFFFF">Home</a>
+    <a href="IBCC About.dc.html" style="color:#A9B1B8" style-hover="color:#FFFFFF">About</a>
+    <a href="IBCC Strategic Plan.dc.html" style="color:#A9B1B8" style-hover="color:#FFFFFF">Strategic Plan</a>
   </div>
 </footer>
 </div>

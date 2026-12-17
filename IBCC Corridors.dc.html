@@ -10,47 +10,52 @@
 <helmet data-dc-atomics>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
 <script src="https://unpkg.com/d3@7.9.0/dist/d3.min.js" integrity="sha384-CjloA8y00+1SDAUkjs099PVfnY2KmDC2BZnws9kh8D/lX1s46w6EPhpXdqMfjK6i" crossorigin="anonymous"></script>
 <script src="https://unpkg.com/topojson-client@3.1.0/dist/topojson-client.min.js" integrity="sha384-Ukv1p/xTma6P4/2bY5KzWBw+ydSpXmhCMtyciIQVDJ1RmOxtCYNMF1uXT9T63H67" crossorigin="anonymous"></script>
 <style>
 :root{--gutter:max(96px,calc((100vw - 1320px)/2))}
-body{margin:0;background:#FAF7F2;font-family:'Inter',-apple-system,sans-serif;color:#3D3A36}
+body{font-weight:300 !important}
+.cx-btn{border-radius:999px !important;display:inline-flex;align-items:center;gap:8px}
+.cx-btn::after{content:"\2197";font-size:.95em;line-height:1}
+.cx-eyebrow{display:inline-flex !important;align-items:center;gap:14px}
+.cx-eyebrow::after{content:"";width:28px;height:1px;background:currentColor;opacity:.8}
+body{margin:0;background:#FFFFFF;font-family:'DM Sans',-apple-system,sans-serif;color:#2B3441}
 a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
 .nvg{position:relative}
-.nvg .nvm{display:none;position:absolute;top:100%;left:-18px;background:#FAF7F2;border:1px solid #D9D2C7;border-radius:8px;padding:10px 0;min-width:240px;box-shadow:0 10px 28px rgba(26,26,26,.14);flex-direction:column;z-index:70}
+.nvg .nvm{display:none;position:absolute;top:100%;left:-18px;background:#FFFFFF;border:1px solid #DDE3E6;border-radius:8px;padding:10px 0;min-width:240px;box-shadow:0 10px 28px rgba(16,24,36,.14);flex-direction:column;z-index:70}
 .nvg:hover .nvm{display:flex}
-.nvm a{display:block;padding:8px 20px;font-size:14px;font-weight:400;color:#3D3A36;white-space:nowrap}
-.nvm a:hover{background:#F3E9D2;color:#0F6E56}
+.nvm a{display:block;padding:8px 20px;font-size:14px;font-weight:400;color:#2B3441;white-space:nowrap}
+.nvm a:hover{background:#F0F3F4;color:#0F6E56}
 </style>
 </helmet>
 <div style="min-width:1240px">
-<header style="display:flex;align-items:center;gap:32px;padding:14px var(--gutter);background:#FAF7F2;border-bottom:1px solid #D9D2C7;position:relative;z-index:60">
-  <a href="IBCC Home.dc.html" style="font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:24px;letter-spacing:2px;color:#1A1A1A">IBCC</a>
+<header style="display:flex;align-items:center;gap:32px;padding:14px var(--gutter);background:#FFFFFF;border-bottom:1px solid #DDE3E6;position:relative;z-index:60">
+  <a href="IBCC Home.dc.html" style="font-family:'DM Sans',sans-serif;font-weight:700;font-size:24px;letter-spacing:.5px;color:#101824">IBCC</a>
   <nav style="display:flex;gap:26px;flex:1;font-size:14px;font-weight:500;align-items:center">
-    <div class="nvg"><a href="IBCC Network.dc.html" style="display:inline-block;padding:8px 0 6px;color:#0F6E56;border-bottom:2px solid #0F6E56">Our Network <span style="font-size:10px;color:#6B6560">▾</span></a><div class="nvm"><a href="IBCC Network.dc.html#directory">Network Directory</a><a href="IBCC Chapters.dc.html">IBCC Chapters</a><a href="IBCC Corridors.dc.html">Global Business Corridors</a></div></div>
-    <div class="nvg"><a href="IBCC Trade.dc.html" style="display:inline-block;padding:8px 0 6px;color:#1A1A1A">Business &amp; Trade <span style="font-size:10px;color:#6B6560">▾</span></a><div class="nvm"><a href="IBCC Trade.dc.html">Trade &amp; Business Hub</a><a href="IBCC Market Entry.dc.html">Market Entry &amp; Export Support</a><a href="IBCC Trade Missions.dc.html">Trade Missions &amp; Delegations</a><a href="IBCC Investment.dc.html">Investment &amp; Capital</a><a href="IBCC Groups.dc.html">Business Sectors &amp; Groups</a></div></div>
-    <div class="nvg"><a href="IBCC Policy.dc.html" style="display:inline-block;padding:8px 0 6px;color:#1A1A1A">Policy &amp; Advocacy <span style="font-size:10px;color:#6B6560">▾</span></a><div class="nvm"><a href="IBCC Policy.dc.html">Overview</a><a href="IBCC Campaign Priorities.dc.html">Campaign Priorities</a><a href="IBCC Submissions.dc.html">Submissions &amp; Letters</a><a href="IBCC Data Lab.dc.html">Business Data Lab</a></div></div>
-    <div class="nvg"><a href="IBCC Conference.dc.html" style="display:inline-block;padding:8px 0 6px;color:#1A1A1A">Conference <span style="font-size:10px;color:#6B6560">▾</span></a><div class="nvm"><a href="IBCC Conference.dc.html">Overview</a><a href="IBCC Programme.dc.html">Programme</a><a href="IBCC Speakers.dc.html">Speakers</a><a href="IBCC Registration.dc.html">Registration</a><a href="IBCC Host City.dc.html">Host City</a><a href="IBCC Sponsorship.dc.html">Sponsorship</a></div></div>
-    <div class="nvg"><a href="IBCC Resources.dc.html" style="display:inline-block;padding:8px 0 6px;color:#1A1A1A">Resources <span style="font-size:10px;color:#6B6560">▾</span></a><div class="nvm"><a href="IBCC Resources.dc.html">Knowledge Hub</a><a href="IBCC Chamber Development.dc.html">Chamber Development</a><a href="IBCC Investment.dc.html">Funding &amp; Opportunities</a><a href="IBCC Jobs.dc.html">Job Board</a><a href="IBCC News.dc.html">News &amp; Insights</a></div></div>
-    <div class="nvg"><a href="IBCC About.dc.html" style="display:inline-block;padding:8px 0 6px;color:#1A1A1A">About <span style="font-size:10px;color:#6B6560">▾</span></a><div class="nvm"><a href="IBCC About.dc.html">About IBCC</a><a href="IBCC Strategic Plan.dc.html">Strategic Plan</a><a href="IBCC Governance.dc.html">Governance</a><a href="IBCC Jobs.dc.html">Careers</a><a href="IBCC Contact.dc.html">Contact</a></div></div>
+    <div class="nvg"><a href="IBCC Network.dc.html" style="display:inline-block;padding:8px 0 6px;color:#0F6E56;border-bottom:2px solid #0F6E56">Our Network <span style="font-size:10px;color:#5E6670">▾</span></a><div class="nvm"><a href="IBCC Network.dc.html#directory">Network Directory</a><a href="IBCC Chapters.dc.html">IBCC Chapters</a><a href="IBCC Corridors.dc.html">Global Business Corridors</a></div></div>
+    <div class="nvg"><a href="IBCC Trade.dc.html" style="display:inline-block;padding:8px 0 6px;color:#101824">Business &amp; Trade <span style="font-size:10px;color:#5E6670">▾</span></a><div class="nvm"><a href="IBCC Trade.dc.html">Trade &amp; Business Hub</a><a href="IBCC Market Entry.dc.html">Market Entry &amp; Export Support</a><a href="IBCC Trade Missions.dc.html">Trade Missions &amp; Delegations</a><a href="IBCC Investment.dc.html">Investment &amp; Capital</a><a href="IBCC Groups.dc.html">Business Sectors &amp; Groups</a></div></div>
+    <div class="nvg"><a href="IBCC Policy.dc.html" style="display:inline-block;padding:8px 0 6px;color:#101824">Policy &amp; Advocacy <span style="font-size:10px;color:#5E6670">▾</span></a><div class="nvm"><a href="IBCC Policy.dc.html">Overview</a><a href="IBCC Campaign Priorities.dc.html">Campaign Priorities</a><a href="IBCC Submissions.dc.html">Submissions &amp; Letters</a><a href="IBCC Data Lab.dc.html">Business Data Lab</a></div></div>
+    <div class="nvg"><a href="IBCC Conference.dc.html" style="display:inline-block;padding:8px 0 6px;color:#101824">Conference <span style="font-size:10px;color:#5E6670">▾</span></a><div class="nvm"><a href="IBCC Conference.dc.html">Overview</a><a href="IBCC Programme.dc.html">Programme</a><a href="IBCC Speakers.dc.html">Speakers</a><a href="IBCC Registration.dc.html">Registration</a><a href="IBCC Host City.dc.html">Host City</a><a href="IBCC Sponsorship.dc.html">Sponsorship</a></div></div>
+    <div class="nvg"><a href="IBCC Resources.dc.html" style="display:inline-block;padding:8px 0 6px;color:#101824">Resources <span style="font-size:10px;color:#5E6670">▾</span></a><div class="nvm"><a href="IBCC Resources.dc.html">Knowledge Hub</a><a href="IBCC Chamber Development.dc.html">Chamber Development</a><a href="IBCC Investment.dc.html">Funding &amp; Opportunities</a><a href="IBCC Jobs.dc.html">Job Board</a><a href="IBCC News.dc.html">News &amp; Insights</a></div></div>
+    <div class="nvg"><a href="IBCC About.dc.html" style="display:inline-block;padding:8px 0 6px;color:#101824">About <span style="font-size:10px;color:#5E6670">▾</span></a><div class="nvm"><a href="IBCC About.dc.html">About IBCC</a><a href="IBCC Strategic Plan.dc.html">Strategic Plan</a><a href="IBCC Governance.dc.html">Governance</a><a href="IBCC Jobs.dc.html">Careers</a><a href="IBCC Contact.dc.html">Contact</a></div></div>
   </nav>
-  <a href="IBCC Membership.dc.html" style="background:#b9985c;color:#1A1A1A;font-size:14px;font-weight:500;padding:12px 22px;border-radius:6px;white-space:nowrap" style-hover="background:#8A6E14;color:#FAF7F2">Become a Member</a>
+  <a class="cx-btn" href="IBCC Membership.dc.html" style="background:#b9985c;color:#101824;font-size:14px;font-weight:500;padding:12px 22px;border-radius:999px;white-space:nowrap" style-hover="background:#8A6E14;color:#FFFFFF">Become a Member</a>
 </header>
 
-<section data-screen-label="Header" style="padding:96px var(--gutter) 56px;background:#FAF7F2">
+<section data-screen-label="Header" style="padding:96px var(--gutter) 56px;background:#FFFFFF">
   <div style="max-width:760px;display:flex;flex-direction:column;gap:20px">
-    <div style="font-size:12px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#0F6E56">Global business corridors</div>
-    <h1 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:52px;line-height:1.15;color:#1A1A1A">Named routes. Real flow.</h1>
+    <div class="cx-eyebrow" style="font-size:12px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#0F6E56">Global business corridors</div>
+    <h1 style="margin:0;font-family:'DM Sans',sans-serif;font-weight:400;font-size:52px;line-height:1.15;color:#101824;letter-spacing:-0.025em">Named routes. Real flow.</h1>
     <p style="margin:0;font-size:17px;line-height:1.8;max-width:640px">A corridor is a trade route between two member markets, anchored by a member chamber at each end. Each chamber commits to receiving the other's businesses — so a route on this page is a working relationship, not a line on a map.</p>
   </div>
 </section>
 
 <sc-if value="{{ showMap }}" hint-placeholder-val="{{ true }}">
-  <section data-screen-label="Corridor map" style="padding:0 var(--gutter) 56px;background:#FAF7F2">
-    <div style="border:1px solid #D9D2C7;border-radius:8px;padding:24px;overflow:hidden">
+  <section data-screen-label="Corridor map" style="padding:0 var(--gutter) 56px;background:#FFFFFF">
+    <div style="border:1px solid #DDE3E6;border-radius:0;padding:24px;overflow:hidden">
       <x-import component-from-global-scope="corridor-map" from="./corridor-map.js" corridors="{{ mapData }}" hint-size="100%,540px"></x-import>
-      <div style="display:flex;gap:28px;padding:16px 8px 0;font-size:13px;color:#6B6560;align-items:center">
+      <div style="display:flex;gap:28px;padding:16px 8px 0;font-size:13px;color:#5E6670;align-items:center">
         <span style="display:flex;align-items:center;gap:8px"><span style="width:24px;height:0;border-top:2.6px solid #0F6E56;display:inline-block"></span>Active</span>
         <span style="display:flex;align-items:center;gap:8px"><span style="width:24px;height:0;border-top:1.8px solid #0F6E56;display:inline-block"></span>Developing</span>
         <span style="display:flex;align-items:center;gap:8px"><span style="width:24px;height:0;border-top:1.6px dashed #0F6E56;display:inline-block"></span>Proposed</span>
@@ -61,75 +66,75 @@ a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
   </section>
 </sc-if>
 <sc-if value="{{ showThinList }}" hint-placeholder-val="{{ false }}">
-  <section data-screen-label="Thin-state corridors" style="padding:0 var(--gutter) 56px;background:#FAF7F2">
+  <section data-screen-label="Thin-state corridors" style="padding:0 var(--gutter) 56px;background:#FFFFFF">
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:24px">
       <sc-for list="{{ corridors }}" as="c">
-        <a href="#{{ c.id }}" style="border-top:2px solid #1A1A1A;padding:28px 0;color:#3D3A36">
-          <div style="font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:32px;color:#1A1A1A">{{ c.name }}</div>
-          <div style="font-size:14px;color:#6B6560;margin-top:8px">{{ c.chambersLine }}</div>
+        <a href="#{{ c.id }}" style="border-top:2px solid #101824;padding:28px 0;color:#2B3441">
+          <div style="font-family:'DM Sans',sans-serif;font-weight:400;font-size:32px;color:#101824;letter-spacing:-0.025em">{{ c.name }}</div>
+          <div style="font-size:14px;color:#5E6670;margin-top:8px">{{ c.chambersLine }}</div>
         </a>
       </sc-for>
     </div>
   </section>
 </sc-if>
 
-<section data-screen-label="Corridor list" style="padding:24px var(--gutter) 88px;background:#FAF7F2">
+<section data-screen-label="Corridor list" style="padding:24px var(--gutter) 88px;background:#FFFFFF">
   <div style="display:flex;flex-direction:column;gap:24px">
     <sc-for list="{{ corridors }}" as="c" hint-placeholder-count="3">
-      <div id="{{ c.id }}" style="border:1px solid #D9D2C7;border-radius:8px;background:#FAF7F2">
+      <div id="{{ c.id }}" style="border:1px solid #DDE3E6;border-radius:0;background:#FFFFFF">
         <div style="display:flex;gap:40px;align-items:center;padding:32px 40px">
           <div style="flex:none;width:340px;display:flex;flex-direction:column;gap:10px">
             <div style="display:flex;gap:12px;align-items:center">
               <span style="font-size:11px;font-weight:500;border:1px solid {{ c.stBorder }};color:{{ c.stColor }};border-radius:999px;padding:2px 10px">{{ c.status }}</span>
             </div>
-            <div style="font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:30px;line-height:1.2;color:#1A1A1A">{{ c.name }}</div>
-            <div style="font-size:13px;color:#6B6560;line-height:1.7"><a href="IBCC Network.dc.html#directory">{{ c.chamberA }}</a> ↔ <a href="IBCC Network.dc.html#directory">{{ c.chamberB }}</a></div>
+            <div style="font-family:'DM Sans',sans-serif;font-weight:400;font-size:30px;line-height:1.2;color:#101824;letter-spacing:-0.025em">{{ c.name }}</div>
+            <div style="font-size:13px;color:#5E6670;line-height:1.7"><a href="IBCC Network.dc.html#directory">{{ c.chamberA }}</a> ↔ <a href="IBCC Network.dc.html#directory">{{ c.chamberB }}</a></div>
           </div>
           <div style="flex:1;display:flex;flex-direction:column;gap:14px">
             <p style="margin:0;font-size:15px;line-height:1.7;max-width:560px">{{ c.desc }}</p>
             <div style="display:flex;gap:8px;flex-wrap:wrap">
               <sc-for list="{{ c.sectors }}" as="s">
-                <span style="font-size:12px;font-weight:500;border:1px solid #D9D2C7;color:#6B6560;border-radius:999px;padding:3px 12px">{{ s }}</span>
+                <span style="font-size:12px;font-weight:500;border:1px solid #DDE3E6;color:#5E6670;border-radius:999px;padding:3px 12px">{{ s }}</span>
               </sc-for>
             </div>
           </div>
           <div style="flex:none;width:200px;display:flex;flex-direction:column;gap:14px">
             <sc-for list="{{ c.metrics }}" as="m">
-              <div><div style="font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:26px;color:#1A1A1A;line-height:1">{{ m.v }}</div><div style="font-size:12px;color:#6B6560;margin-top:4px">{{ m.k }}</div></div>
+              <div><div style="font-family:'DM Sans',sans-serif;font-weight:400;font-size:26px;color:#101824;line-height:1;letter-spacing:-0.025em">{{ m.v }}</div><div style="font-size:12px;color:#5E6670;margin-top:4px">{{ m.k }}</div></div>
             </sc-for>
           </div>
-          <button onClick="{{ c.toggle }}" style="flex:none;border:1px solid #0F6E56;background:transparent;color:#0F6E56;font-size:14px;font-weight:500;padding:11px 22px;border-radius:6px;cursor:pointer;font-family:'Inter',sans-serif;white-space:nowrap" style-hover="border-color:#085041;color:#085041">{{ c.btn }}</button>
+          <button class="cx-btn" onClick="{{ c.toggle }}" style="flex:none;border:1px solid #0F6E56;background:transparent;color:#0F6E56;font-size:14px;font-weight:500;padding:11px 22px;border-radius:999px;cursor:pointer;font-family:'DM Sans',sans-serif;white-space:nowrap" style-hover="border-color:#085041;color:#085041">{{ c.btn }}</button>
         </div>
         <sc-if value="{{ c.open }}" hint-placeholder-val="{{ false }}">
-          <div style="border-top:1px solid #EDE8DF;padding:36px 40px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:40px">
+          <div style="border-top:1px solid #E6EAEC;padding:36px 40px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:40px">
             <div style="display:flex;flex-direction:column;gap:20px">
               <div>
-                <div style="font-size:11px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#8A6E14;margin-bottom:8px">{{ c.marketA }}</div>
-                <p style="margin:0;font-size:14px;line-height:1.7;color:#6B6560">{{ c.marketANote }}</p>
+                <div class="cx-eyebrow" style="font-size:11px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#8A6E14;margin-bottom:8px">{{ c.marketA }}</div>
+                <p style="margin:0;font-size:14px;line-height:1.7;color:#5E6670">{{ c.marketANote }}</p>
               </div>
               <div>
-                <div style="font-size:11px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#8A6E14;margin-bottom:8px">{{ c.marketB }}</div>
-                <p style="margin:0;font-size:14px;line-height:1.7;color:#6B6560">{{ c.marketBNote }}</p>
+                <div class="cx-eyebrow" style="font-size:11px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#8A6E14;margin-bottom:8px">{{ c.marketB }}</div>
+                <p style="margin:0;font-size:14px;line-height:1.7;color:#5E6670">{{ c.marketBNote }}</p>
               </div>
             </div>
             <div style="display:flex;flex-direction:column;gap:20px">
               <div>
-                <div style="font-size:11px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#8A6E14;margin-bottom:8px">Anchor chambers</div>
-                <p style="margin:0;font-size:14px;line-height:1.8;color:#6B6560"><a href="IBCC Network.dc.html#directory">{{ c.chamberA }}</a><br>{{ c.contactA }}<br><a href="IBCC Network.dc.html#directory">{{ c.chamberB }}</a><br>{{ c.contactB }}</p>
+                <div class="cx-eyebrow" style="font-size:11px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#8A6E14;margin-bottom:8px">Anchor chambers</div>
+                <p style="margin:0;font-size:14px;line-height:1.8;color:#5E6670"><a href="IBCC Network.dc.html#directory">{{ c.chamberA }}</a><br>{{ c.contactA }}<br><a href="IBCC Network.dc.html#directory">{{ c.chamberB }}</a><br>{{ c.contactB }}</p>
               </div>
               <div>
-                <div style="font-size:11px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#8A6E14;margin-bottom:8px">Upcoming on this route</div>
-                <p style="margin:0;font-size:14px;line-height:1.7;color:#6B6560">{{ c.upcoming }}</p>
+                <div class="cx-eyebrow" style="font-size:11px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#8A6E14;margin-bottom:8px">Upcoming on this route</div>
+                <p style="margin:0;font-size:14px;line-height:1.7;color:#5E6670">{{ c.upcoming }}</p>
               </div>
             </div>
             <div style="display:flex;flex-direction:column;gap:20px">
               <div>
-                <div style="font-size:11px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#8A6E14;margin-bottom:8px">Market entry notes</div>
-                <p style="margin:0;font-size:14px;line-height:1.7;color:#6B6560">{{ c.entryNotes }}</p>
+                <div class="cx-eyebrow" style="font-size:11px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#8A6E14;margin-bottom:8px">Market entry notes</div>
+                <p style="margin:0;font-size:14px;line-height:1.7;color:#5E6670">{{ c.entryNotes }}</p>
               </div>
-              <div style="background:#E4F0EB;border-radius:8px;padding:20px 22px">
-                <div style="font-size:14px;font-weight:500;color:#1A1A1A;margin-bottom:6px">Use this corridor</div>
-                <p style="margin:0 0 12px;font-size:13px;line-height:1.6;color:#3D3A36">Businesses start with a referral from their own member chamber.</p>
+              <div style="background:#E4F0EB;border-radius:0;padding:20px 22px">
+                <div style="font-size:14px;font-weight:500;color:#101824;margin-bottom:6px">Use this corridor</div>
+                <p style="margin:0 0 12px;font-size:13px;line-height:1.6;color:#2B3441">Businesses start with a referral from their own member chamber.</p>
                 <a href="IBCC Contact.dc.html" style="font-size:13px;font-weight:500">Request a referral →</a>
               </div>
             </div>
@@ -140,62 +145,62 @@ a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
   </div>
 </section>
 
-<section data-screen-label="How corridors work" style="padding:88px var(--gutter);background:#F3E9D2">
+<section data-screen-label="How corridors work" style="padding:88px var(--gutter);background:#F0F3F4">
   <div style="display:flex;gap:64px;align-items:flex-start">
     <div style="flex:none;max-width:300px">
-      <div style="font-size:12px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#8A6E14;margin-bottom:16px">The mechanism</div>
-      <h2 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:38px;line-height:1.2;color:#1A1A1A">How a corridor works.</h2>
+      <div class="cx-eyebrow" style="font-size:12px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#8A6E14;margin-bottom:16px">The mechanism</div>
+      <h2 style="margin:0;font-family:'DM Sans',sans-serif;font-weight:400;font-size:38px;line-height:1.2;color:#101824;letter-spacing:-0.025em">How a corridor works.</h2>
     </div>
     <div style="flex:1;display:grid;grid-template-columns:repeat(4,1fr);gap:28px">
       <div>
-        <div style="font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:30px;color:#8A6E14;margin-bottom:10px">01</div>
-        <div style="font-size:15px;font-weight:500;color:#1A1A1A;margin-bottom:8px">Two chambers agree</div>
-        <div style="font-size:14px;line-height:1.7;color:#3D3A36">A member chamber at each end commits to the route — named contacts, agreed scope.</div>
+        <div style="font-family:'DM Sans',sans-serif;font-weight:400;font-size:30px;color:#8A6E14;margin-bottom:10px;letter-spacing:-0.025em">01</div>
+        <div style="font-size:15px;font-weight:500;color:#101824;margin-bottom:8px">Two chambers agree</div>
+        <div style="font-size:14px;line-height:1.7;color:#2B3441">A member chamber at each end commits to the route — named contacts, agreed scope.</div>
       </div>
       <div>
-        <div style="font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:30px;color:#8A6E14;margin-bottom:10px">02</div>
-        <div style="font-size:15px;font-weight:500;color:#1A1A1A;margin-bottom:8px">Each end opens its market</div>
-        <div style="font-size:14px;line-height:1.7;color:#3D3A36">Market-entry notes, local partners, and introductions — maintained by the chamber that knows the market.</div>
+        <div style="font-family:'DM Sans',sans-serif;font-weight:400;font-size:30px;color:#8A6E14;margin-bottom:10px;letter-spacing:-0.025em">02</div>
+        <div style="font-size:15px;font-weight:500;color:#101824;margin-bottom:8px">Each end opens its market</div>
+        <div style="font-size:14px;line-height:1.7;color:#2B3441">Market-entry notes, local partners, and introductions — maintained by the chamber that knows the market.</div>
       </div>
       <div>
-        <div style="font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:30px;color:#8A6E14;margin-bottom:10px">03</div>
-        <div style="font-size:15px;font-weight:500;color:#1A1A1A;margin-bottom:8px">Businesses are referred</div>
-        <div style="font-size:14px;line-height:1.7;color:#3D3A36">A business in good standing with its chamber is referred across with recognised standing — the reciprocal-access promise, made concrete.</div>
+        <div style="font-family:'DM Sans',sans-serif;font-weight:400;font-size:30px;color:#8A6E14;margin-bottom:10px;letter-spacing:-0.025em">03</div>
+        <div style="font-size:15px;font-weight:500;color:#101824;margin-bottom:8px">Businesses are referred</div>
+        <div style="font-size:14px;line-height:1.7;color:#2B3441">A business in good standing with its chamber is referred across with recognised standing — the reciprocal-access promise, made concrete.</div>
       </div>
       <div>
-        <div style="font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:30px;color:#8A6E14;margin-bottom:10px">04</div>
-        <div style="font-size:15px;font-weight:500;color:#1A1A1A;margin-bottom:8px">The route compounds</div>
-        <div style="font-size:14px;line-height:1.7;color:#3D3A36">Missions run, referrals accumulate, and activity is reported in the Cross-Border Trade Quarterly.</div>
+        <div style="font-family:'DM Sans',sans-serif;font-weight:400;font-size:30px;color:#8A6E14;margin-bottom:10px;letter-spacing:-0.025em">04</div>
+        <div style="font-size:15px;font-weight:500;color:#101824;margin-bottom:8px">The route compounds</div>
+        <div style="font-size:14px;line-height:1.7;color:#2B3441">Missions run, referrals accumulate, and activity is reported in the Cross-Border Trade Quarterly.</div>
       </div>
     </div>
   </div>
 </section>
 
-<section data-screen-label="Propose a corridor" style="padding:88px var(--gutter);background:#FAF7F2">
-  <div style="border:1px solid #0F6E56;border-radius:8px;background:#E4F0EB;padding:48px 56px;display:flex;align-items:center;gap:48px">
+<section data-screen-label="Propose a corridor" style="padding:88px var(--gutter);background:#FFFFFF">
+  <div style="border:1px solid #0F6E56;border-radius:0;background:#E4F0EB;padding:48px 56px;display:flex;align-items:center;gap:48px">
     <div style="flex:1">
-      <div style="font-size:12px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#0F6E56;margin-bottom:12px">For member chambers</div>
-      <h2 style="margin:0 0 12px;font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:32px;color:#1A1A1A">Propose a corridor.</h2>
+      <div class="cx-eyebrow" style="font-size:12px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#0F6E56;margin-bottom:12px">For member chambers</div>
+      <h2 style="margin:0 0 12px;font-family:'DM Sans',sans-serif;font-weight:400;font-size:32px;color:#101824;letter-spacing:-0.025em">Propose a corridor.</h2>
       <p style="margin:0;font-size:15px;line-height:1.7;max-width:600px">Corridors are not assigned from the centre — they begin when two chambers find each other. If your chamber has a partner in mind, or wants one in a particular market, propose the route and the secretariat will broker the conversation.</p>
     </div>
-    <a href="IBCC Contact.dc.html" style="flex:none;background:#b9985c;color:#1A1A1A;font-size:15px;font-weight:500;padding:14px 28px;border-radius:6px" style-hover="background:#8A6E14;color:#FAF7F2">Propose a route</a>
+    <a class="cx-btn" href="IBCC Contact.dc.html" style="flex:none;background:#b9985c;color:#101824;font-size:15px;font-weight:500;padding:14px 28px;border-radius:999px" style-hover="background:#8A6E14;color:#FFFFFF">Propose a route</a>
   </div>
 </section>
 
-<section data-screen-label="Related links" style="padding:0 var(--gutter) 72px;background:#FAF7F2">
-  <div style="border-top:1px solid #D9D2C7;padding-top:28px;display:flex;gap:40px;font-size:14px;font-weight:500">
+<section data-screen-label="Related links" style="padding:0 var(--gutter) 72px;background:#FFFFFF">
+  <div style="border-top:1px solid #DDE3E6;padding-top:28px;display:flex;gap:40px;font-size:14px;font-weight:500">
     <a href="IBCC Trade Missions.dc.html">Trade Missions &amp; Delegations →</a>
     <a href="IBCC Resources.dc.html">Cross-Border Trade Quarterly →</a>
     <a href="IBCC Network.dc.html#directory">Network Directory →</a>
   </div>
 </section>
 
-<footer style="background:#1A1A1A;padding:32px var(--gutter);display:flex;justify-content:space-between;align-items:center;font-size:13px;color:#6B6560">
+<footer style="background:#101824;padding:32px var(--gutter);display:flex;justify-content:space-between;align-items:center;font-size:13px;color:#5E6670">
   <div>© 2026 International Black Chamber of Commerce</div>
   <div style="display:flex;gap:24px">
-    <a href="IBCC Home.dc.html" style="color:#B8B2A8" style-hover="color:#FAF7F2">Home</a>
-    <a href="IBCC Network.dc.html" style="color:#B8B2A8" style-hover="color:#FAF7F2">Our Network</a>
-    <a href="IBCC Contact.dc.html" style="color:#B8B2A8" style-hover="color:#FAF7F2">Contact</a>
+    <a href="IBCC Home.dc.html" style="color:#A9B1B8" style-hover="color:#FFFFFF">Home</a>
+    <a href="IBCC Network.dc.html" style="color:#A9B1B8" style-hover="color:#FFFFFF">Our Network</a>
+    <a href="IBCC Contact.dc.html" style="color:#A9B1B8" style-hover="color:#FFFFFF">Contact</a>
   </div>
 </footer>
 </div>
@@ -243,8 +248,8 @@ class Component extends DCLogic {
     const corridors = this.data.map(c => ({
       ...c,
       chambersLine: c.chamberA + " ↔ " + c.chamberB,
-      stBorder: c.status === "Active" ? "#0F6E56" : c.status === "Developing" ? "#b9985c" : "#D9D2C7",
-      stColor: c.status === "Active" ? "#0F6E56" : c.status === "Developing" ? "#8A6E14" : "#6B6560",
+      stBorder: c.status === "Active" ? "#0F6E56" : c.status === "Developing" ? "#b9985c" : "#DDE3E6",
+      stColor: c.status === "Active" ? "#0F6E56" : c.status === "Developing" ? "#8A6E14" : "#5E6670",
       open: open === c.id,
       btn: open === c.id ? "Close detail" : "Corridor detail",
       toggle: () => this.setState({ open: open === c.id ? null : c.id })

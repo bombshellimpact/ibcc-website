@@ -10,65 +10,70 @@
 <helmet data-dc-atomics>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
 <style>
 :root{--gutter:max(96px,calc((100vw - 1320px)/2))}
-body{margin:0;background:#FAF7F2;font-family:'Inter',-apple-system,sans-serif;color:#3D3A36}
+body{font-weight:300 !important}
+.cx-btn{border-radius:999px !important;display:inline-flex;align-items:center;gap:8px}
+.cx-btn::after{content:"\2197";font-size:.95em;line-height:1}
+.cx-eyebrow{display:inline-flex !important;align-items:center;gap:14px}
+.cx-eyebrow::after{content:"";width:28px;height:1px;background:currentColor;opacity:.8}
+body{margin:0;background:#FFFFFF;font-family:'DM Sans',-apple-system,sans-serif;color:#2B3441}
 a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
-::placeholder{color:#6B6560}
+::placeholder{color:#5E6670}
 .nvg{position:relative}
-.nvg .nvm{display:none;position:absolute;top:100%;left:-18px;background:#FAF7F2;border:1px solid #D9D2C7;border-radius:8px;padding:10px 0;min-width:240px;box-shadow:0 10px 28px rgba(26,26,26,.14);flex-direction:column;z-index:70}
+.nvg .nvm{display:none;position:absolute;top:100%;left:-18px;background:#FFFFFF;border:1px solid #DDE3E6;border-radius:8px;padding:10px 0;min-width:240px;box-shadow:0 10px 28px rgba(16,24,36,.14);flex-direction:column;z-index:70}
 .nvg:hover .nvm{display:flex}
-.nvm a{display:block;padding:8px 20px;font-size:14px;font-weight:400;color:#3D3A36;white-space:nowrap}
-.nvm a:hover{background:#F3E9D2;color:#0F6E56}
+.nvm a{display:block;padding:8px 20px;font-size:14px;font-weight:400;color:#2B3441;white-space:nowrap}
+.nvm a:hover{background:#F0F3F4;color:#0F6E56}
 </style>
 </helmet>
 <div style="min-width:1240px">
-<header style="display:flex;align-items:center;gap:32px;padding:14px var(--gutter);background:#FAF7F2;border-bottom:1px solid #D9D2C7;position:relative;z-index:60">
-  <a href="IBCC Home.dc.html" style="font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:24px;letter-spacing:2px;color:#1A1A1A">IBCC</a>
+<header style="display:flex;align-items:center;gap:32px;padding:14px var(--gutter);background:#FFFFFF;border-bottom:1px solid #DDE3E6;position:relative;z-index:60">
+  <a href="IBCC Home.dc.html" style="font-family:'DM Sans',sans-serif;font-weight:700;font-size:24px;letter-spacing:.5px;color:#101824">IBCC</a>
   <nav style="display:flex;gap:26px;flex:1;font-size:14px;font-weight:500;align-items:center">
-    <div class="nvg"><a href="IBCC Network.dc.html" style="display:inline-block;padding:8px 0 6px;color:#1A1A1A">Our Network <span style="font-size:10px;color:#6B6560">▾</span></a><div class="nvm"><a href="IBCC Network.dc.html#directory">Network Directory</a><a href="IBCC Chapters.dc.html">IBCC Chapters</a><a href="IBCC Corridors.dc.html">Global Business Corridors</a></div></div>
-    <div class="nvg"><a href="IBCC Trade.dc.html" style="display:inline-block;padding:8px 0 6px;color:#1A1A1A">Business &amp; Trade <span style="font-size:10px;color:#6B6560">▾</span></a><div class="nvm"><a href="IBCC Trade.dc.html">Trade &amp; Business Hub</a><a href="IBCC Market Entry.dc.html">Market Entry &amp; Export Support</a><a href="IBCC Trade Missions.dc.html">Trade Missions &amp; Delegations</a><a href="IBCC Investment.dc.html">Investment &amp; Capital</a><a href="IBCC Groups.dc.html">Business Sectors &amp; Groups</a></div></div>
-    <div class="nvg"><a href="IBCC Policy.dc.html" style="display:inline-block;padding:8px 0 6px;color:#0F6E56;border-bottom:2px solid #0F6E56">Policy &amp; Advocacy <span style="font-size:10px;color:#6B6560">▾</span></a><div class="nvm"><a href="IBCC Policy.dc.html">Overview</a><a href="IBCC Campaign Priorities.dc.html">Campaign Priorities</a><a href="IBCC Submissions.dc.html">Submissions &amp; Letters</a><a href="IBCC Data Lab.dc.html">Business Data Lab</a></div></div>
-    <div class="nvg"><a href="IBCC Conference.dc.html" style="display:inline-block;padding:8px 0 6px;color:#1A1A1A">Conference <span style="font-size:10px;color:#6B6560">▾</span></a><div class="nvm"><a href="IBCC Conference.dc.html">Overview</a><a href="IBCC Programme.dc.html">Programme</a><a href="IBCC Speakers.dc.html">Speakers</a><a href="IBCC Registration.dc.html">Registration</a><a href="IBCC Host City.dc.html">Host City</a><a href="IBCC Sponsorship.dc.html">Sponsorship</a></div></div>
-    <div class="nvg"><a href="IBCC Resources.dc.html" style="display:inline-block;padding:8px 0 6px;color:#1A1A1A">Resources <span style="font-size:10px;color:#6B6560">▾</span></a><div class="nvm"><a href="IBCC Resources.dc.html">Knowledge Hub</a><a href="IBCC Chamber Development.dc.html">Chamber Development</a><a href="IBCC Investment.dc.html">Funding &amp; Opportunities</a><a href="IBCC Jobs.dc.html">Job Board</a><a href="IBCC News.dc.html">News &amp; Insights</a></div></div>
-    <div class="nvg"><a href="IBCC About.dc.html" style="display:inline-block;padding:8px 0 6px;color:#1A1A1A">About <span style="font-size:10px;color:#6B6560">▾</span></a><div class="nvm"><a href="IBCC About.dc.html">About IBCC</a><a href="IBCC Strategic Plan.dc.html">Strategic Plan</a><a href="IBCC Governance.dc.html">Governance</a><a href="IBCC Jobs.dc.html">Careers</a><a href="IBCC Contact.dc.html">Contact</a></div></div>
+    <div class="nvg"><a href="IBCC Network.dc.html" style="display:inline-block;padding:8px 0 6px;color:#101824">Our Network <span style="font-size:10px;color:#5E6670">▾</span></a><div class="nvm"><a href="IBCC Network.dc.html#directory">Network Directory</a><a href="IBCC Chapters.dc.html">IBCC Chapters</a><a href="IBCC Corridors.dc.html">Global Business Corridors</a></div></div>
+    <div class="nvg"><a href="IBCC Trade.dc.html" style="display:inline-block;padding:8px 0 6px;color:#101824">Business &amp; Trade <span style="font-size:10px;color:#5E6670">▾</span></a><div class="nvm"><a href="IBCC Trade.dc.html">Trade &amp; Business Hub</a><a href="IBCC Market Entry.dc.html">Market Entry &amp; Export Support</a><a href="IBCC Trade Missions.dc.html">Trade Missions &amp; Delegations</a><a href="IBCC Investment.dc.html">Investment &amp; Capital</a><a href="IBCC Groups.dc.html">Business Sectors &amp; Groups</a></div></div>
+    <div class="nvg"><a href="IBCC Policy.dc.html" style="display:inline-block;padding:8px 0 6px;color:#0F6E56;border-bottom:2px solid #0F6E56">Policy &amp; Advocacy <span style="font-size:10px;color:#5E6670">▾</span></a><div class="nvm"><a href="IBCC Policy.dc.html">Overview</a><a href="IBCC Campaign Priorities.dc.html">Campaign Priorities</a><a href="IBCC Submissions.dc.html">Submissions &amp; Letters</a><a href="IBCC Data Lab.dc.html">Business Data Lab</a></div></div>
+    <div class="nvg"><a href="IBCC Conference.dc.html" style="display:inline-block;padding:8px 0 6px;color:#101824">Conference <span style="font-size:10px;color:#5E6670">▾</span></a><div class="nvm"><a href="IBCC Conference.dc.html">Overview</a><a href="IBCC Programme.dc.html">Programme</a><a href="IBCC Speakers.dc.html">Speakers</a><a href="IBCC Registration.dc.html">Registration</a><a href="IBCC Host City.dc.html">Host City</a><a href="IBCC Sponsorship.dc.html">Sponsorship</a></div></div>
+    <div class="nvg"><a href="IBCC Resources.dc.html" style="display:inline-block;padding:8px 0 6px;color:#101824">Resources <span style="font-size:10px;color:#5E6670">▾</span></a><div class="nvm"><a href="IBCC Resources.dc.html">Knowledge Hub</a><a href="IBCC Chamber Development.dc.html">Chamber Development</a><a href="IBCC Investment.dc.html">Funding &amp; Opportunities</a><a href="IBCC Jobs.dc.html">Job Board</a><a href="IBCC News.dc.html">News &amp; Insights</a></div></div>
+    <div class="nvg"><a href="IBCC About.dc.html" style="display:inline-block;padding:8px 0 6px;color:#101824">About <span style="font-size:10px;color:#5E6670">▾</span></a><div class="nvm"><a href="IBCC About.dc.html">About IBCC</a><a href="IBCC Strategic Plan.dc.html">Strategic Plan</a><a href="IBCC Governance.dc.html">Governance</a><a href="IBCC Jobs.dc.html">Careers</a><a href="IBCC Contact.dc.html">Contact</a></div></div>
   </nav>
-  <a href="IBCC Membership.dc.html" style="background:#b9985c;color:#1A1A1A;font-size:14px;font-weight:500;padding:12px 22px;border-radius:6px;white-space:nowrap" style-hover="background:#8A6E14;color:#FAF7F2">Become a Member</a>
+  <a class="cx-btn" href="IBCC Membership.dc.html" style="background:#b9985c;color:#101824;font-size:14px;font-weight:500;padding:12px 22px;border-radius:999px;white-space:nowrap" style-hover="background:#8A6E14;color:#FFFFFF">Become a Member</a>
 </header>
 
-<section data-screen-label="Header" style="padding:96px var(--gutter) 56px;background:#FAF7F2">
+<section data-screen-label="Header" style="padding:96px var(--gutter) 56px;background:#FFFFFF">
   <div style="max-width:760px;display:flex;flex-direction:column;gap:20px">
-    <div style="font-size:12px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#0F6E56">Submissions &amp; letters</div>
-    <h1 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:52px;line-height:1.15;color:#1A1A1A">The public record.</h1>
+    <div class="cx-eyebrow" style="font-size:12px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#0F6E56">Submissions &amp; letters</div>
+    <h1 style="margin:0;font-family:'DM Sans',sans-serif;font-weight:400;font-size:52px;line-height:1.15;color:#101824;letter-spacing:-0.025em">The public record.</h1>
     <p style="margin:0;font-size:17px;line-height:1.8;max-width:640px">The complete record of representations made by the federation on behalf of its members — consultation responses, open letters, position papers, and evidence. Every representation is published here in full.</p>
   </div>
 </section>
 
 <sc-if value="{{ showArchive }}" hint-placeholder-val="{{ false }}">
-  <section data-screen-label="Archive" style="padding:24px var(--gutter) 72px;background:#FAF7F2">
+  <section data-screen-label="Archive" style="padding:24px var(--gutter) 72px;background:#FFFFFF">
     <div style="display:flex;flex-direction:column;gap:48px">
       <sc-for list="{{ years }}" as="y">
         <div>
           <div style="display:flex;align-items:center;gap:20px;margin-bottom:8px">
-            <div style="font-size:12px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#8A6E14">{{ y.year }}</div>
-            <div style="flex:1;height:1px;background:#D9D2C7"></div>
+            <div class="cx-eyebrow" style="font-size:12px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#8A6E14">{{ y.year }}</div>
+            <div style="flex:1;height:1px;background:#DDE3E6"></div>
           </div>
           <sc-for list="{{ y.entries }}" as="e">
-            <div style="display:flex;gap:40px;align-items:flex-start;padding:26px 0;border-bottom:1px solid #EDE8DF">
-              <div style="width:110px;flex:none;font-size:13px;color:#6B6560">{{ e.date }}</div>
+            <div style="display:flex;gap:40px;align-items:flex-start;padding:26px 0;border-bottom:1px solid #E6EAEC">
+              <div style="width:110px;flex:none;font-size:13px;color:#5E6670">{{ e.date }}</div>
               <div style="flex:1;display:flex;flex-direction:column;gap:8px;max-width:640px">
-                <div style="font-size:11px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#8A6E14">{{ e.type }}</div>
-                <div style="font-family:'Playfair Display',Georgia,serif;font-weight:500;font-size:21px;line-height:1.3;color:#1A1A1A">{{ e.title }}</div>
-                <p style="margin:0;font-size:14px;line-height:1.7;color:#6B6560">{{ e.summary }}</p>
+                <div class="cx-eyebrow" style="font-size:11px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#8A6E14">{{ e.type }}</div>
+                <div style="font-family:'DM Sans',sans-serif;font-weight:400;font-size:21px;line-height:1.3;color:#101824">{{ e.title }}</div>
+                <p style="margin:0;font-size:14px;line-height:1.7;color:#5E6670">{{ e.summary }}</p>
                 <div style="display:flex;gap:24px;font-size:13px;font-weight:500;flex-wrap:wrap">
                   <a href="IBCC Campaign Priorities.dc.html">{{ e.priority }} →</a>
                 </div>
                 <sc-if value="{{ e.hasOutcome }}" hint-placeholder-val="{{ false }}">
-                  <div style="background:#E4F0EB;border-radius:6px;padding:12px 16px;font-size:13px;line-height:1.6;color:#1A1A1A"><span style="font-weight:500">Outcome:</span> {{ e.outcome }}</div>
+                  <div style="background:#E4F0EB;border-radius:6px;padding:12px 16px;font-size:13px;line-height:1.6;color:#101824"><span style="font-weight:500">Outcome:</span> {{ e.outcome }}</div>
                 </sc-if>
               </div>
-              <div style="width:200px;flex:none;font-size:13px;color:#6B6560;line-height:1.7">Filed with<br><span style="font-weight:500;color:#3D3A36">{{ e.recipient }}</span></div>
+              <div style="width:200px;flex:none;font-size:13px;color:#5E6670;line-height:1.7">Filed with<br><span style="font-weight:500;color:#2B3441">{{ e.recipient }}</span></div>
               <a href="#" style="flex:none;border:1px solid #0F6E56;color:#0F6E56;font-size:13px;font-weight:500;padding:10px 18px;border-radius:6px;white-space:nowrap" style-hover="border-color:#085041;color:#085041">Download {{ e.doc }}</a>
             </div>
           </sc-for>
@@ -78,63 +83,63 @@ a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
   </section>
 </sc-if>
 <sc-if value="{{ showZeroLine }}" hint-placeholder-val="{{ true }}">
-  <section data-screen-label="Zero state" style="padding:8px var(--gutter) 56px;background:#FAF7F2">
-    <p style="margin:0;font-size:15px;line-height:1.7;color:#6B6560;max-width:640px;border-top:1px solid #D9D2C7;padding-top:28px">The federation has not yet filed its first representation. Each one will be published here, in full, as it is made — and to the membership.</p>
+  <section data-screen-label="Zero state" style="padding:8px var(--gutter) 56px;background:#FFFFFF">
+    <p style="margin:0;font-size:15px;line-height:1.7;color:#5E6670;max-width:640px;border-top:1px solid #DDE3E6;padding-top:28px">The federation has not yet filed its first representation. Each one will be published here, in full, as it is made — and to the membership.</p>
   </section>
 </sc-if>
 
-<section data-screen-label="How we make representations" style="padding:80px var(--gutter);background:#F3E9D2">
+<section data-screen-label="How we make representations" style="padding:80px var(--gutter);background:#F0F3F4">
   <div style="display:flex;gap:64px;align-items:flex-start">
     <div style="flex:none;max-width:300px">
-      <h2 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:32px;line-height:1.2;color:#1A1A1A">How we make representations.</h2>
-      <p style="margin:16px 0 0;font-size:14px;line-height:1.7;color:#3D3A36">Nothing is filed in members' names without authorisation.</p>
+      <h2 style="margin:0;font-family:'DM Sans',sans-serif;font-weight:400;font-size:32px;line-height:1.2;color:#101824;letter-spacing:-0.025em">How we make representations.</h2>
+      <p style="margin:16px 0 0;font-size:14px;line-height:1.7;color:#2B3441">Nothing is filed in members' names without authorisation.</p>
     </div>
     <div style="flex:1;display:grid;grid-template-columns:repeat(4,1fr);gap:28px">
       <div>
-        <div style="font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:26px;color:#8A6E14;margin-bottom:8px">01</div>
-        <div style="font-size:14px;line-height:1.7;color:#3D3A36">A priority is agreed by the membership.</div>
+        <div style="font-family:'DM Sans',sans-serif;font-weight:400;font-size:26px;color:#8A6E14;margin-bottom:8px;letter-spacing:-0.025em">01</div>
+        <div style="font-size:14px;line-height:1.7;color:#2B3441">A priority is agreed by the membership.</div>
       </div>
       <div>
-        <div style="font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:26px;color:#8A6E14;margin-bottom:8px">02</div>
-        <div style="font-size:14px;line-height:1.7;color:#3D3A36">The secretariat prepares the representation.</div>
+        <div style="font-family:'DM Sans',sans-serif;font-weight:400;font-size:26px;color:#8A6E14;margin-bottom:8px;letter-spacing:-0.025em">02</div>
+        <div style="font-size:14px;line-height:1.7;color:#2B3441">The secretariat prepares the representation.</div>
       </div>
       <div>
-        <div style="font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:26px;color:#8A6E14;margin-bottom:8px">03</div>
-        <div style="font-size:14px;line-height:1.7;color:#3D3A36">The board authorises it.</div>
+        <div style="font-family:'DM Sans',sans-serif;font-weight:400;font-size:26px;color:#8A6E14;margin-bottom:8px;letter-spacing:-0.025em">03</div>
+        <div style="font-size:14px;line-height:1.7;color:#2B3441">The board authorises it.</div>
       </div>
       <div>
-        <div style="font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:26px;color:#8A6E14;margin-bottom:8px">04</div>
-        <div style="font-size:14px;line-height:1.7;color:#3D3A36">It is filed — and published here.</div>
+        <div style="font-family:'DM Sans',sans-serif;font-weight:400;font-size:26px;color:#8A6E14;margin-bottom:8px;letter-spacing:-0.025em">04</div>
+        <div style="font-size:14px;line-height:1.7;color:#2B3441">It is filed — and published here.</div>
       </div>
     </div>
   </div>
 </section>
 
-<section data-screen-label="Raise an issue" style="padding:88px var(--gutter);background:#FAF7F2">
-  <div style="border:1px solid #0F6E56;border-radius:8px;background:#E4F0EB;padding:48px 56px;display:flex;align-items:center;gap:48px">
+<section data-screen-label="Raise an issue" style="padding:88px var(--gutter);background:#FFFFFF">
+  <div style="border:1px solid #0F6E56;border-radius:0;background:#E4F0EB;padding:48px 56px;display:flex;align-items:center;gap:48px">
     <div style="flex:1">
-      <div style="font-size:12px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#0F6E56;margin-bottom:12px">For member chambers</div>
-      <h2 style="margin:0 0 12px;font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:32px;color:#1A1A1A">Raise an issue.</h2>
+      <div class="cx-eyebrow" style="font-size:12px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#0F6E56;margin-bottom:12px">For member chambers</div>
+      <h2 style="margin:0 0 12px;font-family:'DM Sans',sans-serif;font-weight:400;font-size:32px;color:#101824;letter-spacing:-0.025em">Raise an issue.</h2>
       <p style="margin:0;font-size:15px;line-height:1.7;max-width:600px">A consultation your market should answer, a barrier the federation should speak on — bring it to the secretariat. The agenda is directed by members; this page fills from what you raise.</p>
     </div>
-    <a href="IBCC Contact.dc.html" style="flex:none;background:#b9985c;color:#1A1A1A;font-size:15px;font-weight:500;padding:14px 28px;border-radius:6px" style-hover="background:#8A6E14;color:#FAF7F2">Raise an issue</a>
+    <a class="cx-btn" href="IBCC Contact.dc.html" style="flex:none;background:#b9985c;color:#101824;font-size:15px;font-weight:500;padding:14px 28px;border-radius:999px" style-hover="background:#8A6E14;color:#FFFFFF">Raise an issue</a>
   </div>
 </section>
 
-<section data-screen-label="Related" style="padding:0 var(--gutter) 72px;background:#FAF7F2">
-  <div style="border-top:1px solid #D9D2C7;padding-top:28px;display:flex;gap:40px;font-size:14px;font-weight:500">
+<section data-screen-label="Related" style="padding:0 var(--gutter) 72px;background:#FFFFFF">
+  <div style="border-top:1px solid #DDE3E6;padding-top:28px;display:flex;gap:40px;font-size:14px;font-weight:500">
     <a href="IBCC Campaign Priorities.dc.html">Campaign Priorities →</a>
     <a href="IBCC Policy.dc.html">Policy &amp; Advocacy Overview →</a>
     <a href="IBCC Resources.dc.html">Research in the Knowledge Hub →</a>
   </div>
 </section>
 
-<footer style="background:#1A1A1A;padding:32px var(--gutter);display:flex;justify-content:space-between;align-items:center;font-size:13px;color:#6B6560">
+<footer style="background:#101824;padding:32px var(--gutter);display:flex;justify-content:space-between;align-items:center;font-size:13px;color:#5E6670">
   <div>© 2026 International Black Chamber of Commerce</div>
   <div style="display:flex;gap:24px">
-    <a href="IBCC Home.dc.html" style="color:#B8B2A8" style-hover="color:#FAF7F2">Home</a>
-    <a href="IBCC Policy.dc.html" style="color:#B8B2A8" style-hover="color:#FAF7F2">Policy &amp; Advocacy</a>
-    <a href="IBCC Contact.dc.html" style="color:#B8B2A8" style-hover="color:#FAF7F2">Contact</a>
+    <a href="IBCC Home.dc.html" style="color:#A9B1B8" style-hover="color:#FFFFFF">Home</a>
+    <a href="IBCC Policy.dc.html" style="color:#A9B1B8" style-hover="color:#FFFFFF">Policy &amp; Advocacy</a>
+    <a href="IBCC Contact.dc.html" style="color:#A9B1B8" style-hover="color:#FFFFFF">Contact</a>
   </div>
 </footer>
 </div>
